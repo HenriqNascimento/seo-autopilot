@@ -247,6 +247,15 @@
         "publicado": "2026-11-26",
         "url": "https://innovadental.net/es/blog/materiales-hibridos-cad-cam-enamic-lava-cera-smart",
         "sitio": "innovadental"
+      },
+      {
+        "slug": "dispositivo-silensor-dam-apnea-ronquido-protocolo-clinico",
+        "brazo": "B",
+        "estrato": "innovadental:oclusion-removible",
+        "prioridad": 80,
+        "publicado": "2026-11-28",
+        "url": "https://innovadental.net/es/blog/dispositivo-silensor-dam-apnea-ronquido-protocolo-clinico",
+        "sitio": "innovadental"
       }
     ]
   },

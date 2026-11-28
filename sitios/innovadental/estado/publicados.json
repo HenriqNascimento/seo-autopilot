@@ -508,5 +508,39 @@
     "publicado": "2026-11-26",
     "simulado": false,
     "borrador": false
+  },
+  {
+    "slug": "dispositivo-silensor-dam-apnea-ronquido-protocolo-clinico",
+    "post_id": "526425813181",
+    "url": "https://innovadental.net/es/blog/dispositivo-silensor-dam-apnea-ronquido-protocolo-clinico",
+    "titulo": "Dispositivo Silensor DAM para apnea: protocolo y laboratorio",
+    "titulo_seo": "Dispositivo Silensor DAM apnea: protocolo clínico",
+    "meta_description": "Protocolo para el dispositivo Silensor DAM en apnea y ronquidos: registro de mordida con galga, selección de bielas milimétricas y ajuste en laboratorio.",
+    "keyword": "dispositivo silensor dam apnea",
+    "cluster": "oclusion-removible",
+    "intencion": "procedimiento",
+    "etapa": "consideracion",
+    "prioridad": 80,
+    "palabras": 2049,
+    "h2": 6,
+    "tablas": 1,
+    "faq": 0,
+    "variante": {
+      "experimento": "longitud",
+      "brazo": "B",
+      "descripcion": "Extensión 1900-2400 palabras, cobertura exhaustiva del tema.",
+      "estrato": "innovadental:oclusion-removible"
+    },
+    "foto": "cat-portada.jpg",
+    "nota_editor": {
+      "utilidad": 10,
+      "rigor": 10,
+      "naturalidad": 10,
+      "seo": 10,
+      "experiencia": 10
+    },
+    "publicado": "2026-11-28",
+    "simulado": false,
+    "borrador": false
   }
 ]

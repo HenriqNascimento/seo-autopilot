@@ -82,7 +82,8 @@
     "prioridad": 80,
     "por_que": "La query 'implante dental inmediato coruña' y 'provisional carga inmediata' revelan interés en tiempos de respuesta quirúrgicos y manejo de tejidos. Los dentistas necesitan soluciones de provisionalización rígidas que modelen la encía sin romperse.",
     "enfoque": "Protocolo de confección de provisionales en PMMA multicapa caracterizado (Anaxdent / TelioCAD): rigidez en espesores delgados, baja permeabilidad bacteriana y diseño cóncavo/convexo del perfil de emergencia para guiar el tejido conectivo.",
-    "estado": "pendiente"
+    "estado": "repetido",
+    "motivo": "https://innovadental.net/es/blog/provisional-carga-inmediata-implantes: Existe canibalización directa de la intención de búsqueda con el artículo ya publicado 'Provisional carga inmediata implantes: guía para el dentista', el cual cubre el mismo tema central (provisionales para carga inmediata en cl"
   },
   {
     "slug": "dispositivo-silensor-dam-apnea-ronquido-protocolo-clinico",
@@ -99,7 +100,7 @@
     "prioridad": 80,
     "por_que": "El tratamiento odontológico de la apnea leve/moderada y del ronquido es una de las áreas de mayor crecimiento para clínicas en España; las búsquedas se centran en el ajuste de conectores y la mordida en protrusión, con escasa información sobre la fabricación técnica del Silensor.",
     "enfoque": "Guía práctica de prescripción del DAM Silensor para la clínica: registro del avance mandibular con galga de George, selección de calibres de bielas propulsoras y fabricación bicapa termoformada para evitar movilidades dentarias.",
-    "estado": "pendiente"
+    "estado": "publicado"
   },
   {
     "slug": "barra-toronto-vs-blender-fresada-sobredentaduras",
