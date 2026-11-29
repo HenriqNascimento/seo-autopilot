@@ -85,3 +85,5 @@
 {"t": "2026-11-26T16:37:11", "sitio": "cresco", "evento": "estatico_publicado", "slug": "pagina-web-para-clinica-dental", "archivo": "public/blog/pagina-web-para-clinica-dental.html"}
 {"t": "2026-11-26T16:37:11", "sitio": "cresco", "evento": "publicado", "slug": "pagina-web-para-clinica-dental", "url": "https://cresco.es/blog/pagina-web-para-clinica-dental", "palabras": 1958}
 {"t": "2026-11-26T16:37:11", "sitio": "cresco", "evento": "coste", "usd": 0.1056, "modelo": "gemini-3.8-flash", "entrada": 24372, "salida": 23285, "busquedas": 5}
+{"t": "2026-11-29T15:15:16", "sitio": "cresco", "evento": "aprendizaje", "clusters": 8, "hipotesis": 0, "frecuencia_recomendada": 3}
+{"t": "2026-11-29T15:15:16", "sitio": "cresco", "evento": "coste", "usd": 0.0057, "modelo": "gemini-3.8-flash", "entrada": 4517, "salida": 615, "busquedas": 0}

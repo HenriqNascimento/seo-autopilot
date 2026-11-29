@@ -1,53 +1,5 @@
 [
   {
-    "slug": "pagina-web-para-restaurantes-sin-comisiones",
-    "keyword": "pagina web para restaurante",
-    "secundarias": [
-      "crear web restaurante con carta digital",
-      "diseno web restaurantes",
-      "carta digital y reservas web restaurante"
-    ],
-    "intencion": "local",
-    "etapa": "decision",
-    "cluster": "verticales",
-    "prioridad": 91,
-    "por_que": "Los hosteleros están cansados de pagar comisiones mensuales a plataformas de reservas o de usar PDFs pesados que no cargan en el móvil ni posicionan en Google.",
-    "enfoque": "Cómo estructurar una carta web legible y optimizada para SEO local (sin PDF), botón de reserva o consulta rápida por WhatsApp, vinculada a Google Maps y sin comisiones por comensal por 69,90 €/mes.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "que-debe-tener-la-portada-de-una-web-local",
-    "keyword": "que debe tener la pagina de inicio de una web",
-    "secundarias": [
-      "elementos indispensables portada web",
-      "estructura home web local",
-      "como disenar portada web que venda"
-    ],
-    "intencion": "informativa",
-    "etapa": "consideracion",
-    "cluster": "diseno-y-cro",
-    "prioridad": 91,
-    "por_que": "El concepto de 'portada' conecta directamente con el lead magnet principal de Cresco ('Portada gratis en 72 h'). Los dueños buscan qué elementos no pueden faltar.",
-    "enfoque": "Anatomía de una home orientada a conversión: propuesta de valor arriba, teléfono clicable, prueba social y servicios destacados. Invitación directa a recibir la suya gratis.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "pagina-web-para-clinica-dental",
-    "keyword": "pagina web para clinica dental",
-    "secundarias": [
-      "diseno web clinicas dentales",
-      "seo local para dentistas",
-      "como conseguir primeras visitas clinica dental"
-    ],
-    "intencion": "local",
-    "etapa": "decision",
-    "cluster": "verticales",
-    "prioridad": 90,
-    "por_que": "Sector con un ticket medio muy alto donde una sola primera visita rentabiliza la inversión web del año entero. Mercado saturado donde las clínicas pequeñas necesitan diferenciarse de las franquicias.",
-    "enfoque": "Cómo estructurar una web odontológica que genere tranquilidad (implantes, ortodoncia invisible, urgencias dentales) con optimización local y experiencia real en el sector (citando el trabajo en el sector dental con Innovadental).",
-    "estado": "publicado"
-  },
-  {
     "slug": "pagina-web-para-peluquerias-y-centros-estetica",
     "keyword": "pagina web para peluqueria",
     "secundarias": [
@@ -446,6 +398,54 @@
     "prioridad": 92,
     "por_que": "Sector con alta densidad de profesionales independientes con webs desactualizadas o dependientes de plataformas de reservas con comisiones elevadas.",
     "enfoque": "Qué elementos necesita la web de una clínica de fisioterapia para llenar agenda: páginas por patología/tratamiento, reserva por WhatsApp, sincronización con Google Maps y sin ataduras técnicas. CTA directo a solicitar la portada gratis en 72 h.",
+    "estado": "publicado"
+  },
+  {
+    "slug": "pagina-web-para-restaurantes-sin-comisiones",
+    "keyword": "pagina web para restaurante",
+    "secundarias": [
+      "crear web restaurante con carta digital",
+      "diseno web restaurantes",
+      "carta digital y reservas web restaurante"
+    ],
+    "intencion": "local",
+    "etapa": "decision",
+    "cluster": "verticales",
+    "prioridad": 91,
+    "por_que": "Los hosteleros están cansados de pagar comisiones mensuales a plataformas de reservas o de usar PDFs pesados que no cargan en el móvil ni posicionan en Google.",
+    "enfoque": "Cómo estructurar una carta web legible y optimizada para SEO local (sin PDF), botón de reserva o consulta rápida por WhatsApp, vinculada a Google Maps y sin comisiones por comensal por 69,90 €/mes.",
+    "estado": "publicado"
+  },
+  {
+    "slug": "que-debe-tener-la-portada-de-una-web-local",
+    "keyword": "que debe tener la pagina de inicio de una web",
+    "secundarias": [
+      "elementos indispensables portada web",
+      "estructura home web local",
+      "como disenar portada web que venda"
+    ],
+    "intencion": "informativa",
+    "etapa": "consideracion",
+    "cluster": "diseno-y-cro",
+    "prioridad": 91,
+    "por_que": "El concepto de 'portada' conecta directamente con el lead magnet principal de Cresco ('Portada gratis en 72 h'). Los dueños buscan qué elementos no pueden faltar.",
+    "enfoque": "Anatomía de una home orientada a conversión: propuesta de valor arriba, teléfono clicable, prueba social y servicios destacados. Invitación directa a recibir la suya gratis.",
+    "estado": "publicado"
+  },
+  {
+    "slug": "pagina-web-para-clinica-dental",
+    "keyword": "pagina web para clinica dental",
+    "secundarias": [
+      "diseno web clinicas dentales",
+      "seo local para dentistas",
+      "como conseguir primeras visitas clinica dental"
+    ],
+    "intencion": "local",
+    "etapa": "decision",
+    "cluster": "verticales",
+    "prioridad": 90,
+    "por_que": "Sector con un ticket medio muy alto donde una sola primera visita rentabiliza la inversión web del año entero. Mercado saturado donde las clínicas pequeñas necesitan diferenciarse de las franquicias.",
+    "enfoque": "Cómo estructurar una web odontológica que genere tranquilidad (implantes, ortodoncia invisible, urgencias dentales) con optimización local y experiencia real en el sector (citando el trabajo en el sector dental con Innovadental).",
     "estado": "publicado"
   },
   {

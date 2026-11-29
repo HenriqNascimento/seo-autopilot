@@ -1,7 +1,7 @@
 {
   "recomendacion": {
-    "fecha": "2026-11-22",
+    "fecha": "2026-11-29",
     "valor": 3,
-    "motivo": "Se registran solo 4 semanas de seguimiento y los artículos tienen menos de 30 días en línea (sin datos de indexación o impresiones aún). Al contar con menos de 8 semanas de datos no es metodológicamente válido modificar el ritmo de publicación ni atribuir causalidad al rendimiento actual."
+    "motivo": "Se mantiene la frecuencia de 3 artículos por semana al contar con solo 5 semanas de métricas registradas (menos del umbral prudencial de 8 semanas) y ningún artículo superando los 30 días de vida. Este ajuste no responde a una inferencia causal de rendimiento de contenido, sino al cumplimiento del periodo de maduración técnica mínimo requerido para que Google rastree e indexe el inventario antes d"
   }
 }
