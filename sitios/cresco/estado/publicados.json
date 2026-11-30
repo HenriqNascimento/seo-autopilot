@@ -406,5 +406,39 @@
     "publicado": "2026-11-26",
     "simulado": false,
     "borrador": false
+  },
+  {
+    "slug": "pagina-web-para-peluquerias-y-centros-estetica",
+    "post_id": "pagina-web-para-peluquerias-y-centros-estetica",
+    "url": "https://cresco.es/blog/pagina-web-para-peluquerias-y-centros-estetica",
+    "titulo": "Página web para peluquería: llena tu agenda sin depender de redes",
+    "titulo_seo": "Página web para peluquería: cómo captar clientes",
+    "meta_description": "Página web para peluquería: capta clientas locales por WhatsApp, destaca en Google Maps y llena tu agenda sin depender de redes ni bajar precios.",
+    "keyword": "pagina web para peluqueria",
+    "cluster": "verticales",
+    "intencion": "local",
+    "etapa": "decision",
+    "prioridad": 89,
+    "palabras": 1190,
+    "h2": 8,
+    "tablas": 0,
+    "faq": 2,
+    "variante": {
+      "experimento": "longitud",
+      "brazo": "A",
+      "descripcion": "Extensión 1000-1300 palabras, directo al grano.",
+      "estrato": "cresco:verticales"
+    },
+    "foto": "lapacar.jpg",
+    "nota_editor": {
+      "utilidad": 9,
+      "rigor": 10,
+      "naturalidad": 9,
+      "seo": 10,
+      "experiencia": 9
+    },
+    "publicado": "2026-11-30",
+    "simulado": false,
+    "borrador": false
   }
 ]
