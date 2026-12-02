@@ -13,7 +13,7 @@
     "prioridad": 92,
     "por_que": "Las clínicas cometen continuos fallos al capturar el registro oclusal con escáner (falta de contactos posteriores, distorsión por presión del paciente), generando discrepancias que el laboratorio detecta al articular virtualmente en CAD. En SERP dominan artículos comerciales de software o clínicas generales sin pautas técnicas de laboratorio.",
     "enfoque": "Protocolo técnico desde el laboratorio de prótesis: cómo capturar correctamente la relación intermaxilar en dinámica y estática, técnica de doble registro vestibular y cómo evitar desalineaciones al importar el archivo en exocad.",
-    "estado": "pendiente"
+    "estado": "publicado"
   },
   {
     "slug": "protesis-completa-digital-protocolo-fresado-impreso",
@@ -45,7 +45,8 @@
     "prioridad": 88,
     "por_que": "El descementado de coronas de zirconio sobre bases de titanio (Ti-Base) es una de las mayores frustraciones en clínica dental. En Google hay dudas frecuentes en foros sobre si cementar en clínica o pedirlo cementado del laboratorio, y qué primers/cementos de resina emplear.",
     "enfoque": "Guía paso a paso de arenado, silanizado/primer metálico y cementado con resina autopolimerizable/dual (protocolo de laboratorio) vs cementado en clínica tras prueba de chimenea, garantizando ajuste pasivo y retención biológica.",
-    "estado": "pendiente"
+    "estado": "repetido",
+    "motivo": "https://innovadental.net/es/blog/base-titanio-vs-aditamento-mecanizado-implantes: El artículo existente sobre bases de titanio vs. aditamento mecanizado ya aborda el uso, ajuste y protocolo clínico-protésico de las bases de titanio (ti-bases), canibalizando la intención de búsqueda técnica sobre el "
   },
   {
     "slug": "tallado-vertical-bopt-fresado-laboratorio",

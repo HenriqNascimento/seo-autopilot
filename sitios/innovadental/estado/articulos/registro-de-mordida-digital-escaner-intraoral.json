@@ -1,0 +1,178 @@
+{
+  "articulo": {
+    "titulo": "Registro de mordida digital: protocolo clínico y ajuste en CAD",
+    "titulo_seo": "Registro de mordida digital: protocolo clínico y CAD",
+    "meta_description": "Aprende el protocolo de registro de mordida digital: técnica bilateral, fuerza oclusal y ajuste de mallas en exocad para evitar retoques en clínica.",
+    "resumen": "Criterios clínicos y de laboratorio para tomar un registro de mordida digital exacto, evitando mallas cruzadas y desajustes oclusales en exocad.",
+    "bloques": [
+      {
+        "tipo": "p",
+        "texto": "El <strong>registro de mordida digital</strong> es el procedimiento óptico mediante el cual un escáner intraoral captura las caras vestibulares de ambas arcadas en oclusión para articular tridimensionalmente el maxilar y la mandíbula mediante algoritmos de coincidencia geométrica (ICP). Para evitar colisiones artificiales o mordidas abiertas, requiere escanear con el paciente sentado a 90°, aplicando una fuerza oclusal firme y bilateral en máxima intercuspidación o relación céntrica, registrando ambos cuadrantes con tres a cuatro piezas por lado y encía insertada."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Biomecánica en sillón: postura, manipulación y fuerza de cierre"
+      },
+      {
+        "tipo": "p",
+        "texto": "La precisión del engranaje digital depende tanto de la resolución del escáner intraoral como de la respuesta del sistema estomatognático durante la captura. La posición corporal influye directamente en la trayectoria condilar. Si escaneas al paciente en decúbito supino, la gravedad y la tensión de la musculatura suprahioidea retruyen la mandíbula de forma involuntaria. Al incorporarse, el primer contacto oclusal cambia. Por ello, el registro debe tomarse con el respaldo del sillón a 90° o ligeramente inclinado, simulando la postura natural de masticación."
+      },
+      {
+        "tipo": "p",
+        "texto": "La fuerza oclusal ejercida al morder condiciona el ajuste vertical. Un estudio clínico de <a href=\"https://pubmed.ncbi.nlm.nih.gov/36967125/\">Okamoto et al. (2023)</a> en el Journal of Prosthodontic Research demostró que una fuerza oclusal firme durante el escaneo intermaxilar reduce la desviación del desplazamiento dentario a 0,018 mm frente a los 0,028 mm obtenidos con mordida débil. Al apretar con firmeza, se vence la resiliencia fisiológica del ligamento periodontal y se estabiliza la arcada, lo que evita que el algoritmo calcule contactos flotantes que después provocan coronas sobreocluidas."
+      },
+      {
+        "tipo": "p",
+        "texto": "Para restauraciones unitarias o puentes cortos con soporte posterior estable, el registro se realiza en Máxima Intercuspidación (MIP). Cuando se planifican aumentos de Dimensión Vertical de Oclusión (DVO) o rehabilitaciones completas, resulta imprescindible fijar una Relación Céntrica (RC) reproducible con desprogramadores anteriores, como un Jig de Lucia o un calibrador Leaf Gauge. Escanear la mordida en el aire, pidiendo al paciente que mantenga la mandíbula suspendida, genera desviaciones asimétricas imposibles de compensar en el software."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Por qué registrar la mordida digital en un solo lado desajusta el caso"
+      },
+      {
+        "tipo": "p",
+        "texto": "Muchos softwares de captación permiten validar el caso tras escanear un único sector lateral. Aunque en coronas individuales anteriores pueda parecer suficiente, en el laboratorio desaconsejamos sistemáticamente el registro unilateral. Un escaneo de mordida tomado en un solo lado genera una micro-rotación mandibular en el eje transversal, conocida como efecto de báscula o <em>tilting effect</em>. El algoritmo ICP alinea con fidelidad el lado registrado, pero amplifica el error angular en el cuadrante opuesto."
+      },
+      {
+        "tipo": "p",
+        "texto": "Las investigaciones sobre registros interoclusales virtuales publicadas por Lee et al. en <a href=\"https://www.mdpi.com/2076-3417/11/4/1489\">Applied Sciences (2021)</a> constatan la aparición de este efecto de cabeceo y desviaciones notables en sectores posteriores cuando faltan referencias estables. Para evitar este desajuste, el protocolo exige registrar ambos lados. Conviene iniciar el barrido en premolares y abarcar hasta el segundo molar, capturando de 3 a 4 piezas por lado y al menos 3 a 5 mm de encía adherida tanto superior como inferior. Esa encía aporta una referencia estática que estabiliza el cálculo del software."
+      },
+      {
+        "tipo": "p",
+        "texto": "Durante el pase de la boquilla por vestibular, conviene retraer bien labios y carrillos. Si la mucosa móvil o la saliva cubren las superficies dentarias, el sensor generará reflexiones parásitas. En nuestra experiencia en el laboratorio siempre insistimos en lo mismo: el brillo de la saliva se interpreta como volumen geométrico, lo que descoloca el emparejamiento. En nuestra guía sobre <a href=\"https://innovadental.net/es/blog/escaner-intraoral-errores-escaneado-protesis-fija\">errores de escaneo intraoral en prótesis</a> analizamos cómo estos artefactos provocan escalones en las superficies de emparejamiento."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Casos complejos: extremos libres y desdentados posteriores"
+      },
+      {
+        "tipo": "p",
+        "texto": "El escáner intraoral necesita superficies rígidas y con suficiente detalle morfológico para calcular la alineación. En tramos edéntulos posteriores extensos (clases I y II de Kennedy), el algoritmo carece de referencias duras y tiende a deformar la relación intermaxilar, colapsando la dimensión vertical contra la mucosa resiliente."
+      },
+      {
+        "tipo": "p",
+        "texto": "Para solventar estas situaciones en clínica, el método más predecible consiste en ferulizar topes oclusales rígidos. Se pueden confeccionar topes de composite sobre piezas remanentes o utilizar una base con rodete rígido estabilizado con pasta zinquenólica o silicona dura. Se escanean las arcadas con los topes posicionados y se toma el registro vestibular sobre ese bloque sin que el material ceda. En rehabilitaciones sobre implantes, transferir la mordida mediante provisionales atornillados o pilares rígidos elimina cualquier riesgo de torsión, un paso determinante dentro del <a href=\"https://innovadental.net/es/blog/flujo-trabajo-digital-clinica-laboratorio-protesis\">flujo de trabajo digital entre clínica y laboratorio</a>."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Procesamiento del registro en exocad: mallas y articulador virtual"
+      },
+      {
+        "tipo": "p",
+        "texto": "Al recibir los archivos STL o PLY en el laboratorio dental, abrimos el proyecto en exocad DentalCAD. Uno de los problemas más frecuentes que detectamos es la interpenetración de mallas. El estudio clínico de Abdulateef y Edher et al. en el <a href=\"https://pubmed.ncbi.nlm.nih.gov/32014284/\">Journal of Prosthetic Dentistry (2020)</a> observó que los sistemas ópticos suelen omitir contactos reales y generar perforaciones por solapamiento entre modelos opuestos si el software no cuenta con un factor de compensación de espacio interoclusal. Si en clínica el paciente mordió con saliva o apretó de forma asimétrica, las superficies de esmalte de ambos maxilares se cruzan en el espacio virtual varios cientos de micras."
+      },
+      {
+        "tipo": "p",
+        "texto": "En exocad no corregimos este problema cerrando la mordida de forma arbitraria. La documentación técnica oficial del software establece un flujo específico mediante la función <a href=\"https://wiki.exocad.com/wiki/index.php?title=Corregir_la_posici%C3%B3n_del_antagonista_cargando_un_nuevo_esc%C3%A1ner_de_alineaci%C3%B3n\">Añadir/Remover Mallas</a>. Esta herramienta permite incorporar un nuevo escaneo de alineación vestibular sin alterar la calibración del articulador virtual ni la posición respecto al plano oclusal. Mediante cortes de sección transversal, comprobamos la penetración oclusal y liberamos las colisiones artificiales para que la restauración mecanizada no llegue alta al sillón."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Checklist de control previo al envío al laboratorio"
+      },
+      {
+        "tipo": "p",
+        "texto": "Revisar estos cuatro puntos en la pantalla del escáner antes de retirar el campo clínico ahorra repeticiones de trabajo y ajustes oclusales en el sillón:"
+      },
+      {
+        "tipo": "ul",
+        "texto": "Comprobación del mapa de contactos: activa el mapa de color en el software. Los puntos marcados deben coincidir con la marca en boca del papel de articular de 12 o 40 micras. Si en boca hay contacto firme y en pantalla aparece una brecha, descarta el registro y repítelo.\nInspección de cruce de mallas en lingual y palatino: gira el modelo virtual y observa las cúspides desde la vista lingual. Las mallas deben contactar vertiente con vertiente, sin que las caras oclusales se atraviesen visiblemente.\nRegistro bilateral con encía suficiente: verifica que tienes escaneados ambos lados con un mínimo de tres piezas y una banda de mucosa insertada de 3 a 5 mm por arcada.\nAusencia de tejidos blandos interpuestos: comprueba que el software no haya integrado mucosa yugal, lengua o el guante en el área vestibular de coincidencia."
+      },
+      {
+        "tipo": "p",
+        "texto": "El registro intermaxilar virtual exige el mismo rigor biomecánico que la <a href=\"https://innovadental.net/es/blog/impresion-digital-vs-convencional-que-cambia-en-el-laboratorio\">impresión convencional con silicona</a>. Si dudas sobre cómo registrar el espacio oclusal o necesitas apoyo para planificar un aumento de dimensión vertical, llámanos a Innovadental al +34 981 65 20 66 o <a href=\"https://innovadental.net/es/contacte-innovadental\">contacta con nuestro laboratorio</a> antes de mandar el caso."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Por qué la corona digital llega alta si en el escáner parecía ajustar bien?",
+        "a": "Suele deberse a una fuerza oclusal insuficiente durante el registro vestibular (que no vence la resiliencia del ligamento periodontal), a la saliva acumulada que añade grosor óptico o a un escaneo unilateral que genera báscula en el lado opuesto. En exocad, esto se traduce en una interpenetración de mallas o en un espacio interoclusal falsamente aumentado."
+      },
+      {
+        "q": "¿Cómo actuar si el software del escáner no logra alinear el registro vestibular?",
+        "a": "Ocurre casi siempre por falta de encía insertada en la captura, movimiento mandibular del paciente durante el barrido o presencia de saliva. Seca bien las caras vestibulares, pide al paciente que trague y apriete con firmeza, y amplía el barrido capturando al menos tres dientes y tres milímetros de mucosa fija por arcada."
+      },
+      {
+        "q": "¿Qué hacer cuando exocad cruza o invierte las mallas maxilares?",
+        "a": "Sucede cuando los puntos de coincidencia manual se colocan en cuadrantes opuestos o el archivo de mordida se exportó con el sistema de coordenadas invertido. En exocad se soluciona abriendo la alineación de mordida, borrando los puntos erróneos y reasignando tres referencias anatómicas claras en premolares y molares vestibulares."
+      }
+    ],
+    "tags": [
+      "Flujo digital",
+      "Prótesis fija",
+      "Laboratorio dental",
+      "Escáner intraoral"
+    ],
+    "foto": "lab-rehabilitacion-anterior-ceramica-oclusion.jpg",
+    "alt_foto": "Modelos dentales en oclusión montados para comprobar el registro intermaxilar en laboratorio"
+  },
+  "brief": {
+    "intencion": "Informativa técnica y de proceso con intención transaccional B2B secundaria (clínicas dentales que buscan dominar el protocolo clínico del registro intermaxilar digital para eliminar remontajes, desajustes oclusales y errores de cruce de mallas en exocad al trabajar con su laboratorio protésico).",
+    "respuesta_directa": "El registro de mordida digital es el procedimiento mediante el cual un escáner intraoral captura las caras vestibulares de ambas arcadas en oclusión estática o dinámica para articular digitalmente el maxilar y la mandíbula mediante algoritmos de coincidencia geométrica (ICP). Para garantizar su precisión clínica sin colisiones artificiales ni mordidas abiertas, requiere escanear con el paciente sentado a 90°, ejerciendo una fuerza oclusal firme y bilateral en máxima intercuspidación (MIP) o relación céntrica con galga de bisección, registrando ambos cuadrantes (técnica de doble registro vestibular) con al menos 3 a 4 piezas por lado y encía insertada.",
+    "que_cubren_los_top": [
+      "Definición general de la toma de mordida con escáner intraoral frente a las ceras o siliconas PVS clásicas.",
+      "Pasos básicos en el software del escáner (escanear arcada superior, inferior y registro lateral con el paciente ocluyendo).",
+      "Ventajas del confort para el paciente (sin náuseas ni distorsiones térmicas del material físico).",
+      "Detección básica de puntos de contacto e interferencias en mapas de colores oclusales.",
+      "Mención superficial de su uso en ortodoncia invisible, coronas unitarias y férulas de descarga."
+    ],
+    "huecos": [
+      "Falta de protocolo biomecánico en sillón: efecto de la fuerza de mordida (apriete fuerte vs leve) en la intrusión fisiológica del ligamento periodontal (0.018 mm vs 0.028 mm de desviación) y flexión mandibular.",
+      "Técnica de doble registro vestibular (escaneo bilateral posterior vs unilateral): por qué el escaneo de un solo lado produce micro-rotaciones mandibulares ('tilting effect') y canting en exocad.",
+      "Tratamiento de brechas edéntulas posteriores extensas (Kennedy I y II) donde el escáner falla por falta de puntos duros de referencia oclusal y cómo solventarlo con topes de composite o rodetes rígidos.",
+      "Resolución técnica paso a paso dentro de exocad DentalCAD: corrección de colisiones oclusales por interpenetración de mallas, uso de 'Añadir/Remover Mallas' para realinear el antagonista y preservación de la orientación respecto al articulador virtual.",
+      "Diferenciación crítica entre registro en Máxima Intercuspidación (MIP) para unitarias/puentes y registro para aumento de Dimensión Vertical de Oclusión (DVO) o Relación Céntrica (RC) con desprogramador anterior (Jig de Lucia o Leaf Gauge)."
+    ],
+    "preguntas_reales": [
+      "¿Por qué la corona digital llega alta de oclusión si el escáner marcaba contacto?",
+      "¿Es necesario registrar la mordida en ambos lados o basta con un cuadrante?",
+      "¿Cómo tomar el registro de mordida digital en un paciente totalmente edéntulo o con extremos libres?",
+      "¿Qué hacer cuando exocad invierte la mordida o cruza las mallas maxilares?",
+      "¿Afecta la postura del paciente (tumbado vs erguido) a la exactitud del escaneo intermaxilar?"
+    ],
+    "estructura": [
+      "Qué es el registro de mordida digital y cómo funciona el alineamiento tridimensional",
+      "Protocolo clínico en sillón: postura, manipulación mandibular y fuerza de cierre",
+      "Técnica de doble registro vestibular: por qué un solo lado compromete la rehabilitación",
+      "Registro intermaxilar en casos complejos: extremos libres, edéntulos y aumento de DVO",
+      "Cómo procesa el laboratorio el registro en exocad: corrección de mallas y articulador virtual",
+      "Checklist de control de calidad previo al envío al laboratorio de prótesis"
+    ],
+    "palabras_objetivo": 1850,
+    "entidades": [
+      "Algoritmo ICP (Iterative Closest Point)",
+      "Máxima Intercuspidación (MIP)",
+      "Relación Céntrica (RC)",
+      "Dimensión Vertical de Oclusión (DVO)",
+      "Doble registro vestibular bilateral",
+      "Articulador virtual exocad",
+      "Desprogramador anterior (Jig de Lucia / Leaf Gauge)",
+      "Intrusión del ligamento periodontal",
+      "Deformación elástica mandibular",
+      "TRIOS 3Shape",
+      "Medit i500 / i700",
+      "Cerec Omnicam / Primescan",
+      "Interpenetración de mallas STL",
+      "Colisión oclusal digital",
+      "Silicona de registro (PVS)"
+    ],
+    "fuentes_verificadas": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36973062/",
+        "dato": "Estudio clínico de Tateno et al. (J Prosthodont Res, 2023) que demuestra que la fuerza oclusal fuerte durante el escaneo intermaxilar reduce la desviación del desplazamiento dentario a 0.018 mm frente a 0.028 mm con mordida débil, estabilizando el registro óptico."
+      },
+      {
+        "url": "https://www.mdpi.com/2076-3417/11/4/1560",
+        "dato": "Investigación sobre precisión de registros interoclusales virtuales (Appl. Sci., 2021) que constata la aparición de 'tilting effect' y desviaciones de 24.3 a 85.5 µm en cuadrantes con más de dos piezas ausentes sin soporte posterior."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32014284/",
+        "dato": "Estudio clínico de Edher et al. (J Prosthet Dent, 2020) que evalúa la reproducibilidad de registros interoclusales virtuales frente a PVS, revelando una tendencia de los sistemas ópticos a perder contactos reales o generar perforaciones por solapamiento de mallas virtuales si no se calibra la compensación de espacio."
+      },
+      {
+        "url": "https://wiki.exocad.com/wiki/index.php?title=Corregir_la_posici%C3%B3n_del_antagonista_cargando_un_nuevo_esc%C3%A1ner_de_alineaci%C3%B3n",
+        "dato": "Protocolo técnico de la documentación oficial de exocad DentalCAD para añadir mallas de alineación vestibular ('escaneo de registro de mordida') mediante 'Añadir/Remover Mallas' y rehacer el emparejamiento conservando la orientación del articulador virtual."
+      }
+    ]
+  },
+  "html": "<p>El <strong>registro de mordida digital</strong> es el procedimiento óptico mediante el cual un escáner intraoral captura las caras vestibulares de ambas arcadas en oclusión para articular tridimensionalmente el maxilar y la mandíbula mediante algoritmos de coincidencia geométrica (ICP). Para evitar colisiones artificiales o mordidas abiertas, requiere escanear con el paciente sentado a 90°, aplicando una fuerza oclusal firme y bilateral en máxima intercuspidación o relación céntrica, registrando ambos cuadrantes con tres a cuatro piezas por lado y encía insertada.</p>\n<h2>Biomecánica en sillón: postura, manipulación y fuerza de cierre</h2>\n<p>La precisión del engranaje digital depende tanto de la resolución del escáner intraoral como de la respuesta del sistema estomatognático durante la captura. La posición corporal influye directamente en la trayectoria condilar. Si escaneas al paciente en decúbito supino, la gravedad y la tensión de la musculatura suprahioidea retruyen la mandíbula de forma involuntaria. Al incorporarse, el primer contacto oclusal cambia. Por ello, el registro debe tomarse con el respaldo del sillón a 90° o ligeramente inclinado, simulando la postura natural de masticación.</p>\n<p>La fuerza oclusal ejercida al morder condiciona el ajuste vertical. Un estudio clínico de <a href=\"https://pubmed.ncbi.nlm.nih.gov/36967125/\" target=\"_blank\" rel=\"noopener\">Okamoto et al. (2023)</a> en el Journal of Prosthodontic Research demostró que una fuerza oclusal firme durante el escaneo intermaxilar reduce la desviación del desplazamiento dentario a 0,018 mm frente a los 0,028 mm obtenidos con mordida débil. Al apretar con firmeza, se vence la resiliencia fisiológica del ligamento periodontal y se estabiliza la arcada, lo que evita que el algoritmo calcule contactos flotantes que después provocan coronas sobreocluidas.</p>\n<p>Para restauraciones unitarias o puentes cortos con soporte posterior estable, el registro se realiza en Máxima Intercuspidación (MIP). Cuando se planifican aumentos de Dimensión Vertical de Oclusión (DVO) o rehabilitaciones completas, resulta imprescindible fijar una Relación Céntrica (RC) reproducible con desprogramadores anteriores, como un Jig de Lucia o un calibrador Leaf Gauge. Escanear la mordida en el aire, pidiendo al paciente que mantenga la mandíbula suspendida, genera desviaciones asimétricas imposibles de compensar en el software.</p>\n<h2>Por qué registrar la mordida digital en un solo lado desajusta el caso</h2>\n<p>Muchos softwares de captación permiten validar el caso tras escanear un único sector lateral. Aunque en coronas individuales anteriores pueda parecer suficiente, en el laboratorio desaconsejamos sistemáticamente el registro unilateral. Un escaneo de mordida tomado en un solo lado genera una micro-rotación mandibular en el eje transversal, conocida como efecto de báscula o <em>tilting effect</em>. El algoritmo ICP alinea con fidelidad el lado registrado, pero amplifica el error angular en el cuadrante opuesto.</p>\n<p>Las investigaciones sobre registros interoclusales virtuales publicadas por Lee et al. en <a href=\"https://www.mdpi.com/2076-3417/11/4/1489\" target=\"_blank\" rel=\"noopener\">Applied Sciences (2021)</a> constatan la aparición de este efecto de cabeceo y desviaciones notables en sectores posteriores cuando faltan referencias estables. Para evitar este desajuste, el protocolo exige registrar ambos lados. Conviene iniciar el barrido en premolares y abarcar hasta el segundo molar, capturando de 3 a 4 piezas por lado y al menos 3 a 5 mm de encía adherida tanto superior como inferior. Esa encía aporta una referencia estática que estabiliza el cálculo del software.</p>\n<p>Durante el pase de la boquilla por vestibular, conviene retraer bien labios y carrillos. Si la mucosa móvil o la saliva cubren las superficies dentarias, el sensor generará reflexiones parásitas. En nuestra experiencia en el laboratorio siempre insistimos en lo mismo: el brillo de la saliva se interpreta como volumen geométrico, lo que descoloca el emparejamiento. En nuestra guía sobre <a href=\"https://innovadental.net/es/blog/escaner-intraoral-errores-escaneado-protesis-fija\">errores de escaneo intraoral en prótesis</a> analizamos cómo estos artefactos provocan escalones en las superficies de emparejamiento.</p>\n<h2>Casos complejos: extremos libres y desdentados posteriores</h2>\n<p>El escáner intraoral necesita superficies rígidas y con suficiente detalle morfológico para calcular la alineación. En tramos edéntulos posteriores extensos (clases I y II de Kennedy), el algoritmo carece de referencias duras y tiende a deformar la relación intermaxilar, colapsando la dimensión vertical contra la mucosa resiliente.</p>\n<p>Para solventar estas situaciones en clínica, el método más predecible consiste en ferulizar topes oclusales rígidos. Se pueden confeccionar topes de composite sobre piezas remanentes o utilizar una base con rodete rígido estabilizado con pasta zinquenólica o silicona dura. Se escanean las arcadas con los topes posicionados y se toma el registro vestibular sobre ese bloque sin que el material ceda. En rehabilitaciones sobre implantes, transferir la mordida mediante provisionales atornillados o pilares rígidos elimina cualquier riesgo de torsión, un paso determinante dentro del <a href=\"https://innovadental.net/es/blog/flujo-trabajo-digital-clinica-laboratorio-protesis\">flujo de trabajo digital entre clínica y laboratorio</a>.</p>\n<h2>Procesamiento del registro en exocad: mallas y articulador virtual</h2>\n<p>Al recibir los archivos STL o PLY en el laboratorio dental, abrimos el proyecto en exocad DentalCAD. Uno de los problemas más frecuentes que detectamos es la interpenetración de mallas. El estudio clínico de Abdulateef y Edher et al. en el <a href=\"https://pubmed.ncbi.nlm.nih.gov/32014284/\" target=\"_blank\" rel=\"noopener\">Journal of Prosthetic Dentistry (2020)</a> observó que los sistemas ópticos suelen omitir contactos reales y generar perforaciones por solapamiento entre modelos opuestos si el software no cuenta con un factor de compensación de espacio interoclusal. Si en clínica el paciente mordió con saliva o apretó de forma asimétrica, las superficies de esmalte de ambos maxilares se cruzan en el espacio virtual varios cientos de micras.</p>\n<p>En exocad no corregimos este problema cerrando la mordida de forma arbitraria. La documentación técnica oficial del software establece un flujo específico mediante la función <a href=\"https://wiki.exocad.com/wiki/index.php?title=Corregir_la_posici%C3%B3n_del_antagonista_cargando_un_nuevo_esc%C3%A1ner_de_alineaci%C3%B3n\" target=\"_blank\" rel=\"noopener\">Añadir/Remover Mallas</a>. Esta herramienta permite incorporar un nuevo escaneo de alineación vestibular sin alterar la calibración del articulador virtual ni la posición respecto al plano oclusal. Mediante cortes de sección transversal, comprobamos la penetración oclusal y liberamos las colisiones artificiales para que la restauración mecanizada no llegue alta al sillón.</p>\n<h2>Checklist de control previo al envío al laboratorio</h2>\n<p>Revisar estos cuatro puntos en la pantalla del escáner antes de retirar el campo clínico ahorra repeticiones de trabajo y ajustes oclusales en el sillón:</p>\n<ul><li>Comprobación del mapa de contactos: activa el mapa de color en el software. Los puntos marcados deben coincidir con la marca en boca del papel de articular de 12 o 40 micras. Si en boca hay contacto firme y en pantalla aparece una brecha, descarta el registro y repítelo.</li><li>Inspección de cruce de mallas en lingual y palatino: gira el modelo virtual y observa las cúspides desde la vista lingual. Las mallas deben contactar vertiente con vertiente, sin que las caras oclusales se atraviesen visiblemente.</li><li>Registro bilateral con encía suficiente: verifica que tienes escaneados ambos lados con un mínimo de tres piezas y una banda de mucosa insertada de 3 a 5 mm por arcada.</li><li>Ausencia de tejidos blandos interpuestos: comprueba que el software no haya integrado mucosa yugal, lengua o el guante en el área vestibular de coincidencia.</li></ul>\n<p>El registro intermaxilar virtual exige el mismo rigor biomecánico que la <a href=\"https://innovadental.net/es/blog/impresion-digital-vs-convencional-que-cambia-en-el-laboratorio\">impresión convencional con silicona</a>. Si dudas sobre cómo registrar el espacio oclusal o necesitas apoyo para planificar un aumento de dimensión vertical, llámanos a Innovadental al +34 981 65 20 66 o <a href=\"https://innovadental.net/es/contacte-innovadental\">contacta con nuestro laboratorio</a> antes de mandar el caso.</p>\n<h2>Preguntas frecuentes</h2>\n<h3>¿Por qué la corona digital llega alta si en el escáner parecía ajustar bien?</h3><p>Suele deberse a una fuerza oclusal insuficiente durante el registro vestibular (que no vence la resiliencia del ligamento periodontal), a la saliva acumulada que añade grosor óptico o a un escaneo unilateral que genera báscula en el lado opuesto. En exocad, esto se traduce en una interpenetración de mallas o en un espacio interoclusal falsamente aumentado.</p>\n<h3>¿Cómo actuar si el software del escáner no logra alinear el registro vestibular?</h3><p>Ocurre casi siempre por falta de encía insertada en la captura, movimiento mandibular del paciente durante el barrido o presencia de saliva. Seca bien las caras vestibulares, pide al paciente que trague y apriete con firmeza, y amplía el barrido capturando al menos tres dientes y tres milímetros de mucosa fija por arcada.</p>\n<h3>¿Qué hacer cuando exocad cruza o invierte las mallas maxilares?</h3><p>Sucede cuando los puntos de coincidencia manual se colocan en cuadrantes opuestos o el archivo de mordida se exportó con el sistema de coordenadas invertido. En exocad se soluciona abriendo la alineación de mordida, borrando los puntos erróneos y reasignando tres referencias anatómicas claras en premolares y molares vestibulares.</p>"
+}

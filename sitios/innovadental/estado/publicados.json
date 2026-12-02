@@ -542,5 +542,39 @@
     "publicado": "2026-11-28",
     "simulado": false,
     "borrador": false
+  },
+  {
+    "slug": "registro-de-mordida-digital-escaner-intraoral",
+    "post_id": "529028561121",
+    "url": "https://innovadental.net/es/blog/registro-de-mordida-digital-escaner-intraoral",
+    "titulo": "Registro de mordida digital: protocolo clínico y ajuste en CAD",
+    "titulo_seo": "Registro de mordida digital: protocolo clínico y CAD",
+    "meta_description": "Aprende el protocolo de registro de mordida digital: técnica bilateral, fuerza oclusal y ajuste de mallas en exocad para evitar retoques en clínica.",
+    "keyword": "registro de mordida digital",
+    "cluster": "flujo-digital",
+    "intencion": "procedimiento",
+    "etapa": "consideracion",
+    "prioridad": 92,
+    "palabras": 1145,
+    "h2": 5,
+    "tablas": 0,
+    "faq": 3,
+    "variante": {
+      "experimento": "longitud",
+      "brazo": "A",
+      "descripcion": "Extensión 1000-1300 palabras, directo al grano.",
+      "estrato": "innovadental:flujo-digital"
+    },
+    "foto": "lab-rehabilitacion-anterior-ceramica-oclusion.jpg",
+    "nota_editor": {
+      "utilidad": 10,
+      "rigor": 10,
+      "naturalidad": 9,
+      "seo": 10,
+      "experiencia": 9
+    },
+    "publicado": "2026-12-02",
+    "simulado": false,
+    "borrador": false
   }
 ]

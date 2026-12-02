@@ -98,3 +98,8 @@
 {"t": "2026-11-29T15:15:23", "sitio": "innovadental", "evento": "aprendizaje", "clusters": 12, "hipotesis": 0, "frecuencia_recomendada": 3}
 {"t": "2026-11-29T15:16:00", "sitio": "innovadental", "evento": "investigacion", "nuevos": 15, "en_cola": 22}
 {"t": "2026-11-29T15:16:00", "sitio": "innovadental", "evento": "coste", "usd": 0.0355, "modelo": "gemini-3.8-flash", "entrada": 23878, "salida": 4681, "busquedas": 4}
+{"t": "2026-12-02T01:33:26", "sitio": "innovadental", "evento": "recuperacion", "motivo": "el último día de publicación falló; se publica hoy"}
+{"t": "2026-12-02T01:33:30", "sitio": "innovadental", "evento": "tema_repetido", "slug": "cementado-base-de-titanio-protocolo-laboratorio-clinica", "motivo": "https://innovadental.net/es/blog/base-titanio-vs-aditamento-mecanizado-implantes: El artículo existente sobre bases de titanio vs. aditamento mecanizado ya aborda el uso, ajuste y protocolo clínico-pr"}
+{"t": "2026-12-02T01:37:09", "sitio": "innovadental", "evento": "edicion", "slug": "registro-de-mordida-digital-escaner-intraoral", "intento": 1, "nota_min": 9, "problemas": 3}
+{"t": "2026-12-02T01:37:11", "sitio": "innovadental", "evento": "publicado", "slug": "registro-de-mordida-digital-escaner-intraoral", "url": "https://innovadental.net/es/blog/registro-de-mordida-digital-escaner-intraoral", "palabras": 1145}
+{"t": "2026-12-02T01:37:11", "sitio": "innovadental", "evento": "coste", "usd": 0.1187, "modelo": "gemini-3.8-flash", "entrada": 29377, "salida": 25774, "busquedas": 18}
