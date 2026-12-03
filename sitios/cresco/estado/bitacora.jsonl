@@ -91,3 +91,8 @@
 {"t": "2026-11-30T18:42:33", "sitio": "cresco", "evento": "estatico_publicado", "slug": "pagina-web-para-peluquerias-y-centros-estetica", "archivo": "public/blog/pagina-web-para-peluquerias-y-centros-estetica.html"}
 {"t": "2026-11-30T18:42:33", "sitio": "cresco", "evento": "publicado", "slug": "pagina-web-para-peluquerias-y-centros-estetica", "url": "https://cresco.es/blog/pagina-web-para-peluquerias-y-centros-estetica", "palabras": 1190}
 {"t": "2026-11-30T18:42:33", "sitio": "cresco", "evento": "coste", "usd": 0.0994, "modelo": "gemini-3.8-flash", "entrada": 20977, "salida": 22298, "busquedas": 5}
+{"t": "2026-12-03T06:35:29", "sitio": "cresco", "evento": "edicion", "slug": "web-kit-digital-no-funciona-solucion", "intento": 1, "nota_min": 9, "problemas": 4}
+{"t": "2026-12-03T06:38:04", "sitio": "cresco", "evento": "edicion", "slug": "web-kit-digital-no-funciona-solucion", "intento": 2, "nota_min": 9, "problemas": 0}
+{"t": "2026-12-03T06:38:06", "sitio": "cresco", "evento": "estatico_publicado", "slug": "web-kit-digital-no-funciona-solucion", "archivo": "public/blog/web-kit-digital-no-funciona-solucion.html"}
+{"t": "2026-12-03T06:38:06", "sitio": "cresco", "evento": "publicado", "slug": "web-kit-digital-no-funciona-solucion", "url": "https://cresco.es/blog/web-kit-digital-no-funciona-solucion", "palabras": 1459}
+{"t": "2026-12-03T06:38:06", "sitio": "cresco", "evento": "coste", "usd": 0.1827, "modelo": "gemini-3.8-flash", "entrada": 28834, "salida": 42962, "busquedas": 12}

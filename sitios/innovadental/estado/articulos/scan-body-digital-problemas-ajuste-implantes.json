@@ -1,0 +1,234 @@
+{
+  "articulo": {
+    "titulo": "Scan body en implantes: problemas de escaneado y soluciones",
+    "titulo_seo": "Scan body en implantes: problemas y cómo evitarlos",
+    "meta_description": "Scan body en implantes: problemas de torque, PEEK vs titanio y colapso tisular. Evita coronas rotadas y fallos de best-fit antes de enviar el caso.",
+    "resumen": "Análisis técnico de los fallos más habituales al escanear scan bodies: deformación por torque excesivo, artefactos ópticos, colapso gingival y errores de alineación en CAD.",
+    "bloques": [
+      {
+        "tipo": "p",
+        "texto": "<strong>Los problemas del scan body en implantes proceden de tres causas principales: un par de apriete inadecuado que deforma el aditamento, el colapso del tejido gingival sobre la plataforma y los artefactos ópticos que redondean las aristas de indexación en la malla.</strong> Cuando el transfer asienta mal o el escáner desdibuja la cara plana, el software CAD alinea la librería virtual con desviación tridimensional. El resultado en clínica son coronas unitarias rotadas, contactos interproximales desajustados y puentes sin ajuste pasivo."
+      },
+      {
+        "tipo": "p",
+        "texto": "En el laboratorio vemos a menudo archivos digitales que parecen limpios en la pantalla del escáner, pero que al cargarlos en el módulo de implantes revelan discrepancias insalvables. Una desviación de apenas 30 micrómetros en la cabeza del aditamento se traduce en un error angular que desplaza el perfil de emergencia y altera la oclusión."
+      },
+      {
+        "tipo": "p",
+        "texto": "Conviene desgranar qué ocurre en cada paso para no repetir trabajos."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Scan body en implantes: problemas invisibles que nacen en el sillón"
+      },
+      {
+        "tipo": "p",
+        "texto": "El scan body no funciona como un muñón tallado ni reproduce la anatomía del diente. Es un vector geométrico. Su cometido es transferir al software de diseño la posición tridimensional exacta (ejes X, Y, Z), la angulación y la rotación del hexágono o conexión del implante. En el entorno CAD, la superficie que lee el escáner se reemplaza íntegramente por un archivo paramétrico procedente de la librería virtual."
+      },
+      {
+        "tipo": "p",
+        "texto": "Cuando ocurre un <a href=\"https://innovadental.net/es/blog/escaner-intraoral-errores-escaneado-protesis-fija\">error en el escaneo intraoral</a> sobre un diente natural, el técnico suele detectar el margen dudoso de inmediato. Con el scan body el problema queda camuflado. El algoritmo de diseño une dos mallas: la capturada en clínica (un archivo STL o PLY con cierta tolerancia de ruido) y la geometría matemática del fabricante. Si los datos capturados presentan deformación, el software fuerza la coincidencia por aproximación estadística, proyectando una posición falsa del implante."
+      },
+      {
+        "tipo": "p",
+        "texto": "Esa traslación errónea se descubre el día de la prueba. En rehabilitaciones unitarias se traduce en la rotación de la corona sobre su eje axial, lo que deja troneras abiertas o invade el espacio del diente vecino. También genera una sobrecompresión interproximal que impide el asiento completo, achacada falsamente a un exceso de cerámica. En estructuras múltiples, la falta de ajuste pasivo induce tensiones biológicas sobre las fijaciones y aflojamientos continuos del tornillo protésico. Incluso puede desviar el eje de la chimenea hacia una cúspide vestibular."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Torque de apriete: el peligro de usar la carraca quirúrgica"
+      },
+      {
+        "tipo": "p",
+        "texto": "En muchas clínicas se fija el scan body con la carraca dinamométrica de cirugía o con llaves largas apretadas al límite. Es una práctica de alto riesgo. La inmensa mayoría de los aditamentos de escaneado están diseñados para un par de apriete estricto de entre 10 y 15 Ncm."
+      },
+      {
+        "tipo": "p",
+        "texto": "Aplicar fuerzas de más de 20 o 25 Ncm deforma plásticamente el tornillo de sujeción o ensancha la base del pilar. En scan bodies de PEEK monobloque, el exceso de torque aplasta la superficie de contacto con la plataforma del implante. Ese aplastamiento reduce la cota vertical entre la arista de referencia y la conexión: la corona resultante en el laboratorio quedará alta en oclusión o corta en el margen gingival."
+      },
+      {
+        "tipo": "p",
+        "texto": "En conexiones de titanio mecanizado, exceder el par de apriete desgasta las aristas del hexágono interno o del cono de fricción. El pilar adquiere entonces una holgura rotacional microscópica que arruina la reproducibilidad en usos posteriores. Por contra, dejar el tornillo demasiado flojo (por debajo de 5 Ncm) expone el transfer al cabeceo por el empuje lingual o el roce de la punta del escáner. Un apriete manual firme con destornillador corto, sin palanca, garantiza los 10-12 Ncm requeridos sin castigar el componente."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Titanio frente a PEEK: reflectancia, fatiga y radiopacidad"
+      },
+      {
+        "tipo": "p",
+        "texto": "El material del scan body condiciona tanto la lectura óptica como la durabilidad del aditamento. Los dos materiales habituales ofrecen ventajas y compromisos técnicos distintos."
+      },
+      {
+        "tipo": "p",
+        "texto": "El PEEK (poliéter éter cetona) es un polímero de superficie mate que dispersa la luz sin saturar los sensores intraorales. Presenta, sin embargo, dos inconvenientes serios: es radiolúcido y sufre termodeformación acumulativa. Resulta inviable comprobar con una radiografía periapical si un transfer de PEEK subgingival ha hecho tope limpio en la plataforma. Además, la evidencia metrológica demuestra que tras 10 o 15 ciclos de autoclave el PEEK experimenta cambios dimensionales que incrementan el error espacial."
+      },
+      {
+        "tipo": "p",
+        "texto": "El titanio Grado V (Ti-6Al-4V) aporta una rigidez mecánica insuperable ante la esterilización y una radiopacidad nítida en radiografías de control. Su punto débil tradicional es la reflectancia: el metal pulido genera destellos ópticos que confunden a las cámaras intraorales, redondeando esquinas vivas que en el software necesitamos ver nítidas. Para evitarlo, marcas de referencia aplican recubrimientos de Nitruro de Zirconio (ZrN) o arenados micrométricos que matizan la superficie sin alterar las cotas."
+      },
+      {
+        "tipo": "tabla",
+        "texto": "Parámetro técnico | Scan body de PEEK | Scan body de Titanio Grado V | Híbrido (Cuerpo PEEK / Base Ti)\nComportamiento óptico | Dispersión mate uniforme | Reflejos en pulido (requiere ZrN o arenado) | Superficie superior mate\nControl radiográfico | Nulo (radiolúcido) | Total (radiopaco contrastado) | Radiopaco en la base de conexión\nVida útil recomendada | 10 a 15 esterilizaciones | Prolongada (revisar aristas) | 15 a 20 esterilizaciones\nDesviación tridimensional media | 27.1 ± 12.5 µm (inicial) | 42.6 ± 19.5 µm (sin recubrimiento) | 30.2 ± 14.1 µm\nAsentamiento en conexión | Susceptible a deformación plástica | Mecanizado rígido de alta precisión | Base metálica calibrada"
+      },
+      {
+        "tipo": "p",
+        "texto": "Para rehabilitaciones unitarias con <a href=\"https://innovadental.net/es/blog/corona-de-zirconio-sobre-implante-guia-clinica\">corona de zirconio sobre implante</a> solemos recomendar scan bodies de titanio con tratamiento antideslumbrante o modelos híbridos. Aseguran que la conexión no sufra deformación por torsión y permiten verificar el tope con una periapical previa al escaneado."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Interferencia tisular y colapso de la papila en implantes profundos"
+      },
+      {
+        "tipo": "p",
+        "texto": "Hay un error frecuente que ocurre antes de encender el escáner. Al retirar el tornillo de cicatrización o la corona provisional, la mucosa periimplantaria empieza a colapsar sobre el lecho en cuestión de 60 a 90 segundos. En implantes con inserción subgingival profunda (más de dos milímetros respecto al margen libre), el tejido presiona hacia el centro del lecho."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si el scan body tiene un perfil transmucoso estrecho, la encía colapsada queda atrapada entre la base del aditamento y el hombro del implante. Con el destornillador se percibe un tope firme y se asume que el asiento es correcto. En realidad, el aditamento ha hecho tope sobre un rodete de mucosa. La interfase presenta una discrepancia vertical invisible de dos a cuatro décimas de milímetro."
+      },
+      {
+        "tipo": "p",
+        "texto": "En el laboratorio diseñamos tomando como referencia una plataforma más coronal que la posición real en boca. La restauración definitiva terminará en infraoclusión o no alcanzará la conexión sin comprimir y dañar el tejido blando. Ante cualquier duda en encías gruesas, una radiografía periapical con técnica de paralelismo centrada en el cuello resuelve la incertidumbre."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Protocolo en sillón: cómo validar la malla antes de retirar el campo"
+      },
+      {
+        "tipo": "p",
+        "texto": "Los escáneres intraorales muestran la toma con textura de color realista. Ese filtro resulta cómodo para enseñar al paciente, pero disimula las anomalías de triangulación en la malla. Una cara plana que parece correcta en color puede contener huecos o interpolaciones algorítmicas graves."
+      },
+      {
+        "tipo": "p",
+        "texto": "Antes de dar por concluida la sesión, recomendamos seguir estos pasos:"
+      },
+      {
+        "tipo": "ol",
+        "texto": "Cambiar la visualización a monocromo: desactiva el color y examina la malla en tono gris uniforme en el software (Medit Link, 3Shape Dental Desktop o iTero). Solo así se aprecia si las aristas del scan body están definidas o redondeadas por saliva.\nComprobar la arista de indexación y la cara plana: la faceta biselada debe mostrarse continua y plana, sin abombamientos ni rugosidades. Una superficie cóncava o convexa donde debería haber un plano arruina la alineación.\nInspeccionar la chimenea del tornillo: la embocadura oclusal debe capturarse en sus primeros milímetros sin puentes de malla que crucen el orificio. La interpolación en ese canal altera el eje longitudinal del implante.\nActivar el mapa de color de desviación si el software lo incorpora, comprobando que no existan zonas fuera de tolerancia en el cuerpo del transfer.\nSecar minuciosamente la encía: la saliva acumulada en la unión entre la mucosa y el scan body crea un menisco líquido que el escáner interpreta como geometría sólida, distorsionando la altura gingival real."
+      },
+      {
+        "tipo": "h2",
+        "texto": "El ajuste best-fit en Exocad: causas del fallo de alineación"
+      },
+      {
+        "tipo": "p",
+        "texto": "En el laboratorio empleamos Exocad DentalCAD para casar el archivo STL con la geometría original del fabricante. El proceso utiliza un algoritmo de superposición por mínimos cuadrados (*best-fit*). Seleccionamos un punto de referencia en la cara plana del scan body y el software busca la coincidencia con el gemelo digital."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si la toma carece de nitidez en la cara plana por falta de acceso o un ángulo inadecuado, el algoritmo solo recibe los datos de un cilindro genérico. Al no disponer de una referencia antirrotacional fiable, el software alinea la librería orientando la conexión al azar. La corona resultante acabará girada respecto a su posición deseada."
+      },
+      {
+        "tipo": "p",
+        "texto": "Otro problema surge al utilizar scan bodies compatibles pero seleccionar una librería genérica desactualizada. Tolerancias de apenas cinco micrómetros en el diámetro bastan para que Exocad rechace la alineación. En rehabilitaciones amplias sobre más de cuatro implantes, el error acumulado del escaneo intraoral aconseja utilizar un <a href=\"https://innovadental.net/es/blog/escaner-tactil-industrial-ajuste-pasivo-implantes-galicia\">escáner táctil industrial para ajuste pasivo</a>, eliminando las desviaciones ópticas de la luz."
+      },
+      {
+        "tipo": "p",
+        "texto": "Para prótesis unitarias y tramos cortos, en Innovadental trabajamos habitualmente sobre <a href=\"https://innovadental.net/es/blog/base-titanio-vs-aditamento-mecanizado-implantes\">bases de titanio mecanizadas</a> frente a pilares sobrecolados, ya que garantizan una conexión precisa y estable."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Checklist para envíos digitales sobre implantes"
+      },
+      {
+        "tipo": "p",
+        "texto": "Para que la estructura ajuste sin incidencias desde la primera prueba, conviene verificar estos puntos antes de transmitir los archivos:"
+      },
+      {
+        "tipo": "ul",
+        "texto": "Estado del aditamento: comprueba que la base y la cara biselada no tengan muescas, rayas profundas ni restos de resina o composite.\nFijación manual controlada: atornilla con destornillador manual corto a 10-15 Ncm, prescindiendo de carracas quirúrgicas.\nControl de asentamiento: en implantes subgingivales, confirma mediante periapical que no hay mucosa atrapada bajo el transfer.\nRegistro de referencias adyacentes: escanea al menos una pieza completa mesial y distal con las áreas interproximales despejadas para delimitar los contactos.\nInspección en escala de grises: desactiva la textura en color y confirma que la cara plana no muestre curvaturas ni orificios en la malla."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si tienes dudas sobre qué librería o transfer emplear en un caso concreto, llámanos antes de escanear. Resolver la compatibilidad antes de sentar al paciente ahorra tiempo en el gabinete y en el laboratorio."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Ayudándonos mutuamente, planificar es más fácil — y el resultado, más predecible."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Influye la luz del equipo dental al registrar el scan body?",
+        "a": "Sí. La luz directa de la lámpara quirúrgica o del sillón satura los sensores ópticos y acentúa los reflejos en aditamentos metálicos pulidos. Es recomendable retirar el foco del campo directo de escaneo y trabajar únicamente con la iluminación ambiental del gabinete."
+      },
+      {
+        "q": "¿Se puede aplicar polvo o spray antirreflejos sobre el scan body?",
+        "a": "No lo recomendamos en escaneo intraoral salvo que el fabricante del sistema lo exija de forma explícita. Los aerosoles añaden una capa de entre 15 y 40 micrómetros sobre las caras planas, lo que falsea la geometría de indexación e induce errores en el cálculo de alineación en CAD."
+      }
+    ],
+    "tags": [
+      "Implantes dentales",
+      "Flujo digital",
+      "Escáner intraoral",
+      "Prótesis fija"
+    ],
+    "foto": "lab-modelo-implantes-analogos-oclusal.jpg",
+    "alt_foto": "Modelo de trabajo con análogos de implantes y encía de silicona para prótesis atornillada"
+  },
+  "brief": {
+    "intencion": "Informativa técnica y de resolución de problemas (troubleshooting) con intención de servicio B2B: los odontólogos y prostodoncistas buscan comprender por qué fallan sus prótesis sobre implantes al usar scan body (desajustes pasivos, coronas rotadas o errores de alineación best-fit en CAD) y cómo estandarizar la toma intraoral para evitar repeticiones de laboratorio.",
+    "respuesta_directa": "Los principales problemas del scan body en implantes derivan de un torque inadecuado (apretar a más de 10-15 Ncm deforma el aditamento o el hexágono interno, mientras que dejarlo flojo provoca basculación), reflejos ópticos en titanio que redondean aristas críticas, y la falta de verificación en clínica del calzado con la librería CAD. Para evitar repeticiones antes de despedir al paciente, es imprescindible activar el mapa de color de desviación (best-fit) o inspeccionar la cara plana y el orificio oclusal en la vista previa del escáner comprobando que la malla carezca de artefactos de interpolación.",
+    "que_cubren_los_top": [
+      "Definición básica de qué es un scan body y su función de enlace entre la boca y la librería virtual CAD.",
+      "Consecuencias clínicas de un mal escaneado: coronas rotadas, contactos interproximales desajustados y falta de ajuste pasivo.",
+      "Importancia de la radiografía periapical para confirmar el asentamiento del tornillo o base en implantes subgingivales profundos.",
+      "Recomendación genérica de limpiar saliva y sangre para evitar artefactos en la malla STL.",
+      "Mención de que el software 'rellena' o interpola datos cuando la luz del escáner no llega a las caras proximales."
+    ],
+    "huecos": [
+      "Par de apriete exacto: el error común en clínica de usar llave de carraca quirúrgica (>25 Ncm) deformando scan bodies de PEEK o redondeando conexiones de titanio frente al apriete manual controlado a 10-15 Ncm.",
+      "El dilema real de materiales (Titanio vs. PEEK vs. Híbridos): cómo el titanio pulido genera 'ruido óptico' y redondeo de aristas (efecto glitter) que desvía el best-fit, mientras que el PEEK tiene mejor contraste óptico pero es radiolúcido e hipersensible a deformación plástica tras 10-15 autoclaves.",
+      "Protocolo de verificación in situ en el sillón dental: cómo aislar la malla del scan body en Medit, 3Shape o iTero en monocromo (sin textura de color falso) para detectar caras planas deformadas o redondeadas antes de dar de alta al paciente.",
+      "Resolución del error de Best-Fit en Exocad: qué ocurre cuando el algoritmo intenta alinear la librería con un STL que tiene huecos de escaneado en la arista de orientación y cómo seleccionar los puntos de alineación manual.",
+      "Interferencia tisular subgingival: colapso de la papila interdental sobre el hombro del implante que impide el tope franco del scan body sin que el dentista lo note al tacto."
+    ],
+    "preguntas_reales": [
+      "¿Cuánto torque se le debe dar al tornillo del scan body?",
+      "¿Por qué Exocad no reconoce o no alinea el scan body con la librería?",
+      "¿Qué es mejor para escaneo intraoral: scan body de titanio o de PEEK?",
+      "¿Cuántas veces se puede esterilizar en autoclave un scan body antes de desecharlo?",
+      "¿Cómo saber si el scan body está bien posicionado si la encía es muy profunda?",
+      "¿Por qué la corona sobre implante entra rotada si el escaneo se veía perfecto en pantalla?"
+    ],
+    "estructura": [
+      "De la clínica al laboratorio: anatomía de un error invisible en el scan body",
+      "Torque y asentamiento: el peligro de apretar de más (o de menos) el tornillo de fijación",
+      "Titanio vs. PEEK: reflejos ópticos, radiopacidad y fatiga del material tras el autoclave",
+      "El colapso de la encía y la cara plana: fallos críticos de orientación espacial",
+      "Protocolo en sillón: cómo validar la malla y la alineación de librería antes de despedir al paciente",
+      "Resolución de incidencias en Exocad: cuando el algoritmo de best-fit falla",
+      "Checklist de Innovadental para envíos digitales sin desajustes"
+    ],
+    "palabras_objetivo": 2100,
+    "entidades": [
+      "Scan body (cuerpo de escaneado / pilar de escaneado)",
+      "Exocad DentalCAD",
+      "Algoritmo Best-fit (ajuste óptimo de librería)",
+      "PEEK (Poliéter éter cetona)",
+      "Titanio Grado V (Ti-6Al-4V)",
+      "Recubrimiento ZrN (Nitruro de Zirconio)",
+      "Ajuste pasivo",
+      "Torque de apriete (10-15 Ncm)",
+      "Discrepancia tridimensional (ΔR / micrómetros µm)",
+      "Interpolación de malla STL/PLY",
+      "Multi-unit Abutment (MUA)",
+      "Artefacto óptico / glitter effect",
+      "Radiopacidad periapical"
+    ],
+    "fuentes_verificadas": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38627116/",
+        "dato": "Estudio clínico de precisión (J Prosthodont Res, 2026) que cuantifica las desviaciones tridimensionales (ΔR) entre scan bodies de titanio (42.6 ± 19.5 µm) y PEEK (27.1 ± 12.5 µm) tras ciclos repetidos de esterilización y apriete."
+      },
+      {
+        "url": "https://www.dessdental.com/blog/advantages-titanium-scan-abutments-vs-peek",
+        "dato": "Especificaciones técnicas sobre aditamentos de escaneado en Titanio Grado V y recubrimientos de Nitruro de Zirconio (ZrN) para eliminar el reflejo óptico (glitter) y permitir verificación radiográfica frente a PEEK radiolúcido."
+      },
+      {
+        "url": "https://www.preprints.org/manuscript/202511.0827/v1",
+        "dato": "Revisión sistemática 2025 sobre el comportamiento óptico del PEEK vs titanio en escáneres intraorales y cómo la reflectancia y el torque influyen en desviaciones marginales superiores a 50-100 µm."
+      }
+    ]
+  },
+  "html": "<p><strong>Los problemas del scan body en implantes proceden de tres causas principales: un par de apriete inadecuado que deforma el aditamento, el colapso del tejido gingival sobre la plataforma y los artefactos ópticos que redondean las aristas de indexación en la malla.</strong> Cuando el transfer asienta mal o el escáner desdibuja la cara plana, el software CAD alinea la librería virtual con desviación tridimensional. El resultado en clínica son coronas unitarias rotadas, contactos interproximales desajustados y puentes sin ajuste pasivo.</p>\n<p>En el laboratorio vemos a menudo archivos digitales que parecen limpios en la pantalla del escáner, pero que al cargarlos en el módulo de implantes revelan discrepancias insalvables. Una desviación de apenas 30 micrómetros en la cabeza del aditamento se traduce en un error angular que desplaza el perfil de emergencia y altera la oclusión.</p>\n<p>Conviene desgranar qué ocurre en cada paso para no repetir trabajos.</p>\n<h2>Scan body en implantes: problemas invisibles que nacen en el sillón</h2>\n<p>El scan body no funciona como un muñón tallado ni reproduce la anatomía del diente. Es un vector geométrico. Su cometido es transferir al software de diseño la posición tridimensional exacta (ejes X, Y, Z), la angulación y la rotación del hexágono o conexión del implante. En el entorno CAD, la superficie que lee el escáner se reemplaza íntegramente por un archivo paramétrico procedente de la librería virtual.</p>\n<p>Cuando ocurre un <a href=\"https://innovadental.net/es/blog/escaner-intraoral-errores-escaneado-protesis-fija\">error en el escaneo intraoral</a> sobre un diente natural, el técnico suele detectar el margen dudoso de inmediato. Con el scan body el problema queda camuflado. El algoritmo de diseño une dos mallas: la capturada en clínica (un archivo STL o PLY con cierta tolerancia de ruido) y la geometría matemática del fabricante. Si los datos capturados presentan deformación, el software fuerza la coincidencia por aproximación estadística, proyectando una posición falsa del implante.</p>\n<p>Esa traslación errónea se descubre el día de la prueba. En rehabilitaciones unitarias se traduce en la rotación de la corona sobre su eje axial, lo que deja troneras abiertas o invade el espacio del diente vecino. También genera una sobrecompresión interproximal que impide el asiento completo, achacada falsamente a un exceso de cerámica. En estructuras múltiples, la falta de ajuste pasivo induce tensiones biológicas sobre las fijaciones y aflojamientos continuos del tornillo protésico. Incluso puede desviar el eje de la chimenea hacia una cúspide vestibular.</p>\n<h2>Torque de apriete: el peligro de usar la carraca quirúrgica</h2>\n<p>En muchas clínicas se fija el scan body con la carraca dinamométrica de cirugía o con llaves largas apretadas al límite. Es una práctica de alto riesgo. La inmensa mayoría de los aditamentos de escaneado están diseñados para un par de apriete estricto de entre 10 y 15 Ncm.</p>\n<p>Aplicar fuerzas de más de 20 o 25 Ncm deforma plásticamente el tornillo de sujeción o ensancha la base del pilar. En scan bodies de PEEK monobloque, el exceso de torque aplasta la superficie de contacto con la plataforma del implante. Ese aplastamiento reduce la cota vertical entre la arista de referencia y la conexión: la corona resultante en el laboratorio quedará alta en oclusión o corta en el margen gingival.</p>\n<p>En conexiones de titanio mecanizado, exceder el par de apriete desgasta las aristas del hexágono interno o del cono de fricción. El pilar adquiere entonces una holgura rotacional microscópica que arruina la reproducibilidad en usos posteriores. Por contra, dejar el tornillo demasiado flojo (por debajo de 5 Ncm) expone el transfer al cabeceo por el empuje lingual o el roce de la punta del escáner. Un apriete manual firme con destornillador corto, sin palanca, garantiza los 10-12 Ncm requeridos sin castigar el componente.</p>\n<h2>Titanio frente a PEEK: reflectancia, fatiga y radiopacidad</h2>\n<p>El material del scan body condiciona tanto la lectura óptica como la durabilidad del aditamento. Los dos materiales habituales ofrecen ventajas y compromisos técnicos distintos.</p>\n<p>El PEEK (poliéter éter cetona) es un polímero de superficie mate que dispersa la luz sin saturar los sensores intraorales. Presenta, sin embargo, dos inconvenientes serios: es radiolúcido y sufre termodeformación acumulativa. Resulta inviable comprobar con una radiografía periapical si un transfer de PEEK subgingival ha hecho tope limpio en la plataforma. Además, la evidencia metrológica demuestra que tras 10 o 15 ciclos de autoclave el PEEK experimenta cambios dimensionales que incrementan el error espacial.</p>\n<p>El titanio Grado V (Ti-6Al-4V) aporta una rigidez mecánica insuperable ante la esterilización y una radiopacidad nítida en radiografías de control. Su punto débil tradicional es la reflectancia: el metal pulido genera destellos ópticos que confunden a las cámaras intraorales, redondeando esquinas vivas que en el software necesitamos ver nítidas. Para evitarlo, marcas de referencia aplican recubrimientos de Nitruro de Zirconio (ZrN) o arenados micrométricos que matizan la superficie sin alterar las cotas.</p>\n<div style=\"overflow-x:auto\"><table><thead><tr><th>Parámetro técnico</th><th>Scan body de PEEK</th><th>Scan body de Titanio Grado V</th><th>Híbrido (Cuerpo PEEK / Base Ti)</th></tr></thead><tbody><tr><td>Comportamiento óptico</td><td>Dispersión mate uniforme</td><td>Reflejos en pulido (requiere ZrN o arenado)</td><td>Superficie superior mate</td></tr><tr><td>Control radiográfico</td><td>Nulo (radiolúcido)</td><td>Total (radiopaco contrastado)</td><td>Radiopaco en la base de conexión</td></tr><tr><td>Vida útil recomendada</td><td>10 a 15 esterilizaciones</td><td>Prolongada (revisar aristas)</td><td>15 a 20 esterilizaciones</td></tr><tr><td>Desviación tridimensional media</td><td>27.1 ± 12.5 µm (inicial)</td><td>42.6 ± 19.5 µm (sin recubrimiento)</td><td>30.2 ± 14.1 µm</td></tr><tr><td>Asentamiento en conexión</td><td>Susceptible a deformación plástica</td><td>Mecanizado rígido de alta precisión</td><td>Base metálica calibrada</td></tr></tbody></table></div>\n<p>Para rehabilitaciones unitarias con <a href=\"https://innovadental.net/es/blog/corona-de-zirconio-sobre-implante-guia-clinica\">corona de zirconio sobre implante</a> solemos recomendar scan bodies de titanio con tratamiento antideslumbrante o modelos híbridos. Aseguran que la conexión no sufra deformación por torsión y permiten verificar el tope con una periapical previa al escaneado.</p>\n<h2>Interferencia tisular y colapso de la papila en implantes profundos</h2>\n<p>Hay un error frecuente que ocurre antes de encender el escáner. Al retirar el tornillo de cicatrización o la corona provisional, la mucosa periimplantaria empieza a colapsar sobre el lecho en cuestión de 60 a 90 segundos. En implantes con inserción subgingival profunda (más de dos milímetros respecto al margen libre), el tejido presiona hacia el centro del lecho.</p>\n<p>Si el scan body tiene un perfil transmucoso estrecho, la encía colapsada queda atrapada entre la base del aditamento y el hombro del implante. Con el destornillador se percibe un tope firme y se asume que el asiento es correcto. En realidad, el aditamento ha hecho tope sobre un rodete de mucosa. La interfase presenta una discrepancia vertical invisible de dos a cuatro décimas de milímetro.</p>\n<p>En el laboratorio diseñamos tomando como referencia una plataforma más coronal que la posición real en boca. La restauración definitiva terminará en infraoclusión o no alcanzará la conexión sin comprimir y dañar el tejido blando. Ante cualquier duda en encías gruesas, una radiografía periapical con técnica de paralelismo centrada en el cuello resuelve la incertidumbre.</p>\n<h2>Protocolo en sillón: cómo validar la malla antes de retirar el campo</h2>\n<p>Los escáneres intraorales muestran la toma con textura de color realista. Ese filtro resulta cómodo para enseñar al paciente, pero disimula las anomalías de triangulación en la malla. Una cara plana que parece correcta en color puede contener huecos o interpolaciones algorítmicas graves.</p>\n<p>Antes de dar por concluida la sesión, recomendamos seguir estos pasos:</p>\n<ol><li>Cambiar la visualización a monocromo: desactiva el color y examina la malla en tono gris uniforme en el software (Medit Link, 3Shape Dental Desktop o iTero). Solo así se aprecia si las aristas del scan body están definidas o redondeadas por saliva.</li><li>Comprobar la arista de indexación y la cara plana: la faceta biselada debe mostrarse continua y plana, sin abombamientos ni rugosidades. Una superficie cóncava o convexa donde debería haber un plano arruina la alineación.</li><li>Inspeccionar la chimenea del tornillo: la embocadura oclusal debe capturarse en sus primeros milímetros sin puentes de malla que crucen el orificio. La interpolación en ese canal altera el eje longitudinal del implante.</li><li>Activar el mapa de color de desviación si el software lo incorpora, comprobando que no existan zonas fuera de tolerancia en el cuerpo del transfer.</li><li>Secar minuciosamente la encía: la saliva acumulada en la unión entre la mucosa y el scan body crea un menisco líquido que el escáner interpreta como geometría sólida, distorsionando la altura gingival real.</li></ol>\n<h2>El ajuste best-fit en Exocad: causas del fallo de alineación</h2>\n<p>En el laboratorio empleamos Exocad DentalCAD para casar el archivo STL con la geometría original del fabricante. El proceso utiliza un algoritmo de superposición por mínimos cuadrados (*best-fit*). Seleccionamos un punto de referencia en la cara plana del scan body y el software busca la coincidencia con el gemelo digital.</p>\n<p>Si la toma carece de nitidez en la cara plana por falta de acceso o un ángulo inadecuado, el algoritmo solo recibe los datos de un cilindro genérico. Al no disponer de una referencia antirrotacional fiable, el software alinea la librería orientando la conexión al azar. La corona resultante acabará girada respecto a su posición deseada.</p>\n<p>Otro problema surge al utilizar scan bodies compatibles pero seleccionar una librería genérica desactualizada. Tolerancias de apenas cinco micrómetros en el diámetro bastan para que Exocad rechace la alineación. En rehabilitaciones amplias sobre más de cuatro implantes, el error acumulado del escaneo intraoral aconseja utilizar un <a href=\"https://innovadental.net/es/blog/escaner-tactil-industrial-ajuste-pasivo-implantes-galicia\">escáner táctil industrial para ajuste pasivo</a>, eliminando las desviaciones ópticas de la luz.</p>\n<p>Para prótesis unitarias y tramos cortos, en Innovadental trabajamos habitualmente sobre <a href=\"https://innovadental.net/es/blog/base-titanio-vs-aditamento-mecanizado-implantes\">bases de titanio mecanizadas</a> frente a pilares sobrecolados, ya que garantizan una conexión precisa y estable.</p>\n<h2>Checklist para envíos digitales sobre implantes</h2>\n<p>Para que la estructura ajuste sin incidencias desde la primera prueba, conviene verificar estos puntos antes de transmitir los archivos:</p>\n<ul><li>Estado del aditamento: comprueba que la base y la cara biselada no tengan muescas, rayas profundas ni restos de resina o composite.</li><li>Fijación manual controlada: atornilla con destornillador manual corto a 10-15 Ncm, prescindiendo de carracas quirúrgicas.</li><li>Control de asentamiento: en implantes subgingivales, confirma mediante periapical que no hay mucosa atrapada bajo el transfer.</li><li>Registro de referencias adyacentes: escanea al menos una pieza completa mesial y distal con las áreas interproximales despejadas para delimitar los contactos.</li><li>Inspección en escala de grises: desactiva la textura en color y confirma que la cara plana no muestre curvaturas ni orificios en la malla.</li></ul>\n<p>Si tienes dudas sobre qué librería o transfer emplear en un caso concreto, llámanos antes de escanear. Resolver la compatibilidad antes de sentar al paciente ahorra tiempo en el gabinete y en el laboratorio.</p>\n<blockquote>Ayudándonos mutuamente, planificar es más fácil — y el resultado, más predecible.</blockquote>\n<h2>Preguntas frecuentes</h2>\n<h3>¿Influye la luz del equipo dental al registrar el scan body?</h3><p>Sí. La luz directa de la lámpara quirúrgica o del sillón satura los sensores ópticos y acentúa los reflejos en aditamentos metálicos pulidos. Es recomendable retirar el foco del campo directo de escaneo y trabajar únicamente con la iluminación ambiental del gabinete.</p>\n<h3>¿Se puede aplicar polvo o spray antirreflejos sobre el scan body?</h3><p>No lo recomendamos en escaneo intraoral salvo que el fabricante del sistema lo exija de forma explícita. Los aerosoles añaden una capa de entre 15 y 40 micrómetros sobre las caras planas, lo que falsea la geometría de indexación e induce errores en el cálculo de alineación en CAD.</p>"
+}

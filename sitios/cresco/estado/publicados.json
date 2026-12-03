@@ -440,5 +440,39 @@
     "publicado": "2026-11-30",
     "simulado": false,
     "borrador": false
+  },
+  {
+    "slug": "web-kit-digital-no-funciona-solucion",
+    "post_id": "web-kit-digital-no-funciona-solucion",
+    "url": "https://cresco.es/blog/web-kit-digital-no-funciona-solucion",
+    "titulo": "Web del Kit Digital no funciona: por qué falla y cómo resolverlo",
+    "titulo_seo": "Web del Kit Digital no funciona: motivos y soluciones",
+    "meta_description": "Si tu web del Kit Digital no funciona ni te trae llamadas, descubre por qué fallan estas páginas subvencionadas y cómo conseguir clientes en tu ciudad.",
+    "keyword": "web del kit digital no funciona",
+    "cluster": "subvenciones-y-alternativas",
+    "intencion": "informativa",
+    "etapa": "consideracion",
+    "prioridad": 89,
+    "palabras": 1459,
+    "h2": 6,
+    "tablas": 1,
+    "faq": 3,
+    "variante": {
+      "experimento": "longitud",
+      "brazo": "A",
+      "descripcion": "Extensión 1000-1300 palabras, directo al grano.",
+      "estrato": "cresco:subvenciones-y-alternativas"
+    },
+    "foto": "lapacar.jpg",
+    "nota_editor": {
+      "utilidad": 10,
+      "rigor": 10,
+      "naturalidad": 10,
+      "seo": 10,
+      "experiencia": 9
+    },
+    "publicado": "2026-12-03",
+    "simulado": false,
+    "borrador": false
   }
 ]

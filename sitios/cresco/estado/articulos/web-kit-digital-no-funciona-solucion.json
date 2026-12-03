@@ -1,0 +1,210 @@
+{
+  "articulo": {
+    "titulo": "Web del Kit Digital no funciona: por qué falla y cómo resolverlo",
+    "titulo_seo": "Web del Kit Digital no funciona: motivos y soluciones",
+    "meta_description": "Si tu web del Kit Digital no funciona ni te trae llamadas, descubre por qué fallan estas páginas subvencionadas y cómo conseguir clientes en tu ciudad.",
+    "resumen": "Si tu web del Kit Digital no genera llamadas ni visitas, se diseñó para cumplir un trámite y no para captar negocio. Te explicamos cómo salir de ese punto muerto.",
+    "bloques": [
+      {
+        "tipo": "p",
+        "texto": "<strong>Si tu web del Kit Digital no funciona ni te trae clientes, la causa principal es que se diseñó para superar una justificación administrativa de Red.es, no para vender.</strong> La normativa del programa solo exigía un dominio durante un año, tres páginas básicas y un SEO elemental en un par de apartados para liberar los fondos públicos. Al terminar el periodo obligatorio de doce meses, muchos agentes digitalizadores abandonan el soporte o pretenden cobrar cuotas mensuales desmedidas por mantener un sitio invisible en internet."
+      },
+      {
+        "tipo": "p",
+        "texto": "Tener una página publicada no equivale a captar trabajo. Piensa en un caso habitual: un martes a las diez y media de la noche, un vecino busca de urgencia a un fontanero o una clínica dental de guardia en su teléfono móvil. Abre tu web. Si tarda seis segundos en cargar, los textos parecen redactados por un burócrata y no hay un botón directo para llamar o abrir una conversación, cerrará la pestaña y contactará con el siguiente negocio del listado."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Razones por las que tu web del Kit Digital no funciona en el día a día"
+      },
+      {
+        "tipo": "p",
+        "texto": "El programa Kit Digital, articulado a través de los fondos europeos Next Generation EU y regulado por la <a href=\"https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-21873\" target=\"_blank\" rel=\"noopener\">Orden ETD/1498/2021</a>, nació para impulsar la digitalización de pequeñas empresas y profesionales autónomos. Sin embargo, en la solución de sitio web y presencia en internet, la estructura del incentivo priorizó la entrega rápida y la validación burocrática frente al rendimiento comercial."
+      },
+      {
+        "tipo": "p",
+        "texto": "Para que una agencia cobrase la subvención, la <a href=\"https://www.red.gob.es/sites/default/files/2023-03/Guia_Justificacion_Sitio_Web.pdf\" target=\"_blank\" rel=\"noopener\">guía oficial de justificación de Red.es</a> únicamente pedía dar de alta un dominio, estructurar un menú de al menos tres secciones, aplicar criterios mínimos de accesibilidad y rellenar los campos básicos de posicionamiento en dos páginas. Con esos requisitos puedes justificar el expediente ante el Estado, pero resulta insuficiente para competir en un mercado local frente a negocios que cuidan su presencia digital."
+      },
+      {
+        "tipo": "p",
+        "texto": "Esa dinámica provocó problemas estructurales que se repiten en la gran mayoría de las páginas subvencionadas:"
+      },
+      {
+        "tipo": "ul",
+        "texto": "Plantillas sobrecargadas de WordPress: temas predefinidos con decenas de complementos innecesarios que ralentizan la carga en móviles y suspenden las pruebas de Core Web Vitals de Google.\nTextos genéricos sin anclaje local: redacciones impersonales que no mencionan los servicios concretos de la empresa ni los barrios o municipios a los que atiende.\nInvisibilidad ante los motores de búsqueda con IA: páginas sin datos estructurados ni respuestas concisas, ignoradas por herramientas como ChatGPT Search, Perplexity o los resúmenes de Google AI Overviews.\nFalta de orientación a la conversión: sitios planteados como catálogos estáticos, sin formularios sencillos ni accesos directos para llamar por teléfono o consultar por mensajería instantánea."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si quieres profundizar en los factores técnicos que frenan el tráfico de una página, puedes leer nuestra guía sobre <a href=\"https://cresco.es/blog/mi-web-no-recibe-visitas-que-hacer\">por qué una web no recibe visitas y qué hacer para arreglarla</a>."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Tres comprobaciones técnicas para hacer hoy mismo"
+      },
+      {
+        "tipo": "p",
+        "texto": "No necesitas contratar a un consultor para conocer la salud real de tu sitio. Con tres comprobaciones gratuitas sabrás en qué punto estás:"
+      },
+      {
+        "tipo": "ol",
+        "texto": "Analiza la velocidad en PageSpeed Insights: introduce la dirección de tu negocio en la herramienta oficial de Google y revisa la nota en dispositivos móviles. Si la puntuación no supera los 50 puntos o el contenido tarda más de cuatro segundos en mostrarse, gran parte de las visitas se cansarán de esperar.\nRevisa el registro del dominio en WHOIS: entra en la base de datos pública del registrador (nic.es si tu dominio acaba en .es). El contacto titular debe estar a tu nombre o al de tu sociedad. Si figura la agencia digitalizadora, estás ante un riesgo directo de pérdida de marca.\nCompara los datos con tu perfil de Google: comprueba que el nombre comercial, el teléfono y la dirección física del pie de página coincidan al milímetro con tu ficha en Google Maps. Si hay contradicciones en los datos de contacto, el buscador pierde confianza y reduce tu visibilidad en búsquedas cercanas."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Qué pasa al terminar los doce meses obligatorios con el agente"
+      },
+      {
+        "tipo": "p",
+        "texto": "El acuerdo firmado bajo el programa Kit Digital contempla dos etapas: una entrega inicial con la puesta en marcha de la web y un periodo de doce meses de prestación del servicio. Durante ese año, el agente digitalizador tiene el compromiso formal de mantener la solución activa para que Red.es valide el expediente."
+      },
+      {
+        "tipo": "p",
+        "texto": "Una vez transcurrido el mes doce, cesa toda obligación legal entre el proveedor y la administración pública respecto a tu expediente. En ese punto, muchas empresas se encuentran con presupuestos de mantenimiento imprevistos que oscilan entre 60 y 120 euros mensuales simplemente por conservar el alojamiento web, sin incluir ninguna mejora técnica ni posicionamiento en buscadores."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si el cliente rechaza abonar esas mensualidades, algunas agencias amenazan con apagar la página o ponen obstáculos para entregar el código de transferencia del dominio. Conviene tenerlo claro: el dominio pertenece al beneficiario desde el primer instante. Tienes pleno derecho a solicitar su traslado a otro registrador sin abonar penalizaciones ni costes de rescate. Explicamos con detalle este mecanismo en nuestro artículo sobre cómo funciona una <a href=\"https://cresco.es/blog/pagina-web-sin-permanencia\">página web sin permanencia</a>."
+      },
+      {
+        "tipo": "h2",
+        "texto": "¿Compensa reparar la página actual o rehacerla de cero?"
+      },
+      {
+        "tipo": "p",
+        "texto": "Cuando una web no produce llamadas, surge la duda de si conviene pagar a un técnico por horas para sanearla o si sale más a cuenta partir de una base limpia. En nuestra opinión, intentar rescatar una instalación defectuosa de WordPress casi siempre resulta una trampa costosa."
+      },
+      {
+        "tipo": "p",
+        "texto": "Desinstalar constructores visuales pesados, purgar bases de datos saturadas, rehacer la versión móvil y reescribir todos los contenidos suele requerir más horas de trabajo y más presupuesto que levantar una web nueva con código ligero y diseñada específicamente para tu zona."
+      },
+      {
+        "tipo": "tabla",
+        "texto": "Criterio | Web estándar de subvención | Web profesional orientada a captación\nObjetivo principal | Cumplir el trámite administrativo de Red.es | Generar contactos, llamadas y presupuestos\nEstrategia de visibilidad | SEO básico en dos apartados y directorios | Optimización continua en Google Maps y motores de IA\nRendimiento móvil | Plantillas sobrecargadas con plugins pesados | Carga ágil adaptada a las métricas de Core Web Vitals\nSoporte posterior | Desatención tras los doce meses del acuerdo | Mantenimiento activo con cambios mensuales incluidos\nPropiedad y permanencia | Cuotas imprevistas y dominio comprometido | Dominio siempre del cliente y cancelación mes a mes"
+      },
+      {
+        "tipo": "h2",
+        "texto": "El paso a un sistema local pensado para convertir visitas en avisos"
+      },
+      {
+        "tipo": "p",
+        "texto": "Una página web orientada a un negocio de proximidad necesita tres pilares para funcionar: visibilidad local, presencia en las nuevas herramientas de inteligencia artificial y facilidad de contacto."
+      },
+      {
+        "tipo": "p",
+        "texto": "El primer pilar es la sincronización con tu ficha de empresa. Si tu página web no refuerza los términos geográficos y los servicios reales de tu establecimiento, la ficha perderá tracción en el mapa. Si sospechas que tu perfil está estancado, te recomendamos revisar los motivos por los que <a href=\"https://cresco.es/blog/por-que-mi-negocio-no-aparece-en-google-maps\">un negocio no aparece en Google Maps</a>."
+      },
+      {
+        "tipo": "p",
+        "texto": "El segundo pilar es el posicionamiento en motores generativos, conocido como GEO (Generative Engine Optimization). Cada vez más personas utilizan ChatGPT, Gemini o Perplexity para buscar especialistas o recomendaciones en su entorno. Estos sistemas seleccionan páginas con arquitectura clara, datos estructurados y contenidos que responden directamente a dudas habituales, descartando páginas de catálogo vacías."
+      },
+      {
+        "tipo": "p",
+        "texto": "El tercer pilar es eliminar cualquier obstáculo entre la visita y la llamada. Una persona con una urgencia no va a rellenar un formulario de seis casillas desde el móvil. Instalar un <a href=\"https://cresco.es/blog/boton-whatsapp-pagina-web-negocio-local\">botón de WhatsApp en la web</a> o una llamada directa con un toque marca la frontera entre un visitante que se marcha y un cliente que entra por la puerta."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Nuestra alternativa para pequeños negocios locales"
+      },
+      {
+        "tipo": "p",
+        "texto": "En Cresco desarrollamos webs profesionales para pequeños negocios locales por 69,90 €/mes + IVA, con todo incluido y sin permanencia. Si en algún momento prefieres no seguir, cancelas al final del mes en curso; el dominio siempre es tuyo y te lo transferimos sin coste alguno."
+      },
+      {
+        "tipo": "p",
+        "texto": "La cuota incluye diseño a medida adaptado al móvil, redacción de textos profesionales, dominio, alojamiento seguro con SSL, optimización de tu ficha de Google Business, cambios de contenido cada mes, informe mensual de visitas y contactos, y soporte directo por WhatsApp y correo electrónico. Además, disponemos de agentes de IA supervisados por nuestro equipo que trabajan cada semana en tu SEO local y en tu presencia en ChatGPT, Gemini y Perplexity. Mientras que una agencia tradicional con mantenimiento suele situarse en torno a los 3.000 € durante el primer año, con nosotros la inversión del primer año es de 838,80 €."
+      },
+      {
+        "tipo": "p",
+        "texto": "Diseñamos la portada de tu nueva web gratis en 72 horas para que veas el planteamiento antes de abonar nada. Si te encaja, seguimos adelante; si no te convence, no pagas un euro. Puedes pedir tu portada o consultar la situación actual de tu presencia digital con nuestro <a href=\"https://cresco.es/diagnostico.html\">diagnóstico gratuito online</a>."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Puedo pedir otro Kit Digital para rehacer mi web si la primera no da resultados?",
+        "a": "No. Las bases del programa establecen que cada empresa solo puede beneficiarse una vez de la ayuda en la categoría de «Sitio web y presencia básica en Internet». Si ya agotaste el bono en esa solución, cualquier nuevo desarrollo, rediseño o migración deberá financiarse con recursos propios."
+      },
+      {
+        "q": "¿Tengo que devolver la ayuda si decido cambiar de web antes de que terminen los doce meses?",
+        "a": "Durante el año obligatorio de prestación, Red.es puede realizar comprobaciones telemáticas para verificar que la solución permanece operativa en el dominio registrado. Si modificas la web o cambias de servidor antes de cumplir ese plazo sin coordinarlo con tu proveedor, el agente podría tener problemas para justificar el tramo final de la ayuda o recibir requerimientos de subsanación. Si faltan pocas semanas o meses para cumplir el año, lo más recomendable suele ser esperar a que venza el periodo del acuerdo antes de transferir el dominio o publicar un desarrollo nuevo."
+      },
+      {
+        "q": "¿Estoy obligado a renovar el mantenimiento con el agente digitalizador al cumplir el año?",
+        "a": "No tienes ninguna obligación legal. Al vencer los doce meses del acuerdo de prestación firmado dentro del programa, el compromiso con el agente digitalizador y con Red.es queda extinguido. Eres totalmente libre de no renovar, no pagar cuotas adicionales y solicitar las credenciales de tu dominio para llevarlo al proveedor o alojamiento que elijas."
+      }
+    ],
+    "tags": [
+      "Kit Digital",
+      "Diseño web",
+      "Negocios locales",
+      "SEO local"
+    ],
+    "foto": "lapacar.jpg",
+    "alt_foto": "Captura de pantalla de la página web de Lapacar Gran Turismo realizada por Cresco"
+  },
+  "brief": {
+    "intencion": "Informativa con alta propensión a la transacción o rescate digital. El usuario es un dueño de negocio local que ya obtuvo su web a través de la subvención del Kit Digital, pero se encuentra frustrado porque no genera visitas, no recibe llamadas ni formularios, o el agente digitalizador ha abandonado el soporte tras expirar los 12 meses obligatorios. Busca comprender el porqué de este fracaso y evaluar opciones para arreglarla o cambiar a un servicio profesional que realmente capte clientes.",
+    "respuesta_directa": "Si tu web del Kit Digital no funciona ni te trae clientes, se debe a que fue concebida para cumplir los requisitos burocráticos de la subvención (plantilla estándar, SEO básico de relleno y presencia testimonial), no como un sistema activo de captación local. Cumplidos los 12 meses obligatorios del programa, los agentes suelen desentenderse o exigir cuotas desorbitadas por un sitio estático e invisible. Para que un negocio local facture por internet, la web necesita optimización continua en Google, visibilidad en buscadores con IA y un mantenimiento que no te ate.",
+    "que_cubren_los_top": [
+      "Los fallos habituales de las webs subvencionadas: plantillas clónicas de WordPress, plugins desactualizados, lentitud extrema y textos genéricos de banco de imágenes.",
+      "La diferencia fundamental entre tener presencia digital testimonial y disponer de una máquina de captación comercial orientada a llamadas y WhatsApp.",
+      "El fin de los 12 meses de servicio: qué ocurre con el dominio, el hosting, la propiedad de los archivos y las cuotas de renovación abusivas de algunos agentes digitalizadores.",
+      "Auditoría básica o test de comprobaciones para evaluar si una web del Kit Digital es recuperable o si conviene rehacerla desde cero."
+    ],
+    "huecos": [
+      "El impacto del nuevo paradigma de búsqueda (GEO): nadie explica cómo la falta de optimización para motores de respuesta de IA (ChatGPT Search, Perplexity, Google AI Overviews) deja a estas webs completamente fuera del radar.",
+      "Desmitificación técnica de los 'requisitos mínimos de Red.es': aclarar que las bases exigían únicamente SEO on-page en 2 páginas y alta en directorios, lo que técnicamente basta para cobrar la subvención pero es inútil para posicionar en un mercado local competitivo.",
+      "El secuestro encubierto y las trampas de renovación: advertencias claras sobre agentes que cobran licencias por plugins gratuitos o se niegan a ceder el código o el control del DNS.",
+      "Comparativa de coste total de propiedad (TCO): contrastar el 'abandono tras 12 meses subvencionados + cuotas sorpresa de 60-100 €/mes' frente a un modelo 'todo incluido' con evolución continua por 69,90 €/mes sin permanencia.",
+      "Demostración sin riesgo: en lugar de cobrar costosas auditorías técnicas previas, ofrecer el diseño de una portada personalizada gratis para comparar resultados antes de pagar nada."
+    ],
+    "preguntas_reales": [
+      "¿Qué pasa con mi página web cuando se terminan los 12 meses del Kit Digital?",
+      "¿La página web del Kit Digital es realmente de mi propiedad o del agente digitalizador?",
+      "¿Por qué mi web del Kit Digital no aparece en Google Maps ni en las búsquedas de mi ciudad?",
+      "¿Tengo la obligación de renovar el contrato con el agente digitalizador tras el primer año?",
+      "¿Cuánto cuesta mantener una página web después del Kit Digital?",
+      "¿Merece la pena arreglar una web del Kit Digital o es mejor hacer una nueva?"
+    ],
+    "estructura": [
+      "¿Por qué tu web del Kit Digital no te trae clientes? La diferencia entre cumplir un trámite y vender",
+      "Los 4 problemas estructurales de las webs subvencionadas por Red.es",
+      "El fin de los 12 meses: qué ocurre realmente con tu dominio, hosting y mantenimiento",
+      "¿Se puede arreglar tu web actual o sale más rentable rehacerla?",
+      "El paso siguiente: de una web estática a un sistema local optimizado para Google y motores de IA",
+      "Comprueba la diferencia sin pagar nada: solicita el boceto de tu nueva portada gratis"
+    ],
+    "palabras_objetivo": 1450,
+    "entidades": [
+      "Kit Digital",
+      "Red.es",
+      "Acelera Pyme",
+      "Agente Digitalizador Adherido",
+      "Orden ETD/1498/2021",
+      "Next Generation EU",
+      "WordPress",
+      "Google Search Console",
+      "Google Business Profile",
+      "Generative Engine Optimization (GEO)",
+      "ChatGPT Search",
+      "Perplexity",
+      "Core Web Vitals",
+      "PageSpeed Insights",
+      "WCAG-2.1"
+    ],
+    "fuentes_verificadas": [
+      {
+        "url": "https://www.red.es/es/iniciativas-proyectos/kit-digital",
+        "dato": "El programa Kit Digital cuenta con un presupuesto de más de 3.067 millones de euros financiados por la UE y ha concedido más de 900.000 ayudas para digitalización de pymes y autónomos en España."
+      },
+      {
+        "url": "https://www.red.gob.es/sites/default/files/2023-03/Guia_Justificacion_Sitio_Web.pdf",
+        "dato": "La justificación oficial de la solución 'Sitio web y presencia básica en Internet' solo exige dominio por 12 meses, estructura de 3 páginas, accesibilidad AA y SEO básico on-page en 2 apartados más alta en directorios."
+      },
+      {
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-21873",
+        "dato": "La Orden ETD/1498/2021 establece que el agente digitalizador percibe el 70% de la ayuda tras la implantación inicial y el 30% restante al término del periodo de prestación de 12 meses, tras el cual cesa toda obligación normativa de mantenimiento."
+      }
+    ]
+  },
+  "html": "<p><strong>Si tu web del Kit Digital no funciona ni te trae clientes, la causa principal es que se diseñó para superar una justificación administrativa de Red.es, no para vender.</strong> La normativa del programa solo exigía un dominio durante un año, tres páginas básicas y un SEO elemental en un par de apartados para liberar los fondos públicos. Al terminar el periodo obligatorio de doce meses, muchos agentes digitalizadores abandonan el soporte o pretenden cobrar cuotas mensuales desmedidas por mantener un sitio invisible en internet.</p>\n<p>Tener una página publicada no equivale a captar trabajo. Piensa en un caso habitual: un martes a las diez y media de la noche, un vecino busca de urgencia a un fontanero o una clínica dental de guardia en su teléfono móvil. Abre tu web. Si tarda seis segundos en cargar, los textos parecen redactados por un burócrata y no hay un botón directo para llamar o abrir una conversación, cerrará la pestaña y contactará con el siguiente negocio del listado.</p>\n<h2>Razones por las que tu web del Kit Digital no funciona en el día a día</h2>\n<p>El programa Kit Digital, articulado a través de los fondos europeos Next Generation EU y regulado por la <a href=\"https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-21873\" target=\"_blank\" rel=\"noopener\">Orden ETD/1498/2021</a>, nació para impulsar la digitalización de pequeñas empresas y profesionales autónomos. Sin embargo, en la solución de sitio web y presencia en internet, la estructura del incentivo priorizó la entrega rápida y la validación burocrática frente al rendimiento comercial.</p>\n<p>Para que una agencia cobrase la subvención, la <a href=\"https://www.red.gob.es/sites/default/files/2023-03/Guia_Justificacion_Sitio_Web.pdf\" target=\"_blank\" rel=\"noopener\">guía oficial de justificación de Red.es</a> únicamente pedía dar de alta un dominio, estructurar un menú de al menos tres secciones, aplicar criterios mínimos de accesibilidad y rellenar los campos básicos de posicionamiento en dos páginas. Con esos requisitos puedes justificar el expediente ante el Estado, pero resulta insuficiente para competir en un mercado local frente a negocios que cuidan su presencia digital.</p>\n<p>Esa dinámica provocó problemas estructurales que se repiten en la gran mayoría de las páginas subvencionadas:</p>\n<ul><li>Plantillas sobrecargadas de WordPress: temas predefinidos con decenas de complementos innecesarios que ralentizan la carga en móviles y suspenden las pruebas de Core Web Vitals de Google.</li><li>Textos genéricos sin anclaje local: redacciones impersonales que no mencionan los servicios concretos de la empresa ni los barrios o municipios a los que atiende.</li><li>Invisibilidad ante los motores de búsqueda con IA: páginas sin datos estructurados ni respuestas concisas, ignoradas por herramientas como ChatGPT Search, Perplexity o los resúmenes de Google AI Overviews.</li><li>Falta de orientación a la conversión: sitios planteados como catálogos estáticos, sin formularios sencillos ni accesos directos para llamar por teléfono o consultar por mensajería instantánea.</li></ul>\n<p>Si quieres profundizar en los factores técnicos que frenan el tráfico de una página, puedes leer nuestra guía sobre <a href=\"https://cresco.es/blog/mi-web-no-recibe-visitas-que-hacer\">por qué una web no recibe visitas y qué hacer para arreglarla</a>.</p>\n<h2>Tres comprobaciones técnicas para hacer hoy mismo</h2>\n<p>No necesitas contratar a un consultor para conocer la salud real de tu sitio. Con tres comprobaciones gratuitas sabrás en qué punto estás:</p>\n<ol><li>Analiza la velocidad en PageSpeed Insights: introduce la dirección de tu negocio en la herramienta oficial de Google y revisa la nota en dispositivos móviles. Si la puntuación no supera los 50 puntos o el contenido tarda más de cuatro segundos en mostrarse, gran parte de las visitas se cansarán de esperar.</li><li>Revisa el registro del dominio en WHOIS: entra en la base de datos pública del registrador (nic.es si tu dominio acaba en .es). El contacto titular debe estar a tu nombre o al de tu sociedad. Si figura la agencia digitalizadora, estás ante un riesgo directo de pérdida de marca.</li><li>Compara los datos con tu perfil de Google: comprueba que el nombre comercial, el teléfono y la dirección física del pie de página coincidan al milímetro con tu ficha en Google Maps. Si hay contradicciones en los datos de contacto, el buscador pierde confianza y reduce tu visibilidad en búsquedas cercanas.</li></ol>\n<h2>Qué pasa al terminar los doce meses obligatorios con el agente</h2>\n<p>El acuerdo firmado bajo el programa Kit Digital contempla dos etapas: una entrega inicial con la puesta en marcha de la web y un periodo de doce meses de prestación del servicio. Durante ese año, el agente digitalizador tiene el compromiso formal de mantener la solución activa para que Red.es valide el expediente.</p>\n<p>Una vez transcurrido el mes doce, cesa toda obligación legal entre el proveedor y la administración pública respecto a tu expediente. En ese punto, muchas empresas se encuentran con presupuestos de mantenimiento imprevistos que oscilan entre 60 y 120 euros mensuales simplemente por conservar el alojamiento web, sin incluir ninguna mejora técnica ni posicionamiento en buscadores.</p>\n<p>Si el cliente rechaza abonar esas mensualidades, algunas agencias amenazan con apagar la página o ponen obstáculos para entregar el código de transferencia del dominio. Conviene tenerlo claro: el dominio pertenece al beneficiario desde el primer instante. Tienes pleno derecho a solicitar su traslado a otro registrador sin abonar penalizaciones ni costes de rescate. Explicamos con detalle este mecanismo en nuestro artículo sobre cómo funciona una <a href=\"https://cresco.es/blog/pagina-web-sin-permanencia\">página web sin permanencia</a>.</p>\n<h2>¿Compensa reparar la página actual o rehacerla de cero?</h2>\n<p>Cuando una web no produce llamadas, surge la duda de si conviene pagar a un técnico por horas para sanearla o si sale más a cuenta partir de una base limpia. En nuestra opinión, intentar rescatar una instalación defectuosa de WordPress casi siempre resulta una trampa costosa.</p>\n<p>Desinstalar constructores visuales pesados, purgar bases de datos saturadas, rehacer la versión móvil y reescribir todos los contenidos suele requerir más horas de trabajo y más presupuesto que levantar una web nueva con código ligero y diseñada específicamente para tu zona.</p>\n<div style=\"overflow-x:auto\"><table><thead><tr><th>Criterio</th><th>Web estándar de subvención</th><th>Web profesional orientada a captación</th></tr></thead><tbody><tr><td>Objetivo principal</td><td>Cumplir el trámite administrativo de Red.es</td><td>Generar contactos, llamadas y presupuestos</td></tr><tr><td>Estrategia de visibilidad</td><td>SEO básico en dos apartados y directorios</td><td>Optimización continua en Google Maps y motores de IA</td></tr><tr><td>Rendimiento móvil</td><td>Plantillas sobrecargadas con plugins pesados</td><td>Carga ágil adaptada a las métricas de Core Web Vitals</td></tr><tr><td>Soporte posterior</td><td>Desatención tras los doce meses del acuerdo</td><td>Mantenimiento activo con cambios mensuales incluidos</td></tr><tr><td>Propiedad y permanencia</td><td>Cuotas imprevistas y dominio comprometido</td><td>Dominio siempre del cliente y cancelación mes a mes</td></tr></tbody></table></div>\n<h2>El paso a un sistema local pensado para convertir visitas en avisos</h2>\n<p>Una página web orientada a un negocio de proximidad necesita tres pilares para funcionar: visibilidad local, presencia en las nuevas herramientas de inteligencia artificial y facilidad de contacto.</p>\n<p>El primer pilar es la sincronización con tu ficha de empresa. Si tu página web no refuerza los términos geográficos y los servicios reales de tu establecimiento, la ficha perderá tracción en el mapa. Si sospechas que tu perfil está estancado, te recomendamos revisar los motivos por los que <a href=\"https://cresco.es/blog/por-que-mi-negocio-no-aparece-en-google-maps\">un negocio no aparece en Google Maps</a>.</p>\n<p>El segundo pilar es el posicionamiento en motores generativos, conocido como GEO (Generative Engine Optimization). Cada vez más personas utilizan ChatGPT, Gemini o Perplexity para buscar especialistas o recomendaciones en su entorno. Estos sistemas seleccionan páginas con arquitectura clara, datos estructurados y contenidos que responden directamente a dudas habituales, descartando páginas de catálogo vacías.</p>\n<p>El tercer pilar es eliminar cualquier obstáculo entre la visita y la llamada. Una persona con una urgencia no va a rellenar un formulario de seis casillas desde el móvil. Instalar un <a href=\"https://cresco.es/blog/boton-whatsapp-pagina-web-negocio-local\">botón de WhatsApp en la web</a> o una llamada directa con un toque marca la frontera entre un visitante que se marcha y un cliente que entra por la puerta.</p>\n<h2>Nuestra alternativa para pequeños negocios locales</h2>\n<p>En Cresco desarrollamos webs profesionales para pequeños negocios locales por 69,90 €/mes + IVA, con todo incluido y sin permanencia. Si en algún momento prefieres no seguir, cancelas al final del mes en curso; el dominio siempre es tuyo y te lo transferimos sin coste alguno.</p>\n<p>La cuota incluye diseño a medida adaptado al móvil, redacción de textos profesionales, dominio, alojamiento seguro con SSL, optimización de tu ficha de Google Business, cambios de contenido cada mes, informe mensual de visitas y contactos, y soporte directo por WhatsApp y correo electrónico. Además, disponemos de agentes de IA supervisados por nuestro equipo que trabajan cada semana en tu SEO local y en tu presencia en ChatGPT, Gemini y Perplexity. Mientras que una agencia tradicional con mantenimiento suele situarse en torno a los 3.000 € durante el primer año, con nosotros la inversión del primer año es de 838,80 €.</p>\n<p>Diseñamos la portada de tu nueva web gratis en 72 horas para que veas el planteamiento antes de abonar nada. Si te encaja, seguimos adelante; si no te convence, no pagas un euro. Puedes pedir tu portada o consultar la situación actual de tu presencia digital con nuestro <a href=\"https://cresco.es/diagnostico.html\">diagnóstico gratuito online</a>.</p>\n<h2>Preguntas frecuentes</h2>\n<h3>¿Puedo pedir otro Kit Digital para rehacer mi web si la primera no da resultados?</h3><p>No. Las bases del programa establecen que cada empresa solo puede beneficiarse una vez de la ayuda en la categoría de «Sitio web y presencia básica en Internet». Si ya agotaste el bono en esa solución, cualquier nuevo desarrollo, rediseño o migración deberá financiarse con recursos propios.</p>\n<h3>¿Tengo que devolver la ayuda si decido cambiar de web antes de que terminen los doce meses?</h3><p>Durante el año obligatorio de prestación, Red.es puede realizar comprobaciones telemáticas para verificar que la solución permanece operativa en el dominio registrado. Si modificas la web o cambias de servidor antes de cumplir ese plazo sin coordinarlo con tu proveedor, el agente podría tener problemas para justificar el tramo final de la ayuda o recibir requerimientos de subsanación. Si faltan pocas semanas o meses para cumplir el año, lo más recomendable suele ser esperar a que venza el periodo del acuerdo antes de transferir el dominio o publicar un desarrollo nuevo.</p>\n<h3>¿Estoy obligado a renovar el mantenimiento con el agente digitalizador al cumplir el año?</h3><p>No tienes ninguna obligación legal. Al vencer los doce meses del acuerdo de prestación firmado dentro del programa, el compromiso con el agente digitalizador y con Red.es queda extinguido. Eres totalmente libre de no renovar, no pagar cuotas adicionales y solicitar las credenciales de tu dominio para llevarlo al proveedor o alojamiento que elijas.</p>"
+}

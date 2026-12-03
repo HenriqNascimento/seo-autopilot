@@ -576,5 +576,39 @@
     "publicado": "2026-12-02",
     "simulado": false,
     "borrador": false
+  },
+  {
+    "slug": "scan-body-digital-problemas-ajuste-implantes",
+    "post_id": "530042825935",
+    "url": "https://innovadental.net/es/blog/scan-body-digital-problemas-ajuste-implantes",
+    "titulo": "Scan body en implantes: problemas de escaneado y soluciones",
+    "titulo_seo": "Scan body en implantes: problemas y cómo evitarlos",
+    "meta_description": "Scan body en implantes: problemas de torque, PEEK vs titanio y colapso tisular. Evita coronas rotadas y fallos de best-fit antes de enviar el caso.",
+    "keyword": "scan body implantes problemas",
+    "cluster": "implantologia",
+    "intencion": "informativa",
+    "etapa": "descubrimiento",
+    "prioridad": 84,
+    "palabras": 1731,
+    "h2": 7,
+    "tablas": 1,
+    "faq": 2,
+    "variante": {
+      "experimento": "longitud",
+      "brazo": "B",
+      "descripcion": "Extensión 1900-2400 palabras, cobertura exhaustiva del tema.",
+      "estrato": "innovadental:implantologia"
+    },
+    "foto": "lab-modelo-implantes-analogos-oclusal.jpg",
+    "nota_editor": {
+      "utilidad": 10,
+      "rigor": 10,
+      "naturalidad": 10,
+      "seo": 10,
+      "experiencia": 10
+    },
+    "publicado": "2026-12-03",
+    "simulado": false,
+    "borrador": false
   }
 ]

@@ -274,6 +274,24 @@
         "publicado": "2026-12-02",
         "url": "https://innovadental.net/es/blog/registro-de-mordida-digital-escaner-intraoral",
         "sitio": "innovadental"
+      },
+      {
+        "slug": "web-kit-digital-no-funciona-solucion",
+        "brazo": "A",
+        "estrato": "cresco:subvenciones-y-alternativas",
+        "prioridad": 89,
+        "publicado": "2026-12-03",
+        "url": "https://cresco.es/blog/web-kit-digital-no-funciona-solucion",
+        "sitio": "cresco"
+      },
+      {
+        "slug": "scan-body-digital-problemas-ajuste-implantes",
+        "brazo": "B",
+        "estrato": "innovadental:implantologia",
+        "prioridad": 84,
+        "publicado": "2026-12-03",
+        "url": "https://innovadental.net/es/blog/scan-body-digital-problemas-ajuste-implantes",
+        "sitio": "innovadental"
       }
     ]
   },
