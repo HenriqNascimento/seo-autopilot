@@ -8,6 +8,7 @@
       borrador     escribe el próximo artículo y lo deja como borrador en el CMS (para revisarlo)
       publicar     escribe y publica el próximo artículo
       semanal      mide, evalúa/lanza experimentos, refresca y actualiza aprendizajes
+      sitemap      reenvía el sitemap a Search Console y dice cuándo lo leyó Google (sitios con sitemap_gsc)
       estado       resumen
   python -m piloto estado                      resumen de todos los sitios
 
@@ -69,10 +70,47 @@ def exportar():
     registrar("exportado", slug=p["slug"])
 
 
+def enviar_sitemap():
+    """Reenvía el sitemap a Search Console tras publicar, para que Google no deje de leerlo."""
+    from . import gsc
+    from .base import sitio
+    cfg = sitio().get("sitemap_gsc")
+    if not cfg or SIMULAR or not gsc.disponible():
+        return
+    gsc.enviar_sitemap(cfg["url"])
+    registrar("sitemap_enviado", url=cfg["url"])
+
+
+def comprobar_sitemap():
+    """Alarma si Google lleva más de alerta_dias sin leer el sitemap (el fallo que dejó cresco.es sin indexar)."""
+    from . import gsc
+    from .base import sitio
+    cfg = sitio().get("sitemap_gsc")
+    if not cfg or SIMULAR or not gsc.disponible():
+        return None
+    e = gsc.estado_sitemap(cfg["url"])
+    leido = dt.datetime.fromisoformat(e["leido"].replace("Z", "+00:00")) if e["leido"] else None
+    dias = (dt.datetime.now(dt.timezone.utc) - leido).days if leido else None
+    registrar("sitemap_estado", url=cfg["url"], leido=e["leido"], dias=dias, errores=e["errores"], avisos=e["avisos"])
+    limite = cfg.get("alerta_dias", 14)
+    if dias is None or dias > limite or e["errores"]:
+        motivo = (f"Google no lee {cfg['url']} desde hace {dias} días" if dias is not None else f"Google nunca ha leído {cfg['url']}")             if (dias is None or dias > limite) else f"{cfg['url']} tiene {e['errores']} error(es) en Search Console"
+        registrar("alerta_sitemap", motivo=motivo)
+        gsc.enviar_sitemap(cfg["url"])  # se reenvía igualmente
+        raise RuntimeError(f"ALERTA SITEMAP: {motivo}. Revisa Search Console → Sitemaps y la indexación del sitio.")
+    return f"leído hace {dias} día(s), {e['errores']} errores, {e['avisos']} avisos"
+
+
+def sitemap():
+    enviar_sitemap()
+    print(comprobar_sitemap() or "Este sitio no tiene sitemap_gsc configurado.")
+
+
 def semanal():
     aprendizaje.ciclo()
     if _cola() < 2 * MIN_COLA:
         investigacion.investigar()
+    comprobar_sitemap()  # al final: si salta la alarma, el run falla y GitHub avisa por email
 
 
 def estado(sid):
@@ -112,6 +150,9 @@ def verificar():
          "HubSpot: añade el permiso crm.objects.contacts.read a la app privada. Cloudflare: revisa CLOUDFLARE_API_TOKEN, "
          "CF_ACCOUNT_ID y CF_KV_LEADS_ID (permiso Workers KV Storage: Read)."),
     ]
+    if s.get("sitemap_gsc"):
+        pruebas.append(("Sitemap (Search Console)", lambda: (enviar_sitemap(), comprobar_sitemap())[1],
+                        f"Da a la cuenta de servicio permiso de «Propietario» en {s['gsc_sitio']} (Search Console → Ajustes → Usuarios)."))
     fallos = 0
     for nombre, prueba, arreglo in pruebas:
         try:
@@ -176,6 +217,8 @@ def diario():
             n = 1
         for _ in range(n):
             ok &= _en_sitio(sid, publicar)
+        if n:
+            ok &= _en_sitio(sid, enviar_sitemap)
         if hoy == 6:
             ok &= _en_sitio(sid, semanal)
     if hoy == 6 and ids_sitios():
@@ -201,9 +244,9 @@ def main():
         if f:
             print(f"\nExperimento de formato (todos los sitios): {f['nombre']} · {len(f['asignados'])} artículos")
         print(f"\nGasto total del mes: {ia.gasto_mes():.2f} / {ia.PRESUPUESTO} USD (crédito Google AI Pro: 10 USD)")
-    elif cmd in ("verificar", "configurar", "investigar", "publicar", "borrador", "exportar", "semanal") and sid:
+    elif cmd in ("verificar", "configurar", "investigar", "publicar", "borrador", "exportar", "semanal", "sitemap") and sid:
         fn = {"exportar": exportar, "borrador": borrador, "verificar": verificar, "configurar": publicacion.configurar, "investigar": investigacion.investigar,
-              "publicar": publicar, "semanal": semanal}[cmd]
+              "publicar": publicar, "semanal": semanal, "sitemap": sitemap}[cmd]
         if not _en_sitio(sid, fn):
             sys.exit(1)
     else:

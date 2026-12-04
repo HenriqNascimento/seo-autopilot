@@ -2,6 +2,7 @@
   "nombre": "CRESCO",
   "url": "https://cresco.es",
   "gsc_sitio": "sc-domain:cresco.es",
+  "sitemap_gsc": {"url": "https://cresco.es/sitemap.xml", "alerta_dias": 14},
   "idioma": "es",
   "publicador": {
     "tipo": "estatico",

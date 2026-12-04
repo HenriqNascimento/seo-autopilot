@@ -1,4 +1,4 @@
-"""Google Search Console (una cuenta de servicio con acceso de lectura a cada propiedad)."""
+"""Google Search Console (una cuenta de servicio con acceso a cada propiedad; propietario si se reenvía el sitemap)."""
 import datetime as dt
 import json
 import os
@@ -16,7 +16,7 @@ def _auth():
         from google.auth.transport.requests import Request
         info = json.loads(requerido("GSC_CREDENCIALES"))
         cred = service_account.Credentials.from_service_account_info(
-            info, scopes=["https://www.googleapis.com/auth/webmasters.readonly"])
+            info, scopes=["https://www.googleapis.com/auth/webmasters"])
         cred.refresh(Request())
         _token = cred.token
     return {"authorization": f"Bearer {_token}"}
@@ -24,6 +24,24 @@ def _auth():
 
 def disponible():
     return bool(os.environ.get("GSC_CREDENCIALES"))
+
+
+def _url_sitemap(url):
+    prop = urllib.parse.quote(sitio()["gsc_sitio"], safe="")
+    return f"https://www.googleapis.com/webmasters/v3/sites/{prop}/sitemaps/{urllib.parse.quote(url, safe='')}"
+
+
+def enviar_sitemap(url):
+    """Vuelve a enviar el sitemap (como «Añadir sitemap» en Search Console). Requiere permiso de propietario."""
+    http("PUT", _url_sitemap(url), None, _auth())
+
+
+def estado_sitemap(url):
+    """Última lectura de Google, último envío, errores y avisos del sitemap."""
+    r = http("GET", _url_sitemap(url), cabeceras=_auth())
+    return {"leido": r.get("lastDownloaded"), "enviado": r.get("lastSubmitted"),
+            "errores": int(r.get("errors", 0)), "avisos": int(r.get("warnings", 0)),
+            "pendiente": r.get("isPending", False)}
 
 
 def consulta(dimensiones, dias=28, fin_hace=3, filtros=None, limite=5000, inicio=None, fin=None):
