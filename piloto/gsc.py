@@ -33,7 +33,15 @@ def _url_sitemap(url):
 
 def enviar_sitemap(url):
     """Vuelve a enviar el sitemap (como «Añadir sitemap» en Search Console). Requiere permiso de propietario."""
-    http("PUT", _url_sitemap(url), None, _auth())
+    try:
+        http("PUT", _url_sitemap(url), None, _auth())
+    except RuntimeError as e:
+        if "-> 403" not in str(e):
+            raise
+        prop = urllib.parse.quote(sitio()["gsc_sitio"], safe="")
+        nivel = http("GET", f"https://www.googleapis.com/webmasters/v3/sites/{prop}", cabeceras=_auth()).get("permissionLevel")
+        raise RuntimeError(f"Search Console no deja enviar el sitemap: la cuenta de servicio tiene el permiso «{nivel}» "
+                           f"en {sitio()['gsc_sitio']} y hace falta «Propietario» (siteOwner) o «Completo» (siteFullUser).") from None
 
 
 def estado_sitemap(url):
