@@ -292,6 +292,15 @@
         "publicado": "2026-12-03",
         "url": "https://innovadental.net/es/blog/scan-body-digital-problemas-ajuste-implantes",
         "sitio": "innovadental"
+      },
+      {
+        "slug": "protesis-completa-digital-protocolo-fresado-impreso",
+        "brazo": "A",
+        "estrato": "innovadental:removible-digital",
+        "prioridad": 89,
+        "publicado": "2026-12-05",
+        "url": "https://innovadental.net/es/blog/protesis-completa-digital-protocolo-fresado-impreso",
+        "sitio": "innovadental"
       }
     ]
   },

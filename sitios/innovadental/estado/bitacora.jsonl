@@ -106,3 +106,6 @@
 {"t": "2026-12-03T06:41:36", "sitio": "innovadental", "evento": "edicion", "slug": "scan-body-digital-problemas-ajuste-implantes", "intento": 1, "nota_min": 10, "problemas": 0}
 {"t": "2026-12-03T06:41:38", "sitio": "innovadental", "evento": "publicado", "slug": "scan-body-digital-problemas-ajuste-implantes", "url": "https://innovadental.net/es/blog/scan-body-digital-problemas-ajuste-implantes", "palabras": 1731}
 {"t": "2026-12-03T06:41:38", "sitio": "innovadental", "evento": "coste", "usd": 0.1139, "modelo": "gemini-3.8-flash", "entrada": 30851, "salida": 24208, "busquedas": 7}
+{"t": "2026-12-05T15:22:30", "sitio": "innovadental", "evento": "edicion", "slug": "protesis-completa-digital-protocolo-fresado-impreso", "intento": 1, "nota_min": 10, "problemas": 0}
+{"t": "2026-12-05T15:22:32", "sitio": "innovadental", "evento": "publicado", "slug": "protesis-completa-digital-protocolo-fresado-impreso", "url": "https://innovadental.net/es/blog/protesis-completa-digital-protocolo-fresado-impreso", "palabras": 1387}
+{"t": "2026-12-05T15:22:32", "sitio": "innovadental", "evento": "coste", "usd": 0.09, "modelo": "gemini-3.8-flash", "entrada": 20770, "salida": 19843, "busquedas": 2}

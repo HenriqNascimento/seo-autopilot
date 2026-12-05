@@ -1,0 +1,207 @@
+{
+  "articulo": {
+    "titulo": "Prótesis completa digital: materiales, ajuste y protocolo clínico",
+    "titulo_seo": "Prótesis completa digital: materiales y protocolo clínico",
+    "meta_description": "Protocolo de prótesis completa digital: PMMA fresado frente a resina 3D, sellado periférico en exocad y cómo resolver el caso en 2 o 3 citas clínicas.",
+    "resumen": "Comparativa técnica entre PMMA fresado y resina 3D, métodos para registrar el sellado periférico y protocolo clínico en 2 o 3 citas para prótesis completa digital.",
+    "bloques": [
+      {
+        "tipo": "p",
+        "texto": "<strong>La prótesis completa digital CAD/CAM sustituye el enmuflado convencional por el fresado de discos de PMMA prepolimerizado o la adición mediante impresión 3D, reduciendo el tratamiento de 5 a solo 2 o 3 citas clínicas.</strong> La base de PMMA fresado ofrece un estándar mecánico superior, con una resistencia a flexión por encima de 135 MPa frente a los 110-120 MPa de las resinas de impresión, y carece de contracción de polimerización. Para registrar el fondo de vestíbulo sin arrastrar distorsiones de la mucosa móvil, el clínico recurre a cubetas individuales impresas rebasadas con silicona de adición ligera o al duplicado escaneado de una prótesis previa bien adaptada."
+      },
+      {
+        "tipo": "h2",
+        "texto": "De la mufla al CAD/CAM: por qué cambia la predictibilidad clínica"
+      },
+      {
+        "tipo": "p",
+        "texto": "El flujo analógico tradicional de la prótesis total acumula fuentes de desajuste en cada paso. Pasar por cubetas de autopolimerizable, rodetes de cera, encofrados de escayola, prensado en mufla y polimerización térmica introduce una contracción volumétrica de la resina acrílica cercana al 7%. Esa deformación obliga a dedicar demasiado tiempo en el sillón a retocar sobreextensiones con fresón y buscar contactos estables con papel de articular."
+      },
+      {
+        "tipo": "p",
+        "texto": "En el laboratorio trabajamos con diseño asistido por ordenador y mecanizado directo para suprimir esas fases críticas. El paciente pasa de cinco visitas a resolverse en dos o tres. El archivo tridimensional queda guardado: si el paciente extravía su dentadura o sufre una fractura por caída accidental, fresamos un duplicado exacto a partir del diseño original sin necesidad de tomar registros de nuevo ni molestar al paciente en el sillón. Integrar este proceso dentro del <a href=\"https://innovadental.net/es/blog/flujo-trabajo-digital-clinica-laboratorio-protesis\">flujo de trabajo digital clínica-laboratorio</a> simplifica la comunicación técnica y agiliza las citas."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Base fresada de PMMA frente a resina impresa 3D: resistencia, ajuste y porosidad"
+      },
+      {
+        "tipo": "p",
+        "texto": "A la hora de confeccionar la base rosa, encontramos dos tecnologías digitales con un comportamiento biológico y mecánico muy distinto."
+      },
+      {
+        "tipo": "p",
+        "texto": "El bloque de PMMA prepolimerizado se procesa industrialmente bajo presiones y temperaturas elevadas en fábrica. Esta polimerización homogénea deja un monómero residual inferior al 1% y una estructura molecular densa, exenta de microburbujas. Su resistencia a la flexión se sitúa entre 135 y 146 MPa. Al mecanizarse por sustracción a partir de un disco sólido, la contracción de polimerización es nula: lo que diseñamos en pantalla coincide milimétricamente con el asiento mucoso. Su escasa porosidad frena la adhesión de placa y la colonización por <em>Candida albicans</em>. Esta solidez permite planificar espesores palatinos de apenas 1,4 mm sin peligro de rotura por fatiga."
+      },
+      {
+        "tipo": "p",
+        "texto": "Las resinas de impresión 3D, en cambio, se conforman capa a capa por fotopolimerización y requieren lavado en alcohol isopropílico con posterior curado ultravioleta. Durante ese postcurado se produce una contracción volumétrica inevitable. Su resistencia mecánica ronda los 110-120 MPa, lo que obliga a engrosar la bóveda del paladar hasta un mínimo de 2,5 mm para evitar fracturas ante cargas oclusales severas."
+      },
+      {
+        "tipo": "p",
+        "texto": "En Innovadental lo tenemos claro: para una prótesis completa definitiva recomendamos siempre base fresada de PMMA de alto impacto. La resina impresa la reservamos para modelos de prueba estética (try-in) o prótesis inmediatas provisionales."
+      },
+      {
+        "tipo": "tabla",
+        "texto": "Propiedad física / clínica | PMMA fresado prepolimerizado | Resina para impresión 3D\nResistencia a la flexión | > 135–146 MPa | 110–120 MPa\nEspesor palatino recomendado | 1,4 mm | Mínimo 2,5 mm\nContracción en procesado | 0 % (fresado sustractivo) | Variable en postcurado UV\nMonómero residual | < 1 % | Dependiente del protocolo de curado\nPorosidad y colonización por Candida | Mínima (superficie muy compacta) | Moderada\nIndicación en laboratorio | Prótesis completa definitiva | Try-in de prueba o provisional"
+      },
+      {
+        "tipo": "h2",
+        "texto": "Opciones para la arcada dentaria: disco monolítico bicolor o dientes comerciales montados"
+      },
+      {
+        "tipo": "p",
+        "texto": "Con la base modelada, debemos solucionar el montaje oclusal. En el laboratorio resolvemos la arcada mediante dos sistemas según las demandas estéticas del caso:"
+      },
+      {
+        "tipo": "p",
+        "texto": "El disco monolítico bicolor (como Ivotion de Ivoclar) integra en un solo bloque la resina rosa y el material composite de los dientes mediante una transición molecular continua (Shell Geometry). Al no existir línea de cementado ni interfase adhesiva, el riesgo de que un diente salte por esfuerzo masticatorio es cero. La oclusión y los puntos de contacto se mecanizan con exactitud milimétrica. Su límite está en la estética anterior: aunque la gradación de capas del disco es limpia, la personalización se apoya en maquillaje superficial."
+      },
+      {
+        "tipo": "p",
+        "texto": "Las cazoletas fresadas con dientes comerciales (como Phonares II o SR Vivodent DCL de Ivoclar) aportan mayor mimetismo. En el software vaciamos alvéolos específicos para recibir el talón de cada pieza. Los dientes de composite nanohíbrido vienen prensados de fábrica con mamelones, estratificación de dentina y degradado de translucidez incisal. La fijación química a la base se realiza mediante arenado y adhesivos de metacrilato. Es la alternativa indicada cuando el paciente exige una naturalidad estética exigente en el sector anterior."
+      },
+      {
+        "tipo": "h2",
+        "texto": "El sellado periférico en desdentados completos: cómo sortear las limitaciones del escáner"
+      },
+      {
+        "tipo": "p",
+        "texto": "Escanear una mucosa totalmente desdentada directamente con la boquilla intraoral suele generar problemas de retención. Los tejidos blandos del fondo de vestíbulo se colapsan con el paso del cabezal, la saliva provoca destellos que el sistema interpreta como falsos relieves y resulta inviable emular la cinemática muscular con una cámara óptica."
+      },
+      {
+        "tipo": "p",
+        "texto": "Para conseguir succión hermética sin necesidad de recurrir a pastas zinquenólicas, recomendamos seguir dos protocolos contrastados en clínica:"
+      },
+      {
+        "tipo": "ul",
+        "texto": "Cubeta individual impresa con silicona fluida: diseñamos e imprimimos una cubeta con topes tisulares. En clínica realizas el sellado dinámico de bordes y una impresión de lavado (wash impression) con silicona de adición ligera. Luego puedes escanear esa cubeta en 360 grados en tu propia clínica o enviarla al laboratorio.\nDuplicado digital de la prótesis previa: si el paciente lleva una dentadura con buen soporte pero gastada, realiza un rebase funcional con silicona fluida. Escaneas el intradós adaptado, la superficie pulida vestibular y el registro oclusal intermaxilar."
+      },
+      {
+        "tipo": "p",
+        "texto": "En cuanto al sellado palatino posterior (postdam), nos olvidamos del raspado a gubia sobre escayola. En exocad modelamos una banda anatómica convexa con una profundidad controlada de 0,8 a 1,2 mm en las zonas glandulares compresibles, desvaneciéndola hasta cero sobre el rafe medio para asegurar retención periférica sin provocar úlceras por sobrecompresión."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Protocolo de prótesis completa digital en 2 o 3 citas"
+      },
+      {
+        "tipo": "p",
+        "texto": "La organización de las citas depende del punto de partida del paciente:"
+      },
+      {
+        "tipo": "p",
+        "texto": "En la primera cita se registra la anatomía del reborde y el sellado periférico mediante cubeta impresa o rebase de la prótesis previa. Si se toma como guía la prótesis antigua, se define la dimensión vertical de oclusión (DVO) y el plano oclusal mediante un <a href=\"https://innovadental.net/es/blog/registro-de-mordida-digital-escaner-intraoral\">registro de mordida digital</a>."
+      },
+      {
+        "tipo": "p",
+        "texto": "En la segunda cita probamos el prototipo funcional o try-in. Enviamos a la clínica una réplica completa monolítica impresa en resina. Compruebas en boca el soporte labial, la fonética con fonemas sibilantes, la estabilidad en relación céntrica y la línea media. Si hace falta corregir algo, se desgasta con fresa o se añade composite fluido sobre el prototipo en la misma sesión y se reescanea."
+      },
+      {
+        "tipo": "p",
+        "texto": "En la tercera cita colocamos la prótesis definitiva de PMMA fresado. El ajuste al asiento mucoso suele ser inmediato y reduce las visitas posteriores de alivio. En casos donde se parte de un duplicado exacto de una prótesis previa bien calibrada en DVO y mordida, este paso de prueba puede omitirse y entregar el caso definitivo en solo dos visitas."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Registros que necesitamos en Innovadental para iniciar el diseño"
+      },
+      {
+        "tipo": "p",
+        "texto": "Para que en el laboratorio comencemos el modelado digital sin dudas geométricas, asegúrate de enviarnos:"
+      },
+      {
+        "tipo": "ul",
+        "texto": "Archivos STL o PLY de maxilar y mandíbula que recojan con margen generoso de mucosa el fondo de saco, las tuberosidades palatinas y los trígonos retromolares.\nEscaneado limpio de la mucosa: sin saliva ni reflejos, ya que el brillo excesivo engaña a la cámara óptica y genera irregularidades en el modelo.\nRegistro de mordida con escáner intraoral en céntrica a la DVO planificada.\nFotografías clínicas frontales del paciente en reposo y con sonrisa amplia usando separador labial, marcando la línea media y la línea de caninos.\nSelección de carta de dientes (por ejemplo, Phonares II de Ivoclar) y colorimetría deseada.\nAviso previo si la rehabilitación se concibe como prótesis mucosoportada o si evolucionará más adelante hacia una <a href=\"https://innovadental.net/es/blog/sobredentadura-locator-vs-barra-fresada\">sobredentadura sobre implantes con barra</a>."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si dudas con algún software o te encuentras con un reborde muy plano, llámanos. En Innovadental revisamos los archivos contigo antes de fresar para asegurar que el ajuste al asiento mucoso sea impecable."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Por qué no conviene escanear la mucosa directamente con el escáner intraoral sin cubeta?",
+        "a": "Porque el escáner intraoral solo capta tejidos estáticos. Al no poder desplazar la musculatura periférica ni ejercer presión hidrostática, los fondos de vestíbulo y el sellado posterior quedan distorsionados, lo que reduce la retención por efecto ventosa de la prótesis."
+      },
+      {
+        "q": "¿Cómo se asegura la unión de los dientes comerciales a la base fresada para que no se descementen?",
+        "a": "En el laboratorio arenamos las cazoletas fresadas con óxido de aluminio y acondicionamos la base de cada diente con un monómero adhesivo específico de metacrilato antes de la unión química. Este protocolo garantiza una fijación sólida que evita el desprendimiento por fatiga masticatoria."
+      }
+    ],
+    "tags": [
+      "Prótesis Completa Digital",
+      "PMMA Fresado",
+      "CAD CAM Dental",
+      "Prótesis Removible"
+    ],
+    "foto": "lab-protesis-hibrida-frontal-reflejo.jpg",
+    "alt_foto": "Prótesis completa con encía caracterizada y anatomía funcional sobre modelo de trabajo"
+  },
+  "brief": {
+    "intencion": "Comercial / Transaccional cualificada con fuerte base técnica. El odontólogo o protésico busca comprender y aplicar el protocolo clínico de prótesis completa digital (reducción de 5 a 2-3 citas), dilucidar la idoneidad entre base fresada de PMMA pre-polimerizado vs resina impresa 3D, y evaluar opciones de dientes (monolíticos bi-disco tipo Ivotion vs dientes comerciales montados tipo Phonares II/SR Vivodent), así como los requerimientos de escaneo y sellado periférico para enviar el trabajo a un laboratorio CAD/CAM.",
+    "respuesta_directa": "La prótesis completa digital CAD/CAM sustituye el emuflado convencional por fresado sustractivo de discos de PMMA de alto impacto o adición mediante impresión 3D, reduciendo el tratamiento de 5 a solo 2-3 citas clínicas. El estándar de oro mecánico y de biocompatibilidad lo ostenta la base de PMMA fresado (resistencia a la flexión >135 MPa y nula contracción de polimerización frente a los ~110-120 MPa de la resina impresa), combinable con dientes monolíticos mecanizados en disco bicolor o cazoletas para dientes comerciales de alta gama como Phonares II. Para lograr el sellado periférico sin pastas zinquenólicas, se recurre al escaneado mucodinámico por sectores, al rebasado digital con silicona fluida de adición sobre cubeta individual impresa o al duplicado escaneado de la prótesis previa adaptada.",
+    "que_cubren_los_top": [
+      "Definición básica de prótesis completa digital y diferencias superficiales entre flujo analógico (cubetas, rodetes, enmuflado) y digital.",
+      "Reducción de tiempos clínicos (de 5 visitas clásicas a 2-3 citas).",
+      "Concepto genérico de fresado de discos vs impresión 3D sin ahondar en espesores mínimos ni contracción volumétrica de polimerización final.",
+      "Mención de que el archivo STL se guarda en la nube para permitir duplicados exactos e inmediatos ante pérdidas o roturas.",
+      "Ventajas de confort para el paciente al evitar pastas de impresión tradicionales."
+    ],
+    "huecos": [
+      "Protocolo clínico real paso a paso para el sellado periférico en desdentados completos: por qué el escáner intraoral colapsa fondos de vestíbulo y cómo solventarlo con cubeta individual 3D + silicona de adición ligera (wash impression) escaneada en 360° o registro mucodinámico.",
+      "Comparativa física rigurosa: PMMA prepolimerizado industrialmente a alta presión/temperatura (cero contracción, <1% monómero residual, resistencia >135 MPa, nula porosidad contra Candida albicans) vs resinas de impresión 3D (requieren postcurado UV con contracción y menor resistencia al desgaste oclusal).",
+      "Análisis de dientes comerciales (Phonares II, Vivodent DCL adheridos químicamente en cazoletas fresadas) vs dientes monolíticos fresados en disco bicolor (Ivotion de Ivoclar) vs dientes impresos: adhesión química vs riesgo de descementado.",
+      "Flujo de trabajo detallado con Innovadental: archivos exactos necesarios (archivos STL maxilar/mandibular con sellado periférico, registro intermaxilar en céntrica a dimensión vertical correcta, fotos con separadores faciales y línea de sonrisa, y tabla de selección dental).",
+      "Manejo del postdam palatino digital en CAD: compensación tridimensional del sellado posterior sin necesidad del tallado a mano con bisturí sobre escayola."
+    ],
+    "preguntas_reales": [
+      "¿Se puede escanear una boca completamente desdentada directamente con escáner intraoral sin perder retención?",
+      "¿Qué es mejor para una dentadura definitiva: fresar la base o imprimirla en 3D?",
+      "¿Cómo se registra la dimensión vertical de oclusión (DVO) y la relación céntrica en un flujo 100% digital?",
+      "¿Se caen o descementan los dientes comerciales pegados sobre una base fresada?",
+      "¿Qué ventaja real ofrece un disco bicolor monolítico como Ivotion frente al montaje tradicional?",
+      "¿Cómo compensar el sellado periférico posterior (postdam) en el software CAD?"
+    ],
+    "estructura": [
+      "De la mufla al CAD/CAM: por qué la prótesis completa digital transforma la clínica",
+      "Base fresada de PMMA vs. resina impresa 3D: comparativa de resistencia, porosidad y ajuste",
+      "Opciones para la arcada dentaria: disco monolítico bicolor vs. dientes comerciales montados (Phonares II)",
+      "El reto del sellado periférico: cómo registrar el fondo de vestíbulo sin pasta zinquenólica",
+      "Protocolo clínico en 2 o 3 citas: del escaneado a la inserción definitiva",
+      "Archivos y registros que necesita Innovadental para iniciar el diseño en exocad"
+    ],
+    "palabras_objetivo": 2100,
+    "entidades": [
+      "PMMA prepolimerizado de alto impacto",
+      "Ivotion (Ivoclar)",
+      "Phonares II",
+      "SR Vivodent DCL",
+      "AvaDent",
+      "Resistencia a la flexión (MPa)",
+      "Contracción de polimerización",
+      "Candida albicans",
+      "Postdam digital",
+      "Dimensión vertical de oclusión (DVO)",
+      "Relación céntrica (RC)",
+      "Silicona de adición (PVS)",
+      "Bite registration / Arco facial digital",
+      "exocad DentalCAD Full Denture Module",
+      "Archivos STL / PLY / OBJ"
+    ],
+    "fuentes_verificadas": [
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10648214/",
+        "dato": "Revisión sistemática que constata que las prótesis fresadas de PMMA presentan mayor retención y ajuste frente a las impresas debido a la ausencia de contracción de polimerización posterior, requiriendo un espesor de base de solo 1,4 mm frente al mínimo de 2,5 mm necesario en bases impresas 3D para evitar fracturas."
+      },
+      {
+        "url": "https://www.nature.com/articles/s41598-024-52648-5",
+        "dato": "Evaluación de propiedades mecánicas: el PMMA fresado prepolimerizado alcanza valores de resistencia a la flexión superiores a 135-146 MPa con una liberación mínima de monómero residual (<1%), mientras que las resinas para impresión 3D de prótesis total rondan los 110-120 MPa."
+      },
+      {
+        "url": "https://www.ivoclar.com/es_es/products/digital-equipment/ivotion",
+        "dato": "Especificaciones técnicas del disco Ivotion: integra material de base de resina polimerizada y material de dientes en un único bloque monolítico con unión química homogénea (Shell Geometry), eliminando la interfase de adhesión adhesivo-diente."
+      }
+    ]
+  },
+  "html": "<p><strong>La prótesis completa digital CAD/CAM sustituye el enmuflado convencional por el fresado de discos de PMMA prepolimerizado o la adición mediante impresión 3D, reduciendo el tratamiento de 5 a solo 2 o 3 citas clínicas.</strong> La base de PMMA fresado ofrece un estándar mecánico superior, con una resistencia a flexión por encima de 135 MPa frente a los 110-120 MPa de las resinas de impresión, y carece de contracción de polimerización. Para registrar el fondo de vestíbulo sin arrastrar distorsiones de la mucosa móvil, el clínico recurre a cubetas individuales impresas rebasadas con silicona de adición ligera o al duplicado escaneado de una prótesis previa bien adaptada.</p>\n<h2>De la mufla al CAD/CAM: por qué cambia la predictibilidad clínica</h2>\n<p>El flujo analógico tradicional de la prótesis total acumula fuentes de desajuste en cada paso. Pasar por cubetas de autopolimerizable, rodetes de cera, encofrados de escayola, prensado en mufla y polimerización térmica introduce una contracción volumétrica de la resina acrílica cercana al 7%. Esa deformación obliga a dedicar demasiado tiempo en el sillón a retocar sobreextensiones con fresón y buscar contactos estables con papel de articular.</p>\n<p>En el laboratorio trabajamos con diseño asistido por ordenador y mecanizado directo para suprimir esas fases críticas. El paciente pasa de cinco visitas a resolverse en dos o tres. El archivo tridimensional queda guardado: si el paciente extravía su dentadura o sufre una fractura por caída accidental, fresamos un duplicado exacto a partir del diseño original sin necesidad de tomar registros de nuevo ni molestar al paciente en el sillón. Integrar este proceso dentro del <a href=\"https://innovadental.net/es/blog/flujo-trabajo-digital-clinica-laboratorio-protesis\">flujo de trabajo digital clínica-laboratorio</a> simplifica la comunicación técnica y agiliza las citas.</p>\n<h2>Base fresada de PMMA frente a resina impresa 3D: resistencia, ajuste y porosidad</h2>\n<p>A la hora de confeccionar la base rosa, encontramos dos tecnologías digitales con un comportamiento biológico y mecánico muy distinto.</p>\n<p>El bloque de PMMA prepolimerizado se procesa industrialmente bajo presiones y temperaturas elevadas en fábrica. Esta polimerización homogénea deja un monómero residual inferior al 1% y una estructura molecular densa, exenta de microburbujas. Su resistencia a la flexión se sitúa entre 135 y 146 MPa. Al mecanizarse por sustracción a partir de un disco sólido, la contracción de polimerización es nula: lo que diseñamos en pantalla coincide milimétricamente con el asiento mucoso. Su escasa porosidad frena la adhesión de placa y la colonización por <em>Candida albicans</em>. Esta solidez permite planificar espesores palatinos de apenas 1,4 mm sin peligro de rotura por fatiga.</p>\n<p>Las resinas de impresión 3D, en cambio, se conforman capa a capa por fotopolimerización y requieren lavado en alcohol isopropílico con posterior curado ultravioleta. Durante ese postcurado se produce una contracción volumétrica inevitable. Su resistencia mecánica ronda los 110-120 MPa, lo que obliga a engrosar la bóveda del paladar hasta un mínimo de 2,5 mm para evitar fracturas ante cargas oclusales severas.</p>\n<p>En Innovadental lo tenemos claro: para una prótesis completa definitiva recomendamos siempre base fresada de PMMA de alto impacto. La resina impresa la reservamos para modelos de prueba estética (try-in) o prótesis inmediatas provisionales.</p>\n<div style=\"overflow-x:auto\"><table><thead><tr><th>Propiedad física / clínica</th><th>PMMA fresado prepolimerizado</th><th>Resina para impresión 3D</th></tr></thead><tbody><tr><td>Resistencia a la flexión</td><td>&gt; 135–146 MPa</td><td>110–120 MPa</td></tr><tr><td>Espesor palatino recomendado</td><td>1,4 mm</td><td>Mínimo 2,5 mm</td></tr><tr><td>Contracción en procesado</td><td>0 % (fresado sustractivo)</td><td>Variable en postcurado UV</td></tr><tr><td>Monómero residual</td><td>&lt; 1 %</td><td>Dependiente del protocolo de curado</td></tr><tr><td>Porosidad y colonización por Candida</td><td>Mínima (superficie muy compacta)</td><td>Moderada</td></tr><tr><td>Indicación en laboratorio</td><td>Prótesis completa definitiva</td><td>Try-in de prueba o provisional</td></tr></tbody></table></div>\n<h2>Opciones para la arcada dentaria: disco monolítico bicolor o dientes comerciales montados</h2>\n<p>Con la base modelada, debemos solucionar el montaje oclusal. En el laboratorio resolvemos la arcada mediante dos sistemas según las demandas estéticas del caso:</p>\n<p>El disco monolítico bicolor (como Ivotion de Ivoclar) integra en un solo bloque la resina rosa y el material composite de los dientes mediante una transición molecular continua (Shell Geometry). Al no existir línea de cementado ni interfase adhesiva, el riesgo de que un diente salte por esfuerzo masticatorio es cero. La oclusión y los puntos de contacto se mecanizan con exactitud milimétrica. Su límite está en la estética anterior: aunque la gradación de capas del disco es limpia, la personalización se apoya en maquillaje superficial.</p>\n<p>Las cazoletas fresadas con dientes comerciales (como Phonares II o SR Vivodent DCL de Ivoclar) aportan mayor mimetismo. En el software vaciamos alvéolos específicos para recibir el talón de cada pieza. Los dientes de composite nanohíbrido vienen prensados de fábrica con mamelones, estratificación de dentina y degradado de translucidez incisal. La fijación química a la base se realiza mediante arenado y adhesivos de metacrilato. Es la alternativa indicada cuando el paciente exige una naturalidad estética exigente en el sector anterior.</p>\n<h2>El sellado periférico en desdentados completos: cómo sortear las limitaciones del escáner</h2>\n<p>Escanear una mucosa totalmente desdentada directamente con la boquilla intraoral suele generar problemas de retención. Los tejidos blandos del fondo de vestíbulo se colapsan con el paso del cabezal, la saliva provoca destellos que el sistema interpreta como falsos relieves y resulta inviable emular la cinemática muscular con una cámara óptica.</p>\n<p>Para conseguir succión hermética sin necesidad de recurrir a pastas zinquenólicas, recomendamos seguir dos protocolos contrastados en clínica:</p>\n<ul><li>Cubeta individual impresa con silicona fluida: diseñamos e imprimimos una cubeta con topes tisulares. En clínica realizas el sellado dinámico de bordes y una impresión de lavado (wash impression) con silicona de adición ligera. Luego puedes escanear esa cubeta en 360 grados en tu propia clínica o enviarla al laboratorio.</li><li>Duplicado digital de la prótesis previa: si el paciente lleva una dentadura con buen soporte pero gastada, realiza un rebase funcional con silicona fluida. Escaneas el intradós adaptado, la superficie pulida vestibular y el registro oclusal intermaxilar.</li></ul>\n<p>En cuanto al sellado palatino posterior (postdam), nos olvidamos del raspado a gubia sobre escayola. En exocad modelamos una banda anatómica convexa con una profundidad controlada de 0,8 a 1,2 mm en las zonas glandulares compresibles, desvaneciéndola hasta cero sobre el rafe medio para asegurar retención periférica sin provocar úlceras por sobrecompresión.</p>\n<h2>Protocolo de prótesis completa digital en 2 o 3 citas</h2>\n<p>La organización de las citas depende del punto de partida del paciente:</p>\n<p>En la primera cita se registra la anatomía del reborde y el sellado periférico mediante cubeta impresa o rebase de la prótesis previa. Si se toma como guía la prótesis antigua, se define la dimensión vertical de oclusión (DVO) y el plano oclusal mediante un <a href=\"https://innovadental.net/es/blog/registro-de-mordida-digital-escaner-intraoral\">registro de mordida digital</a>.</p>\n<p>En la segunda cita probamos el prototipo funcional o try-in. Enviamos a la clínica una réplica completa monolítica impresa en resina. Compruebas en boca el soporte labial, la fonética con fonemas sibilantes, la estabilidad en relación céntrica y la línea media. Si hace falta corregir algo, se desgasta con fresa o se añade composite fluido sobre el prototipo en la misma sesión y se reescanea.</p>\n<p>En la tercera cita colocamos la prótesis definitiva de PMMA fresado. El ajuste al asiento mucoso suele ser inmediato y reduce las visitas posteriores de alivio. En casos donde se parte de un duplicado exacto de una prótesis previa bien calibrada en DVO y mordida, este paso de prueba puede omitirse y entregar el caso definitivo en solo dos visitas.</p>\n<h2>Registros que necesitamos en Innovadental para iniciar el diseño</h2>\n<p>Para que en el laboratorio comencemos el modelado digital sin dudas geométricas, asegúrate de enviarnos:</p>\n<ul><li>Archivos STL o PLY de maxilar y mandíbula que recojan con margen generoso de mucosa el fondo de saco, las tuberosidades palatinas y los trígonos retromolares.</li><li>Escaneado limpio de la mucosa: sin saliva ni reflejos, ya que el brillo excesivo engaña a la cámara óptica y genera irregularidades en el modelo.</li><li>Registro de mordida con escáner intraoral en céntrica a la DVO planificada.</li><li>Fotografías clínicas frontales del paciente en reposo y con sonrisa amplia usando separador labial, marcando la línea media y la línea de caninos.</li><li>Selección de carta de dientes (por ejemplo, Phonares II de Ivoclar) y colorimetría deseada.</li><li>Aviso previo si la rehabilitación se concibe como prótesis mucosoportada o si evolucionará más adelante hacia una <a href=\"https://innovadental.net/es/blog/sobredentadura-locator-vs-barra-fresada\">sobredentadura sobre implantes con barra</a>.</li></ul>\n<p>Si dudas con algún software o te encuentras con un reborde muy plano, llámanos. En Innovadental revisamos los archivos contigo antes de fresar para asegurar que el ajuste al asiento mucoso sea impecable.</p>\n<h2>Preguntas frecuentes</h2>\n<h3>¿Por qué no conviene escanear la mucosa directamente con el escáner intraoral sin cubeta?</h3><p>Porque el escáner intraoral solo capta tejidos estáticos. Al no poder desplazar la musculatura periférica ni ejercer presión hidrostática, los fondos de vestíbulo y el sellado posterior quedan distorsionados, lo que reduce la retención por efecto ventosa de la prótesis.</p>\n<h3>¿Cómo se asegura la unión de los dientes comerciales a la base fresada para que no se descementen?</h3><p>En el laboratorio arenamos las cazoletas fresadas con óxido de aluminio y acondicionamos la base de cada diente con un monómero adhesivo específico de metacrilato antes de la unión química. Este protocolo garantiza una fijación sólida que evita el desprendimiento por fatiga masticatoria.</p>"
+}
