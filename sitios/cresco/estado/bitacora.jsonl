@@ -100,3 +100,6 @@
 {"t": "2026-12-04T13:27:30", "sitio": "cresco", "evento": "error", "tipo": "RuntimeError", "motivo": "Search Console no deja enviar el sitemap: la cuenta de servicio tiene el permiso «siteRestrictedUser» en sc-domain:cresco.es y hace falta «Propietario» (siteOwner) o «Completo» (siteFullUser)."}
 {"t": "2026-12-04T13:32:07", "sitio": "cresco", "evento": "sitemap_enviado", "url": "https://cresco.es/sitemap.xml"}
 {"t": "2026-12-04T13:32:07", "sitio": "cresco", "evento": "sitemap_estado", "url": "https://cresco.es/sitemap.xml", "leido": "2026-12-04T13:13:53.205Z", "dias": 0, "errores": 0, "avisos": 0}
+{"t": "2026-12-06T15:23:23", "sitio": "cresco", "evento": "aprendizaje", "clusters": 9, "hipotesis": 0, "frecuencia_recomendada": 3}
+{"t": "2026-12-06T15:23:23", "sitio": "cresco", "evento": "sitemap_estado", "url": "https://cresco.es/sitemap.xml", "leido": "2026-12-04T13:32:08.583Z", "dias": 2, "errores": 0, "avisos": 0}
+{"t": "2026-12-06T15:23:23", "sitio": "cresco", "evento": "coste", "usd": 0.0062, "modelo": "gemini-3.8-flash", "entrada": 5082, "salida": 625, "busquedas": 0}

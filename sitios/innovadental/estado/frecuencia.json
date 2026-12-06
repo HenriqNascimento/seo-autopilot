@@ -1,7 +1,7 @@
 {
   "recomendacion": {
-    "fecha": "2026-11-29",
+    "fecha": "2026-12-06",
     "valor": 3,
-    "motivo": "Se registran únicamente 6 semanas de datos históricos (<8 semanas requeridas para cambios formales). Aunque los artículos recientes se están indexando favorablemente y las impresiones crecen a 1.739/semana, no hay evidencia causal de que alterar el ritmo impacte en la adquisición de leads. Mantener 3 artículos/semana respeta el periodo de maduración y el presupuesto operativo."
+    "motivo": "Se registran únicamente 7 semanas de histórico (menos del umbral de 8 semanas para alterar cadencia de forma justificada). El ritmo de indexación e impresiones es positivo y constante, pero al no existir aún conversiones B2B, cambiar la frecuencia carece de justificación causal demostrable."
   }
 }

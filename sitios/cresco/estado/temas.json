@@ -1,37 +1,5 @@
 [
   {
-    "slug": "pagina-web-para-peluquerias-y-centros-estetica",
-    "keyword": "pagina web para peluqueria",
-    "secundarias": [
-      "diseno web centro de estetica",
-      "como captar clientes peluqueria",
-      "reserva de citas web estetica y peluqueria"
-    ],
-    "intencion": "local",
-    "etapa": "decision",
-    "cluster": "verticales",
-    "prioridad": 89,
-    "por_que": "Las peluquerías suelen tener un Instagram muy activo pero cero posicionamiento en Google cuando alguien busca un tratamiento específico (alisados, mechas balayage, barbería) en su barrio.",
-    "enfoque": "La fórmula para combinar la galería de trabajos con landing pages de servicios específicos que atraigan citas recurrentes a través de WhatsApp y Google Maps. CTA: Ver la portada gratis en 72 h.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "web-kit-digital-no-funciona-solucion",
-    "keyword": "web del kit digital no funciona",
-    "secundarias": [
-      "kit digital pagina web problemas",
-      "mi web de kit digital no me trae clientes",
-      "renovar web kit digital"
-    ],
-    "intencion": "informativa",
-    "etapa": "consideracion",
-    "cluster": "subvenciones-y-alternativas",
-    "prioridad": 89,
-    "por_que": "Cientos de miles de autónomos en España tienen webs entregadas por digitalizadores que cumplieron el trámite burocrático pero no captan ni un cliente.",
-    "enfoque": "Análisis realista de las limitaciones de las webs del Kit Digital (plantillas cerradas, sin optimización continua) frente al modelo con mantenimiento e IA evolutiva; CTA a portada gratis.",
-    "estado": "publicado"
-  },
-  {
     "slug": "como-salir-en-chatgpt-negocio-local",
     "keyword": "como salir en chatgpt negocio local",
     "secundarias": [
@@ -462,6 +430,38 @@
     "prioridad": 90,
     "por_que": "Autónomos y pymes en España pierden clientes con formularios eternos. Los usuarios buscan cómo implementar WhatsApp directo en su web para cerrar citas de inmediato.",
     "enfoque": "Análisis de conversión: por qué el botón directo de WhatsApp multiplica x3 los contactos frente al formulario clásico en negocios de proximidad. Mostrar cómo lo optimiza el agente CRO de Cresco y enlazar a pedir la prueba de portada gratis.",
+    "estado": "publicado"
+  },
+  {
+    "slug": "pagina-web-para-peluquerias-y-centros-estetica",
+    "keyword": "pagina web para peluqueria",
+    "secundarias": [
+      "diseno web centro de estetica",
+      "como captar clientes peluqueria",
+      "reserva de citas web estetica y peluqueria"
+    ],
+    "intencion": "local",
+    "etapa": "decision",
+    "cluster": "verticales",
+    "prioridad": 89,
+    "por_que": "Las peluquerías suelen tener un Instagram muy activo pero cero posicionamiento en Google cuando alguien busca un tratamiento específico (alisados, mechas balayage, barbería) en su barrio.",
+    "enfoque": "La fórmula para combinar la galería de trabajos con landing pages de servicios específicos que atraigan citas recurrentes a través de WhatsApp y Google Maps. CTA: Ver la portada gratis en 72 h.",
+    "estado": "publicado"
+  },
+  {
+    "slug": "web-kit-digital-no-funciona-solucion",
+    "keyword": "web del kit digital no funciona",
+    "secundarias": [
+      "kit digital pagina web problemas",
+      "mi web de kit digital no me trae clientes",
+      "renovar web kit digital"
+    ],
+    "intencion": "informativa",
+    "etapa": "consideracion",
+    "cluster": "subvenciones-y-alternativas",
+    "prioridad": 89,
+    "por_que": "Cientos de miles de autónomos en España tienen webs entregadas por digitalizadores que cumplieron el trámite burocrático pero no captan ni un cliente.",
+    "enfoque": "Análisis realista de las limitaciones de las webs del Kit Digital (plantillas cerradas, sin optimización continua) frente al modelo con mantenimiento e IA evolutiva; CTA a portada gratis.",
     "estado": "publicado"
   },
   {

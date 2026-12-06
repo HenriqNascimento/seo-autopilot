@@ -1,7 +1,7 @@
 {
   "recomendacion": {
-    "fecha": "2026-11-29",
+    "fecha": "2026-12-06",
     "valor": 3,
-    "motivo": "Se mantiene la frecuencia de 3 artículos por semana al contar con solo 5 semanas de métricas registradas (menos del umbral prudencial de 8 semanas) y ningún artículo superando los 30 días de vida. Este ajuste no responde a una inferencia causal de rendimiento de contenido, sino al cumplimiento del periodo de maduración técnica mínimo requerido para que Google rastree e indexe el inventario antes d"
+    "motivo": "Se registran solo 6 semanas de seguimiento (menos del umbral prudencial de 8 semanas) y los artículos tienen entre 3 y 34 días de vida sin impresiones registradas en Search Console. Mantener 3 artículos por semana permite continuar nutriendo los clusters temáticos dentro del presupuesto sin saturar el dominio mientras Google procesa la indexación; esta decisión es de carácter operativo y no repres"
   }
 }
