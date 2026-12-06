@@ -1,43 +1,49 @@
 [
- {
-  "tipo": "pagina_seo",
-  "url": "https://innovadental.net",
-  "titulo_seo": "Laboratorio dental y protésico en A Coruña | Innovadental",
-  "meta": "Laboratorio dental y protésico en A Coruña para clínicas: coronas de zirconio y disilicato, prótesis sobre implantes y flujo digital. Envíanos tu caso.",
-  "motivo": "«protesico dental coruña»: 553 impresiones en posición 8,3 con 1 clic; la marca estaba mal escrita (Innovandental)",
-  "estado": "hecho",
-  "fecha": "2026-12-06",
-  "resultado": "«Prótesis Dentales CAD/CAM | Laboratorio A Coruña | Innovandental» → «Laboratorio dental y protésico en A Coruña | Innovadental»"
- },
- {
-  "tipo": "actualizar_post",
-  "url": "https://innovadental.net/es/blog/tipos-de-prótesis-dentales-2025",
-  "instrucciones": "Ponlo al día para 2026: cambia 2025 por 2026 en H1, título SEO, meta y texto; revisa que lo técnico siga vigente y corrige lo que haya quedado desfasado. Mantén el URL y el enfoque.",
-  "debe_contener": [
-   "2026"
-  ],
-  "motivo": "mejor artículo (18 clics, posición 5,6) con el año desfasado",
-  "estado": "hecho",
-  "fecha": "2026-12-06",
-  "resultado": "3147 → 3058 palabras; Tipos de Prótesis Dentales 2026: Guía para Tu Sonrisa; Actualización temporal completa de 2025 a 2026 en H1, H2, introducción, enlaces internos, cuerpo del texto y FAQ 5. Corrección del error técnico de PEEK (sustituido 'Poliéster Éter Cetona' por la denominación técnica correcta 'poliéter éter cetona' y contextualizado su comportamiento viscoelástico)."
- },
- {
-  "tipo": "ampliar_post",
-  "url": "https://innovadental.net/es/blog/flujo-trabajo-digital-clinica-laboratorio-protesis",
-  "keyword": "flujo de trabajo digital clínica laboratorio",
-  "motivo": "1.141 impresiones en posición 16,6 y 0 clics: empujarlo a la primera página",
-  "estado": "hecho",
-  "fecha": "2026-12-06",
-  "resultado": "Flujo de trabajo digital de implantes y prótesis | Se han añadido tres secciones estratégicas para atacar las búsquedas de mayor volumen y oportunidad: 1) Flujo digital de implantes (planificación CBCT+STL, guías quirúrgicas y escaneo con scanbodies/escáner táctil), 2) Integración clínica-laboratorio paso a paso (requisitos de escaneado, mucosas, mu"
- },
- {
-  "tipo": "limpiar_head",
-  "url": "https://innovadental.net/es/blog/tipos-de-prótesis-dentales-2025",
-  "motivo": "head HTML con segundo <title>, meta y canonical a innovandental.net (dominio mal escrito) y JSON-LD desactualizado"
- },
- {
-  "tipo": "limpiar_head",
-  "url": "https://innovadental.net/es/blog/flujo-trabajo-digital-clinica-laboratorio-protesis",
-  "motivo": "head HTML con segundo <title>, meta y canonical a innovandental.net (dominio mal escrito) y JSON-LD desactualizado"
- }
+  {
+    "tipo": "pagina_seo",
+    "url": "https://innovadental.net",
+    "titulo_seo": "Laboratorio dental y protésico en A Coruña | Innovadental",
+    "meta": "Laboratorio dental y protésico en A Coruña para clínicas: coronas de zirconio y disilicato, prótesis sobre implantes y flujo digital. Envíanos tu caso.",
+    "motivo": "«protesico dental coruña»: 553 impresiones en posición 8,3 con 1 clic; la marca estaba mal escrita (Innovandental)",
+    "estado": "hecho",
+    "fecha": "2026-12-06",
+    "resultado": "«Prótesis Dentales CAD/CAM | Laboratorio A Coruña | Innovandental» → «Laboratorio dental y protésico en A Coruña | Innovadental»"
+  },
+  {
+    "tipo": "actualizar_post",
+    "url": "https://innovadental.net/es/blog/tipos-de-prótesis-dentales-2025",
+    "instrucciones": "Ponlo al día para 2026: cambia 2025 por 2026 en H1, título SEO, meta y texto; revisa que lo técnico siga vigente y corrige lo que haya quedado desfasado. Mantén el URL y el enfoque.",
+    "debe_contener": [
+      "2026"
+    ],
+    "motivo": "mejor artículo (18 clics, posición 5,6) con el año desfasado",
+    "estado": "hecho",
+    "fecha": "2026-12-06",
+    "resultado": "3147 → 3058 palabras; Tipos de Prótesis Dentales 2026: Guía para Tu Sonrisa; Actualización temporal completa de 2025 a 2026 en H1, H2, introducción, enlaces internos, cuerpo del texto y FAQ 5. Corrección del error técnico de PEEK (sustituido 'Poliéster Éter Cetona' por la denominación técnica correcta 'poliéter éter cetona' y contextualizado su comportamiento viscoelástico)."
+  },
+  {
+    "tipo": "ampliar_post",
+    "url": "https://innovadental.net/es/blog/flujo-trabajo-digital-clinica-laboratorio-protesis",
+    "keyword": "flujo de trabajo digital clínica laboratorio",
+    "motivo": "1.141 impresiones en posición 16,6 y 0 clics: empujarlo a la primera página",
+    "estado": "hecho",
+    "fecha": "2026-12-06",
+    "resultado": "Flujo de trabajo digital de implantes y prótesis | Se han añadido tres secciones estratégicas para atacar las búsquedas de mayor volumen y oportunidad: 1) Flujo digital de implantes (planificación CBCT+STL, guías quirúrgicas y escaneo con scanbodies/escáner táctil), 2) Integración clínica-laboratorio paso a paso (requisitos de escaneado, mucosas, mu"
+  },
+  {
+    "tipo": "limpiar_head",
+    "url": "https://innovadental.net/es/blog/tipos-de-prótesis-dentales-2025",
+    "motivo": "head HTML con segundo <title>, meta y canonical a innovandental.net (dominio mal escrito) y JSON-LD desactualizado",
+    "estado": "hecho",
+    "fecha": "2026-12-06",
+    "resultado": "head HTML vaciado (7049 caracteres, copia en estado/copias/)"
+  },
+  {
+    "tipo": "limpiar_head",
+    "url": "https://innovadental.net/es/blog/flujo-trabajo-digital-clinica-laboratorio-protesis",
+    "motivo": "head HTML con segundo <title>, meta y canonical a innovandental.net (dominio mal escrito) y JSON-LD desactualizado",
+    "estado": "hecho",
+    "fecha": "2026-12-06",
+    "resultado": "head HTML vaciado (7723 caracteres, copia en estado/copias/)"
+  }
 ]
