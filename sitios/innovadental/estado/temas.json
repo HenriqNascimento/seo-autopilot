@@ -17,7 +17,8 @@
   "enfoque": "Guía técnica centrada en la decisión clínica del dentista: cuándo indicar cada material (zona anterior/posterior, bruxismo, espacio interoclusal, color del muñón, diente natural o implante), la preparación dentaria que exige cada uno (grosores mínimos, tipo de terminación, reducción oclusal), la cimentación (adhesiva o convencional, tratamiento de la superficie del material) y la estética (translucidez, monolítico o estratificado, muñones oscuros). Incluye una tabla comparativa de decisión. Datos técnicos solo de fabricantes o literatura con fuente.",
   "instrucciones": "Guía técnica centrada en la decisión clínica del dentista: cuándo indicar cada material (zona anterior/posterior, bruxismo, espacio interoclusal, color del muñón, diente natural o implante), la preparación dentaria que exige cada uno (grosores mínimos, tipo de terminación, reducción oclusal), la cimentación (adhesiva o convencional, tratamiento de la superficie del material) y la estética (translucidez, monolítico o estratificado, muñones oscuros). Incluye una tabla comparativa de decisión. Datos técnicos solo de fabricantes o literatura con fuente.",
   "manual": true,
-  "estado": "pendiente"
+  "estado": "convertido_en_encargo",
+  "motivo": "ya existe un artículo sobre lo mismo: se reescribe el existente (mismo URL) en vez de publicar uno nuevo"
  },
  {
   "slug": "metal-ceramica-vs-zirconio",
@@ -37,7 +38,8 @@
   "enfoque": "Guía técnica centrada en la decisión clínica del dentista: cuándo indicar cada material (zona anterior/posterior, bruxismo, espacio interoclusal, color del muñón, diente natural o implante), la preparación dentaria que exige cada uno (grosores mínimos, tipo de terminación, reducción oclusal), la cimentación (adhesiva o convencional, tratamiento de la superficie del material) y la estética (translucidez, monolítico o estratificado, muñones oscuros). Incluye una tabla comparativa de decisión. Datos técnicos solo de fabricantes o literatura con fuente.",
   "instrucciones": "Guía técnica centrada en la decisión clínica del dentista: cuándo indicar cada material (zona anterior/posterior, bruxismo, espacio interoclusal, color del muñón, diente natural o implante), la preparación dentaria que exige cada uno (grosores mínimos, tipo de terminación, reducción oclusal), la cimentación (adhesiva o convencional, tratamiento de la superficie del material) y la estética (translucidez, monolítico o estratificado, muñones oscuros). Incluye una tabla comparativa de decisión. Datos técnicos solo de fabricantes o literatura con fuente.",
   "manual": true,
-  "estado": "pendiente"
+  "estado": "convertido_en_encargo",
+  "motivo": "ya existe un artículo sobre lo mismo: se reescribe el existente (mismo URL) en vez de publicar uno nuevo"
  },
  {
   "slug": "registro-de-mordida-digital-escaner-intraoral",

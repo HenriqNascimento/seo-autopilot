@@ -4,6 +4,8 @@ Tipos:
   pagina_seo      cambia <title> y meta description de una página del sitio (HubSpot)
   actualizar_post reescribe un post existente con unas instrucciones (p. ej. ponerlo al día de año)
   ampliar_post    añade secciones/FAQ que responden a sus consultas reales de GSC y mejora su snippet
+  reescribir_post reescribe por completo un post existente con el proceso normal (briefing, redacción, edición y
+                  control de calidad) y un título/encargo del dueño; conserva el URL y lo que ya ha ganado en Google
   limpiar_head    vacía el «head HTML» de un post que duplica title/meta/canonical del tema (guarda copia)
 """
 import datetime as dt
@@ -121,6 +123,24 @@ def limpiar_head(e):
     return f"head HTML vaciado ({len(head)} caracteres, copia en estado/copias/)"
 
 
+def reescribir_post(e):
+    from .publicacion import existentes
+    p = _post(e["url"])
+    actual = cms().obtener(p["id"])
+    guardar(f"copias/cuerpo-{p['id']}.html", actual.get("postBody") or "")  # copia del texto anterior
+    tema = {"slug": p["slug"], "keyword": e["keyword"], "secundarias": e.get("secundarias", []),
+            "enfoque": e.get("instrucciones", ""), "instrucciones": e.get("instrucciones", ""),
+            "titulo_fijo": e.get("titulo"), "titulo_seo_fijo": e.get("titulo_seo")}
+    otros = [x for x in existentes() if _url(x["url"]) != _url(p["url"])]
+    a, nota, _ = redaccion.escribir(tema, otros)
+    cuerpo = redaccion.a_html(a, sitio()["url"])
+    if not SIMULAR:
+        cms().actualizar_en_vivo(p["id"], {"postBody": cuerpo, "name": a["titulo"], "htmlTitle": a["titulo_seo"],
+                                           "metaDescription": a["meta_description"], "postSummary": a["resumen"]})
+    guardar(f"articulos/{p['slug'].replace('/', '_')}.json", {"articulo": a, "html": cuerpo, "reescrito": True})
+    return f"{redaccion.palabras(a)} palabras; nota mínima {min(nota.values())}; {a['titulo_seo']}"
+
+
 def pendientes():
     return [e for e in leer("encargos.json", []) if e.get("estado", "pendiente") == "pendiente"]
 
@@ -134,7 +154,7 @@ def ejecutar():
             continue
         try:
             res = {"pagina_seo": pagina_seo, "actualizar_post": actualizar_post, "ampliar_post": ampliar_post,
-                   "limpiar_head": limpiar_head}[e["tipo"]](e)
+                   "limpiar_head": limpiar_head, "reescribir_post": reescribir_post}[e["tipo"]](e)
             e.update(estado="hecho", fecha=dt.date.today().isoformat(), resultado=res)
             registrar("encargo", tipo=e["tipo"], url=e["url"], resultado=res[:300])
             print(f"✅ {e['tipo']} {e['url']}: {res}")
