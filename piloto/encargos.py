@@ -77,6 +77,8 @@ H1 actual: {actual.get('name')}
 Título SEO actual: {actual.get('htmlTitle')}
 Meta actual: {actual.get('metaDescription')}
 Cuerpo actual (HTML): {cuerpo}""", ACTUALIZACION, web=True, pensar="high", max_tokens=60000)
+    if e.get("titulo_seo"):  # el dueño fija el <title>
+        r["titulo_seo"] = e["titulo_seo"]
     viejo, nuevo = len(re.sub(r"<[^>]+>", " ", cuerpo).split()), len(re.sub(r"<[^>]+>", " ", r["html"]).split())
     fallos = _revisar(r["html"], r["titulo_seo"], r["meta_description"])
     if nuevo < 0.9 * viejo:
@@ -84,6 +86,9 @@ Cuerpo actual (HTML): {cuerpo}""", ACTUALIZACION, web=True, pensar="high", max_t
     enlaces = set(re.findall(r'href="([^"]+)"', cuerpo)) - set(re.findall(r'href="([^"]+)"', r["html"]))
     if enlaces:
         fallos.append(f"se han perdido enlaces: {sorted(enlaces)[:3]}")
+    ob = sitio().get("enlace_obligatorio")
+    if e.get("con_enlace_obligatorio") and ob and ob["url"] not in r["html"]:
+        fallos.append(f"falta el enlace interno a {ob['url']}")
     for obligatorio in e.get("debe_contener", []):
         if obligatorio.lower() not in (r["titulo"] + r["titulo_seo"]).lower():
             fallos.append(f"el título no contiene «{obligatorio}»")
