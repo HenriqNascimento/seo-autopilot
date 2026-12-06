@@ -1,0 +1,129 @@
+{
+  "articulo": {
+    "titulo": "Metal-cerámica vs zirconio",
+    "titulo_seo": "Metal-cerámica vs zirconio: guía clínica para elegir",
+    "meta_description": "Metal-cerámica vs zirconio: diferencias de tallado, cementación y biomecánica. Criterios técnicos de laboratorio para elegir el material en cada caso.",
+    "resumen": "Criterios técnicos para elegir entre metal-cerámica y zirconio: espesores de tallado, comportamiento biomecánico, estética sobre muñones oscuros y protocolos de fijación.",
+    "bloques": [
+      {
+        "tipo": "p",
+        "texto": "<strong>La elección entre metal-cerámica y zirconio depende del espacio interoclusal, la exigencia estética y el sustrato biomecánico.</strong> En sectores posteriores con espacio vertical comprometido o bruxismo, el zirconio monolítico (3Y-TZP) es la opción prioritaria por su resistencia a la flexión de hasta 1200 MPa y un tallado conservador de 0,6 a 1,0 mm. Por contra, la metal-cerámica exige reducir entre 1,5 y 2,0 mm de tejido dentario, pero conserva predictibilidad en puentes extensos o preparaciones retentivas que admiten cementado convencional."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Criterios clínicos para elegir entre metal-cerámica y zirconio"
+      },
+      {
+        "tipo": "p",
+        "texto": "En el laboratorio vemos llegar con frecuencia prescripciones de metal-cerámica para molares con apenas 1 mm de espacio oclusal. En esa situación, la metal-cerámica está condenada al fracaso: o dejamos una isla de metal visto en la cara oclusal, o la cerámica feldespática terminará fracturándose por falta de espesor sustentado. Para un bruxista en posterior, zirconio monolítico; no lo dudaríamos."
+      },
+      {
+        "tipo": "p",
+        "texto": "La selección del material debe responder a variables anatómicas y mecánicas muy concretas:"
+      },
+      {
+        "tipo": "ul",
+        "texto": "Espacio interoclusal: el zirconio monolítico trabaja con seguridad con 0,6 a 0,8 mm en cúspides de soporte. La metal-cerámica requiere un mínimo de 1,5 mm repartidos entre la cofia de cromo-cobalto (0,3-0,5 mm), el opacador (0,2 mm) y la cerámica estratificada (al menos 0,8 mm).\nParafunciones y bruxismo: el zirconio anatómico pulido a espejo suprime el riesgo de fractura catastrófica y de desprendimiento cerámico.\nLongitud del vano: en puentes posteriores de cuatro o más piezas con tramos largos, las estructuras fresadas o sinterizadas de cromo-cobalto aportan rigidez contrastada, aunque el zirconio 3Y-TZP con conectores bien dimensionados (mínimo de 12 a 16 mm²) ofrece un comportamiento fiable.\nSoporte implantario: sobre implantes, recomendamos bases de titanio mecanizadas frente a calcinables colados para garantizar un ajuste pasivo milimétrico y proteger el tornillo clínico."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Biomecánica y preparación dentaria: grosores y línea de terminación"
+      },
+      {
+        "tipo": "p",
+        "texto": "El tallado para metal-cerámica y para zirconio responde a filosofías biomecánicas distintas. La prótesis con base metálica obliga a desgastar tejido sano para compensar la superposición de capas. El zirconio mecanizado por CAD-CAM permite ser mucho más conservador con el remanente biológico."
+      },
+      {
+        "tipo": "p",
+        "texto": "En metal-cerámica, la preparación vestibular idónea es un hombro recto biselado o un chamfer profundo de 1,2 a 1,5 mm para alojar el metal y el opacador sin generar sobrecontorno ni sombras grises gingivales. En las caras linguales o palatinas, si se opta por un collarín metálico lingual sin recubrimiento cerámico, basta con reducir 0,5 mm."
+      },
+      {
+        "tipo": "p",
+        "texto": "El zirconio monolítico tolera tallados con chamfer suave redondeado de 0,6 mm e incluso preparaciones verticales sin línea definida, como la <a href=\"https://innovadental.net/es/blog/tecnica-bopt-provisionales-pmma-manejo-tejidos-blandos\">técnica BOPT sobre muñones a filo de cuchillo</a>. En estos casos el margen se define digitalmente en el software de diseño y el material resiste el fresado sin sufrir fracturas en el borde."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Comportamiento estético y muñones oscuros: generaciones de zirconio"
+      },
+      {
+        "tipo": "p",
+        "texto": "No todo el zirconio se comporta igual en boca. La resistencia mecánica y la translucidez varían según el dopaje con itrio:"
+      },
+      {
+        "tipo": "ul",
+        "texto": "3Y-TZP (3 % molar de itrio): fase tetragonal dominante. Resistencia a la flexión de 1000 a 1200 MPa y alta tenacidad de fractura. Su opacidad relativa es una ventaja técnica para enmascarar muñones teñidos por endodoncia o pernos colados en molares.\n4Y-PSZ (multicapa intermedio): contiene en torno a un 25 % de fase cúbica. Ofrece entre 750 y 900 MPa. Equilibra mimetismo y resistencia, muy indicado para premolares y puentes anteriores cortos.\n5Y-PSZ (alta translucidez): hasta un 50 % de fase cúbica. Su resistencia desciende a 600-700 MPa. Proporciona una luminosidad cercana al <a href=\"https://innovadental.net/es/blog/disilicato-de-litio-para-coronas-dentales\">disilicato de litio</a>, pero está contraindicado en bruxistas y en puentes posteriores con conectores comprometidos."
+      },
+      {
+        "tipo": "p",
+        "texto": "El color no se acierta en el laboratorio: se comunica desde la clínica. Cuando nos llega un muñón teñido por tetraciclinas o un perno colado muy oscuro, la metal-cerámica bloquea el fondo con 0,2 mm de opacador, pero suele producir una corona plana y sin profundidad óptica. Con una cofia de zirconio 3Y-TZP de valor adecuado logramos neutralizar el sustrato metálico manteniendo una transición natural hacia el cuello de la corona, sin el halo grisáceo que delata al metal con la recesión del margen gingival."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Protocolos de fijación: cementación convencional o adhesión con 10-MDP"
+      },
+      {
+        "tipo": "p",
+        "texto": "Un error que todavía vemos en clínica es intentar grabar la superficie interna del zirconio con ácido fluorhídrico. Al ser una cerámica policristalina sin matriz vítrea de sílice, el ácido fluorhídrico no genera microrretenciones y resulta inútil."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si la preparación presenta suficiente altura axial (más de 4 mm) y una convergencia de 6° a 10°, el zirconio 3Y-TZP puede fijarse con cemento de ionómero de vidrio convencional o modificado con resina (RMGI). La metal-cerámica admite igualmente este protocolo tradicional con fosfato de zinc o RMGI con décadas de respaldo clínico."
+      },
+      {
+        "tipo": "p",
+        "texto": "Cuando el muñón es corto o expulsivo, el zirconio demanda adhesión química estricta: microarenado con partículas de óxido de aluminio (Al2O3 de 50 µm a 1-2 bares de presión), aplicación de un agente de unión que contenga monómero 10-MDP para enlazarse con los óxidos de circonio, y cementación con resina dual. Es crítico evitar la contaminación con saliva tras el arenado, ya que los fosfatos salivales bloquean los enlaces del material."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Desgaste del antagonista y riesgo de chipping"
+      },
+      {
+        "tipo": "p",
+        "texto": "El astillamiento o chipping cerámico ha sido el caballo de batalla histórico de las coronas metal-cerámicas y del zirconio estratificado. La diferencia de coeficiente de dilatación térmica entre la base y la masa feldespática, sumada a las tensiones de cocción, facilita la fractura cohesiva ante cargas excéntricas."
+      },
+      {
+        "tipo": "p",
+        "texto": "El zirconio monolítico elimina esa interfaz: al ser una sola masa homogénea, no hay riesgo de chipping."
+      },
+      {
+        "tipo": "p",
+        "texto": "Persiste en ocasiones la creencia de que el zirconio es excesivamente abrasivo con el diente antagonista. La literatura científica evidencia lo contrario: el zirconio monolítico con pulido mecánico a espejo genera menos desgaste en el esmalte opuesto que una cerámica feldespática glaseada. El glaseado superficial de una corona de metal-cerámica se desgasta en pocos meses por masticación, dejando al descubierto una cerámica rugosa que actúa como una lima sobre el antagonista. El zirconio pulido, en cambio, mantiene su textura lisa con los años."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si ajustas un contacto oclusal en clínica, no te limites a poner pasta de glaseado rápido. Hay que pasar la secuencia completa de gomas diamantadas hasta recuperar el brillo especular."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Tabla comparativa de decisión clínica"
+      },
+      {
+        "tipo": "tabla",
+        "texto": "Criterio clínico | Metal-cerámica (Co-Cr) | Zirconio monolítico (3Y/4Y) | Zirconio estratificado\nEspacio oclusal mínimo | 1,5 a 2,0 mm | 0,6 a 1,0 mm | 1,5 a 1,8 mm\nLínea de terminación | Chamfer profundo u hombro recto | Chamfer suave o filo de cuchillo (BOPT) | Chamfer redondeado\nResistencia a la flexión | 450-800 MPa (núcleo metálico) | 800 a 1200 MPa | Cofia 1000 MPa / Frente 90-120 MPa\nRiesgo de chipping | Frecuente ante cargas parafuncionales | Nulo (estructura homogénea) | Presente si la cofia no sustenta la cúspide\nAbrasión sobre antagonista | Elevada si se pierde el glaseado | Mínima si la superficie está pulida a espejo | Elevada al exponerse la cerámica feldespática\nSustrato oscuro o perno colado | Enmascaramiento total con opacador | Excelente con 3Y-TZP; moderado con 4Y | Depende del valor y opacidad de la cofia\nProtocolo de cementado | Fosfato de zinc o ionómero de vidrio | Ionómero si es retentivo; adhesión con MDP si es expulsivo | Ionómero o adhesión con primer MDP\nIndicación de elección | Puentes extensos sobre muñones retentivos | Molares, bruxistas y espacio interoclusal reducido | Sector anterior con alta demanda estética"
+      },
+      {
+        "tipo": "p",
+        "texto": "Si tienes dudas al calcular grosores o elegir la estructura para un caso complejo, llámanos al laboratorio (+34 981 65 20 66). Como <a href=\"https://innovadental.net/es/blog/laboratorio-protesis-dental-coruna-galicia\">laboratorio dental en A Coruña</a> que trabaja a diario con clínicas de toda Galicia, revisamos el escaneado o el modelo contigo antes de fresar para asegurar que la preparación responda a lo que el material necesita."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Cómo se retira una corona de zirconio monolítico si es necesario seccionarla en clínica?",
+        "a": "Requiere fresas de diamante de grano grueso específicas para zirconio montadas en turbina a máxima velocidad y con refrigeración abundante por agua. Las fresas transmetal de carburo de tungsteno, habituales para cortar cofias de metal-cerámica, pierden el filo de inmediato al tocar la estructura policristalina del zirconio."
+      },
+      {
+        "q": "¿Se puede enviar una impresión convencional de silicona para fabricar coronas de zirconio?",
+        "a": "Sí. Aunque el mecanizado del zirconio es siempre un proceso CAD-CAM, en el laboratorio digitalizamos los modelos de escayola vaciados a partir de siliconas de adición o poliéter con escáneres ópticos de mesa."
+      }
+    ],
+    "tags": [
+      "Prótesis fija",
+      "Zirconio",
+      "Criterio clínico"
+    ],
+    "foto": "cat-zr-puente-2.jpg",
+    "alt_foto": "Puente posterior de zirconio monolítico pulido sobre modelo de trabajo"
+  },
+  "html": "<p><strong>La elección entre metal-cerámica y zirconio depende del espacio interoclusal, la exigencia estética y el sustrato biomecánico.</strong> En sectores posteriores con espacio vertical comprometido o bruxismo, el zirconio monolítico (3Y-TZP) es la opción prioritaria por su resistencia a la flexión de hasta 1200 MPa y un tallado conservador de 0,6 a 1,0 mm. Por contra, la metal-cerámica exige reducir entre 1,5 y 2,0 mm de tejido dentario, pero conserva predictibilidad en puentes extensos o preparaciones retentivas que admiten cementado convencional.</p>\n<h2>Criterios clínicos para elegir entre metal-cerámica y zirconio</h2>\n<p>En el laboratorio vemos llegar con frecuencia prescripciones de metal-cerámica para molares con apenas 1 mm de espacio oclusal. En esa situación, la metal-cerámica está condenada al fracaso: o dejamos una isla de metal visto en la cara oclusal, o la cerámica feldespática terminará fracturándose por falta de espesor sustentado. Para un bruxista en posterior, zirconio monolítico; no lo dudaríamos.</p>\n<p>La selección del material debe responder a variables anatómicas y mecánicas muy concretas:</p>\n<ul><li>Espacio interoclusal: el zirconio monolítico trabaja con seguridad con 0,6 a 0,8 mm en cúspides de soporte. La metal-cerámica requiere un mínimo de 1,5 mm repartidos entre la cofia de cromo-cobalto (0,3-0,5 mm), el opacador (0,2 mm) y la cerámica estratificada (al menos 0,8 mm).</li><li>Parafunciones y bruxismo: el zirconio anatómico pulido a espejo suprime el riesgo de fractura catastrófica y de desprendimiento cerámico.</li><li>Longitud del vano: en puentes posteriores de cuatro o más piezas con tramos largos, las estructuras fresadas o sinterizadas de cromo-cobalto aportan rigidez contrastada, aunque el zirconio 3Y-TZP con conectores bien dimensionados (mínimo de 12 a 16 mm²) ofrece un comportamiento fiable.</li><li>Soporte implantario: sobre implantes, recomendamos bases de titanio mecanizadas frente a calcinables colados para garantizar un ajuste pasivo milimétrico y proteger el tornillo clínico.</li></ul>\n<h2>Biomecánica y preparación dentaria: grosores y línea de terminación</h2>\n<p>El tallado para metal-cerámica y para zirconio responde a filosofías biomecánicas distintas. La prótesis con base metálica obliga a desgastar tejido sano para compensar la superposición de capas. El zirconio mecanizado por CAD-CAM permite ser mucho más conservador con el remanente biológico.</p>\n<p>En metal-cerámica, la preparación vestibular idónea es un hombro recto biselado o un chamfer profundo de 1,2 a 1,5 mm para alojar el metal y el opacador sin generar sobrecontorno ni sombras grises gingivales. En las caras linguales o palatinas, si se opta por un collarín metálico lingual sin recubrimiento cerámico, basta con reducir 0,5 mm.</p>\n<p>El zirconio monolítico tolera tallados con chamfer suave redondeado de 0,6 mm e incluso preparaciones verticales sin línea definida, como la <a href=\"https://innovadental.net/es/blog/tecnica-bopt-provisionales-pmma-manejo-tejidos-blandos\">técnica BOPT sobre muñones a filo de cuchillo</a>. En estos casos el margen se define digitalmente en el software de diseño y el material resiste el fresado sin sufrir fracturas en el borde.</p>\n<h2>Comportamiento estético y muñones oscuros: generaciones de zirconio</h2>\n<p>No todo el zirconio se comporta igual en boca. La resistencia mecánica y la translucidez varían según el dopaje con itrio:</p>\n<ul><li>Y-TZP (3 % molar de itrio): fase tetragonal dominante. Resistencia a la flexión de 1000 a 1200 MPa y alta tenacidad de fractura. Su opacidad relativa es una ventaja técnica para enmascarar muñones teñidos por endodoncia o pernos colados en molares.</li><li>Y-PSZ (multicapa intermedio): contiene en torno a un 25 % de fase cúbica. Ofrece entre 750 y 900 MPa. Equilibra mimetismo y resistencia, muy indicado para premolares y puentes anteriores cortos.</li><li>Y-PSZ (alta translucidez): hasta un 50 % de fase cúbica. Su resistencia desciende a 600-700 MPa. Proporciona una luminosidad cercana al <a href=\"https://innovadental.net/es/blog/disilicato-de-litio-para-coronas-dentales\">disilicato de litio</a>, pero está contraindicado en bruxistas y en puentes posteriores con conectores comprometidos.</li></ul>\n<p>El color no se acierta en el laboratorio: se comunica desde la clínica. Cuando nos llega un muñón teñido por tetraciclinas o un perno colado muy oscuro, la metal-cerámica bloquea el fondo con 0,2 mm de opacador, pero suele producir una corona plana y sin profundidad óptica. Con una cofia de zirconio 3Y-TZP de valor adecuado logramos neutralizar el sustrato metálico manteniendo una transición natural hacia el cuello de la corona, sin el halo grisáceo que delata al metal con la recesión del margen gingival.</p>\n<h2>Protocolos de fijación: cementación convencional o adhesión con 10-MDP</h2>\n<p>Un error que todavía vemos en clínica es intentar grabar la superficie interna del zirconio con ácido fluorhídrico. Al ser una cerámica policristalina sin matriz vítrea de sílice, el ácido fluorhídrico no genera microrretenciones y resulta inútil.</p>\n<p>Si la preparación presenta suficiente altura axial (más de 4 mm) y una convergencia de 6° a 10°, el zirconio 3Y-TZP puede fijarse con cemento de ionómero de vidrio convencional o modificado con resina (RMGI). La metal-cerámica admite igualmente este protocolo tradicional con fosfato de zinc o RMGI con décadas de respaldo clínico.</p>\n<p>Cuando el muñón es corto o expulsivo, el zirconio demanda adhesión química estricta: microarenado con partículas de óxido de aluminio (Al2O3 de 50 µm a 1-2 bares de presión), aplicación de un agente de unión que contenga monómero 10-MDP para enlazarse con los óxidos de circonio, y cementación con resina dual. Es crítico evitar la contaminación con saliva tras el arenado, ya que los fosfatos salivales bloquean los enlaces del material.</p>\n<h2>Desgaste del antagonista y riesgo de chipping</h2>\n<p>El astillamiento o chipping cerámico ha sido el caballo de batalla histórico de las coronas metal-cerámicas y del zirconio estratificado. La diferencia de coeficiente de dilatación térmica entre la base y la masa feldespática, sumada a las tensiones de cocción, facilita la fractura cohesiva ante cargas excéntricas.</p>\n<p>El zirconio monolítico elimina esa interfaz: al ser una sola masa homogénea, no hay riesgo de chipping.</p>\n<p>Persiste en ocasiones la creencia de que el zirconio es excesivamente abrasivo con el diente antagonista. La literatura científica evidencia lo contrario: el zirconio monolítico con pulido mecánico a espejo genera menos desgaste en el esmalte opuesto que una cerámica feldespática glaseada. El glaseado superficial de una corona de metal-cerámica se desgasta en pocos meses por masticación, dejando al descubierto una cerámica rugosa que actúa como una lima sobre el antagonista. El zirconio pulido, en cambio, mantiene su textura lisa con los años.</p>\n<p>Si ajustas un contacto oclusal en clínica, no te limites a poner pasta de glaseado rápido. Hay que pasar la secuencia completa de gomas diamantadas hasta recuperar el brillo especular.</p>\n<h2>Tabla comparativa de decisión clínica</h2>\n<div style=\"overflow-x:auto\"><table><thead><tr><th>Criterio clínico</th><th>Metal-cerámica (Co-Cr)</th><th>Zirconio monolítico (3Y/4Y)</th><th>Zirconio estratificado</th></tr></thead><tbody><tr><td>Espacio oclusal mínimo</td><td>1,5 a 2,0 mm</td><td>0,6 a 1,0 mm</td><td>1,5 a 1,8 mm</td></tr><tr><td>Línea de terminación</td><td>Chamfer profundo u hombro recto</td><td>Chamfer suave o filo de cuchillo (BOPT)</td><td>Chamfer redondeado</td></tr><tr><td>Resistencia a la flexión</td><td>450-800 MPa (núcleo metálico)</td><td>800 a 1200 MPa</td><td>Cofia 1000 MPa / Frente 90-120 MPa</td></tr><tr><td>Riesgo de chipping</td><td>Frecuente ante cargas parafuncionales</td><td>Nulo (estructura homogénea)</td><td>Presente si la cofia no sustenta la cúspide</td></tr><tr><td>Abrasión sobre antagonista</td><td>Elevada si se pierde el glaseado</td><td>Mínima si la superficie está pulida a espejo</td><td>Elevada al exponerse la cerámica feldespática</td></tr><tr><td>Sustrato oscuro o perno colado</td><td>Enmascaramiento total con opacador</td><td>Excelente con 3Y-TZP; moderado con 4Y</td><td>Depende del valor y opacidad de la cofia</td></tr><tr><td>Protocolo de cementado</td><td>Fosfato de zinc o ionómero de vidrio</td><td>Ionómero si es retentivo; adhesión con MDP si es expulsivo</td><td>Ionómero o adhesión con primer MDP</td></tr><tr><td>Indicación de elección</td><td>Puentes extensos sobre muñones retentivos</td><td>Molares, bruxistas y espacio interoclusal reducido</td><td>Sector anterior con alta demanda estética</td></tr></tbody></table></div>\n<p>Si tienes dudas al calcular grosores o elegir la estructura para un caso complejo, llámanos al laboratorio (+34 981 65 20 66). Como <a href=\"https://innovadental.net/es/blog/laboratorio-protesis-dental-coruna-galicia\">laboratorio dental en A Coruña</a> que trabaja a diario con clínicas de toda Galicia, revisamos el escaneado o el modelo contigo antes de fresar para asegurar que la preparación responda a lo que el material necesita.</p>\n<h2>Preguntas frecuentes</h2>\n<h3>¿Cómo se retira una corona de zirconio monolítico si es necesario seccionarla en clínica?</h3><p>Requiere fresas de diamante de grano grueso específicas para zirconio montadas en turbina a máxima velocidad y con refrigeración abundante por agua. Las fresas transmetal de carburo de tungsteno, habituales para cortar cofias de metal-cerámica, pierden el filo de inmediato al tocar la estructura policristalina del zirconio.</p>\n<h3>¿Se puede enviar una impresión convencional de silicona para fabricar coronas de zirconio?</h3><p>Sí. Aunque el mecanizado del zirconio es siempre un proceso CAD-CAM, en el laboratorio digitalizamos los modelos de escayola vaciados a partir de siliconas de adición o poliéter con escáneres ópticos de mesa.</p>",
+  "reescrito": true
+}
