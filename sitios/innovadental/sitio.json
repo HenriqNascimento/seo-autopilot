@@ -51,5 +51,10 @@
   "dias_publicacion_nota": "0=lunes … 6=domingo: martes, jueves y sábado",
   "leads": {
     "tipo": "hubspot"
+  },
+  "enlace_obligatorio": {
+    "url": "https://innovadental.net/es/blog/laboratorio-protesis-dental-coruna-galicia",
+    "anchor": "laboratorio dental en A Coruña",
+    "nota": "refuerza la página local (posición 25) para «laboratorio dental» / «protésico dental coruña»"
   }
 }

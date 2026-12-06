@@ -1,0 +1,24 @@
+[
+ {
+  "tipo": "pagina_seo",
+  "url": "https://innovadental.net",
+  "titulo_seo": "Laboratorio dental y protésico en A Coruña | Innovadental",
+  "meta": "Laboratorio dental y protésico en A Coruña para clínicas: coronas de zirconio y disilicato, prótesis sobre implantes y flujo digital. Envíanos tu caso.",
+  "motivo": "«protesico dental coruña»: 553 impresiones en posición 8,3 con 1 clic; la marca estaba mal escrita (Innovandental)"
+ },
+ {
+  "tipo": "actualizar_post",
+  "url": "https://innovadental.net/es/blog/tipos-de-prótesis-dentales-2025",
+  "instrucciones": "Ponlo al día para 2026: cambia 2025 por 2026 en H1, título SEO, meta y texto; revisa que lo técnico siga vigente y corrige lo que haya quedado desfasado. Mantén el URL y el enfoque.",
+  "debe_contener": [
+   "2026"
+  ],
+  "motivo": "mejor artículo (18 clics, posición 5,6) con el año desfasado"
+ },
+ {
+  "tipo": "ampliar_post",
+  "url": "https://innovadental.net/es/blog/flujo-trabajo-digital-clinica-laboratorio-protesis",
+  "keyword": "flujo de trabajo digital clínica laboratorio",
+  "motivo": "1.141 impresiones en posición 16,6 y 0 clics: empujarlo a la primera página"
+ }
+]

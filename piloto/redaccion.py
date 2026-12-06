@@ -90,6 +90,14 @@ def _pedido(tema):
     return ("\n" + "\n".join(partes) + "\n") if partes else ""
 
 
+def _enlace_obligatorio():
+    e = sitio().get("enlace_obligatorio")
+    if not e:
+        return ""
+    return (f"\nEnlace interno OBLIGATORIO (una vez, donde encaje con naturalidad): <a href=\"{e['url']}\">{e['anchor']}</a> "
+            "o un anchor muy parecido que contenga esas palabras.")
+
+
 def briefing(tema, existentes):
     prompt = f"""Analiza la búsqueda «{tema['keyword']}» (secundarias: {', '.join(tema.get('secundarias', []))}) en Google España.
 Público: {sitio()['publico']}. Enfoque sugerido: {tema.get('enfoque', '')}{_pedido(tema)}
@@ -133,7 +141,7 @@ Variante de formato asignada por el experimento en curso (obligatoria): {variant
 
 Enlaces internos posibles (2-4 donde aporten de verdad, con anchor descriptivo):
 {lista or '(ninguno aún)'}
-Llamada a la acción del cierre: {sitio()['cta']} → {sitio()['contacto_url']}
+Llamada a la acción del cierre: {sitio()['cta']} → {sitio()['contacto_url']}{_enlace_obligatorio()}
 
 Fotos reales disponibles (elige el nombre exacto de la que mejor ilustre el tema; a igualdad, la menos usada):
 {fotos}
@@ -177,6 +185,9 @@ def control_calidad(a, tema, palabras_min=700, brief=None):
         fallos.append(f"meta description de {len(a['meta_description'])} caracteres")
     if len(a["titulo_seo"]) > 65:
         fallos.append("título SEO demasiado largo")
+    ob = sitio().get("enlace_obligatorio")
+    if ob and ob["url"].rstrip("/") not in " ".join(b["texto"] for b in a["bloques"]):
+        fallos.append(f"falta el enlace interno obligatorio a {ob['url']} (anchor: «{ob['anchor']}»)")
     kw = [w for w in _norm(tema["keyword"]).split() if w not in VACIAS]
     primer_p = _norm(next((re.sub(r"<[^>]+>", " ", b["texto"]) for b in a["bloques"] if b["tipo"] == "p"), ""))
     if sum(bool(re.search(rf"\b{re.escape(w)}", primer_p)) for w in kw) < math.ceil(len(kw) * 0.6):

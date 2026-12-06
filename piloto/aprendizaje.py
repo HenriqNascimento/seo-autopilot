@@ -58,6 +58,13 @@ def refrescar_uno(publicados, tabla):
         return None
     t = max(cand, key=lambda x: x["impresiones"])
     p = next(x for x in publicados if x["slug"] == t["slug"])
+    ampliar(p, t["posicion"], t["impresiones"])
+    return p["slug"]
+
+
+def ampliar(p, posicion, impresiones, extra_cambios=None):
+    """Añade secciones y FAQ que responden a las consultas reales de la página. p: slug, url, keyword, post_id."""
+    t = {"posicion": posicion, "impresiones": impresiones}
     consultas = gsc.consultas_de_pagina(p["url"], dias=56, limite=40)
     actual = "" if SIMULAR else cms().obtener(p["post_id"])["postBody"]
     r = ia.tarea(redaccion._system(), f"""Este artículo está en posición {t['posicion']:.1f} para «{p['keyword']}». Para subir, debe responder mejor a las consultas reales por las que Google ya lo muestra:
@@ -73,13 +80,13 @@ Escribe SOLO las secciones nuevas (H2 + contenido) que cubren las consultas no r
         cuerpo = actual.replace("<h2>Preguntas frecuentes</h2>", extra + "\n<h2>Preguntas frecuentes</h2>", 1) \
             if "<h2>Preguntas frecuentes</h2>" in actual else actual + extra
         cuerpo += faq
-        cms().actualizar_en_vivo(p["post_id"], {"postBody": cuerpo})
+        cms().actualizar_en_vivo(p["post_id"], {"postBody": cuerpo, **(extra_cambios or {})})
     refs = leer("refrescos.json", [])
     refs.append({"slug": p["slug"], "fecha": dt.date.today().isoformat(), "posicion_antes": t["posicion"],
                  "impresiones_antes": t["impresiones"], "cambios": r["resumen_cambios"]})
     guardar("refrescos.json", refs)
     registrar("refresco", slug=p["slug"], posicion=round(t["posicion"], 1))
-    return p["slug"]
+    return r
 
 
 DESTILADO = {

@@ -8,6 +8,7 @@
       borrador     escribe el próximo artículo y lo deja como borrador en el CMS (para revisarlo)
       publicar     escribe y publica el próximo artículo
       semanal      mide, evalúa/lanza experimentos, refresca y actualiza aprendizajes
+      encargos     ejecuta los encargos puntuales pendientes (estado/encargos.json); también lo hace «diario»
       sitemap      reenvía el sitemap a Search Console y dice cuándo lo leyó Google (sitios con sitemap_gsc)
       estado       resumen
   python -m piloto estado                      resumen de todos los sitios
@@ -20,7 +21,7 @@ import os
 import sys
 import traceback
 
-from . import aprendizaje, experimentos, ia, investigacion, publicacion
+from . import aprendizaje, encargos, experimentos, ia, investigacion, publicacion
 from .base import SIMULAR, activar, ids_sitios, leer, registrar
 
 MIN_COLA = 6
@@ -210,6 +211,8 @@ def diario():
         if s["publicador"]["tipo"] == "estatico" and not os.environ.get(s["publicador"]["dir_env"]):
             registrar("omitido", motivo=f"falta el repositorio de la web ({s['publicador']['dir_env']})")
             continue
+        if encargos.pendientes():
+            ok &= _en_sitio(sid, encargos.ejecutar)
         dias = s.get("dias_publicacion")  # p. ej. [1, 3, 5] = martes, jueves, sábado
         n = (1 if hoy in dias else 0) if dias else cuantos_hoy(aprendizaje.frecuencia_actual(), hoy)
         if dias and not n and _publicacion_perdida(dias):
@@ -244,9 +247,9 @@ def main():
         if f:
             print(f"\nExperimento de formato (todos los sitios): {f['nombre']} · {len(f['asignados'])} artículos")
         print(f"\nGasto total del mes: {ia.gasto_mes():.2f} / {ia.PRESUPUESTO} USD (crédito Google AI Pro: 10 USD)")
-    elif cmd in ("verificar", "configurar", "investigar", "publicar", "borrador", "exportar", "semanal", "sitemap") and sid:
+    elif cmd in ("verificar", "configurar", "investigar", "publicar", "borrador", "exportar", "semanal", "sitemap", "encargos") and sid:
         fn = {"exportar": exportar, "borrador": borrador, "verificar": verificar, "configurar": publicacion.configurar, "investigar": investigacion.investigar,
-              "publicar": publicar, "semanal": semanal, "sitemap": sitemap}[cmd]
+              "publicar": publicar, "semanal": semanal, "sitemap": sitemap, "encargos": encargos.ejecutar}[cmd]
         if not _en_sitio(sid, fn):
             sys.exit(1)
     else:
