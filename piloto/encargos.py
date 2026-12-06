@@ -4,6 +4,7 @@ Tipos:
   pagina_seo      cambia <title> y meta description de una página del sitio (HubSpot)
   actualizar_post reescribe un post existente con unas instrucciones (p. ej. ponerlo al día de año)
   ampliar_post    añade secciones/FAQ que responden a sus consultas reales de GSC y mejora su snippet
+  limpiar_head    vacía el «head HTML» de un post que duplica title/meta/canonical del tema (guarda copia)
 """
 import datetime as dt
 import re
@@ -109,6 +110,17 @@ Escribe un título SEO (45-60 caracteres, con la consulta principal al principio
     return f"{sn['titulo_seo']} | {r['resumen_cambios'][:300]}"
 
 
+def limpiar_head(e):
+    p = _post(e["url"])
+    head = cms().obtener(p["id"]).get("headHtml") or ""
+    if not re.search(r"<title|rel=\"canonical\"|application/ld\+json", head):
+        return f"sin cambios: el head HTML no tiene title/canonical/JSON-LD ({len(head)} caracteres)"
+    guardar(f"copias/head-{p['slug'].replace('/', '_')}.html", head)
+    if not SIMULAR:
+        cms().actualizar_en_vivo(p["id"], {"headHtml": ""})
+    return f"head HTML vaciado ({len(head)} caracteres, copia en estado/copias/)"
+
+
 def pendientes():
     return [e for e in leer("encargos.json", []) if e.get("estado", "pendiente") == "pendiente"]
 
@@ -121,7 +133,8 @@ def ejecutar():
         if e.get("estado", "pendiente") != "pendiente":
             continue
         try:
-            res = {"pagina_seo": pagina_seo, "actualizar_post": actualizar_post, "ampliar_post": ampliar_post}[e["tipo"]](e)
+            res = {"pagina_seo": pagina_seo, "actualizar_post": actualizar_post, "ampliar_post": ampliar_post,
+                   "limpiar_head": limpiar_head}[e["tipo"]](e)
             e.update(estado="hecho", fecha=dt.date.today().isoformat(), resultado=res)
             registrar("encargo", tipo=e["tipo"], url=e["url"], resultado=res[:300])
             print(f"✅ {e['tipo']} {e['url']}: {res}")
