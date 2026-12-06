@@ -80,9 +80,19 @@ def _fotos():
     return leer("imagenes.json", {})
 
 
+def _pedido(tema):
+    """Indicaciones del dueño del sitio para un tema que pidió él (título fijo y enfoque obligatorio)."""
+    partes = []
+    if tema.get("titulo_fijo"):
+        partes.append(f"El H1 (titulo) es OBLIGATORIAMENTE «{tema['titulo_fijo']}», sin cambiar ni una palabra.")
+    if tema.get("instrucciones"):
+        partes.append(f"Encargo del dueño del sitio (obligatorio): {tema['instrucciones']}")
+    return ("\n" + "\n".join(partes) + "\n") if partes else ""
+
+
 def briefing(tema, existentes):
     prompt = f"""Analiza la búsqueda «{tema['keyword']}» (secundarias: {', '.join(tema.get('secundarias', []))}) en Google España.
-Público: {sitio()['publico']}. Enfoque sugerido: {tema.get('enfoque', '')}
+Público: {sitio()['publico']}. Enfoque sugerido: {tema.get('enfoque', '')}{_pedido(tema)}
 
 Busca y lee los 4-6 primeros resultados, "Otras preguntas de los usuarios" y alguna discusión de profesionales. Verifica en fuentes de autoridad (organismos oficiales, fabricantes, revistas, asociaciones profesionales) cualquier dato técnico o cifra que el artículo vaya a necesitar y anótalo con la URL completa de la página donde lo has leído (no solo el dominio).
 Artículos nuestros ya publicados (no repetir; enlazar si encaja): {json.dumps([e['titulo'] for e in existentes], ensure_ascii=False)}"""
@@ -111,7 +121,7 @@ def borrador(tema, brief, existentes, variante):
         usos[p.get("foto")] = usos.get(p.get("foto"), 0) + 1
     fotos = "\n".join(f"- {k}: {v['descripcion']} (usada {usos.get(k, 0)} veces)"
                       for k, v in sorted(_fotos().items(), key=lambda kv: usos.get(kv[0], 0)))
-    prompt = f"""Escribe el artículo para la búsqueda «{tema['keyword']}».
+    prompt = f"""Escribe el artículo para la búsqueda «{tema['keyword']}».{_pedido(tema)}
 
 Briefing (análisis de la competencia y datos verificados):
 {json.dumps(brief, ensure_ascii=False, indent=1)}
@@ -133,7 +143,7 @@ Supera a los resultados actuales: cubre los huecos, responde las preguntas reale
 
 
 def editar(tema, brief, articulo, problemas_previos=()):
-    prompt = f"""Eres el editor jefe. Revisa y MEJORA este artículo para «{tema['keyword']}» antes de publicarlo sin revisión humana. Tu responsabilidad es que no salga nada falso ni nada que suene a IA.
+    prompt = f"""Eres el editor jefe. Revisa y MEJORA este artículo para «{tema['keyword']}» antes de publicarlo sin revisión humana. Tu responsabilidad es que no salga nada falso ni nada que suene a IA.{_pedido(tema)}
 
 1. Rigor: elimina cualquier plazo, tiempo de entrega, garantía o condición comercial sobre la empresa que no esté literalmente en sus hechos (revisa también título y meta description). Comprueba con búsqueda web cada afirmación técnica que no esté respaldada por el briefing o por los hechos de la empresa. Corrige o elimina lo que no se sostenga. Nada de estudios, porcentajes o casos inventados. Las afirmaciones sobre qué convierte mejor, alcance, posicionamiento o cómo funcionan Google, las IA y las redes llevan enlace a una fuente de autoridad; si no la hay, redáctalas como opinión y sin absolutos («suele», «puede», «a nuestro juicio») o elimínalas. Revisa también tablas y FAQ.
 2. Naturalidad: elimina todo patrón de la lista de prohibidos, rompe estructuras repetitivas, varía ritmo, quita relleno. Debe sonar a un experto con oficio hablando a un colega.
@@ -235,6 +245,10 @@ def escribir(tema, existentes, variante=None):
     for intento in range(3):
         ed = editar(tema, brief, a, problemas)
         a = ed["articulo"]
+        if tema.get("titulo_fijo"):  # el título lo decide el dueño del sitio
+            a["titulo"] = tema["titulo_fijo"]
+            if tema.get("titulo_seo_fijo"):
+                a["titulo_seo"] = tema["titulo_seo_fijo"]
         nota = ed["puntuacion"]
         fallos = control_calidad(a, tema, brief=brief)
         problemas = fallos + ed["problemas"]

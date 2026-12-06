@@ -1,745 +1,785 @@
 [
-  {
-    "slug": "registro-de-mordida-digital-escaner-intraoral",
-    "keyword": "registro de mordida digital",
-    "secundarias": [
-      "escaneo de mordida intraoral",
-      "alineacion de mordida escaner intraoral",
-      "registro intermaxilar digital"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "flujo-digital",
-    "prioridad": 92,
-    "por_que": "Las clínicas cometen continuos fallos al capturar el registro oclusal con escáner (falta de contactos posteriores, distorsión por presión del paciente), generando discrepancias que el laboratorio detecta al articular virtualmente en CAD. En SERP dominan artículos comerciales de software o clínicas generales sin pautas técnicas de laboratorio.",
-    "enfoque": "Protocolo técnico desde el laboratorio de prótesis: cómo capturar correctamente la relación intermaxilar en dinámica y estática, técnica de doble registro vestibular y cómo evitar desalineaciones al importar el archivo en exocad.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "protesis-completa-digital-protocolo-fresado-impreso",
-    "keyword": "protesis completa digital",
-    "secundarias": [
-      "protesis total cad cam",
-      "protocolo protesis completa digital",
-      "protesis completa fresada vs impresa"
-    ],
-    "intencion": "comparativa",
-    "etapa": "consideracion",
-    "cluster": "removible-digital",
-    "prioridad": 89,
-    "por_que": "Creciente interés de clínicas por abandonar las cubetas individuales y rodetes analógicos hacia flujos digitales con escaneo mucoso o duplicado digital. La SERP actual está copada por papers académicos de UCAM/iSanidad o fabricantes de material (VITA), sin visión práctica de un laboratorio gallego que fabrica con Ivoclar.",
-    "enfoque": "Comparativa técnica entre base fresada vs impresa 3D y dientes comerciales (Phonares) vs monolíticos fresados: cuántas citas clínicas requiere, qué archivos necesita Innovadental y cómo asegurar el sellado periférico sin pasta zinquenólica.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "cementado-base-de-titanio-protocolo-laboratorio-clinica",
-    "keyword": "cementado base de titanio",
-    "secundarias": [
-      "protocolo cementado ti base",
-      "cemento para base de titanio",
-      "despegamiento ti base corona zirconio"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "implantologia",
-    "prioridad": 88,
-    "por_que": "El descementado de coronas de zirconio sobre bases de titanio (Ti-Base) es una de las mayores frustraciones en clínica dental. En Google hay dudas frecuentes en foros sobre si cementar en clínica o pedirlo cementado del laboratorio, y qué primers/cementos de resina emplear.",
-    "enfoque": "Guía paso a paso de arenado, silanizado/primer metálico y cementado con resina autopolimerizable/dual (protocolo de laboratorio) vs cementado en clínica tras prueba de chimenea, garantizando ajuste pasivo y retención biológica.",
-    "estado": "repetido",
-    "motivo": "https://innovadental.net/es/blog/base-titanio-vs-aditamento-mecanizado-implantes: El artículo existente sobre bases de titanio vs. aditamento mecanizado ya aborda el uso, ajuste y protocolo clínico-protésico de las bases de titanio (ti-bases), canibalizando la intención de búsqueda técnica sobre el "
-  },
-  {
-    "slug": "tallado-vertical-bopt-fresado-laboratorio",
-    "keyword": "tallado vertical bopt",
-    "secundarias": [
-      "preparacion vertical bopt",
-      "tecnica bopt tallado",
-      "bopt corona definitiva laboratorio"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "protesis-fija",
-    "prioridad": 86,
-    "por_que": "Mientras que el artículo ya existente en cola trata de provisionales BOPT, los odontólogos buscan intensamente cómo afrontar el tallado vertical y qué información requiere el laboratorio para delimitar la línea de terminación gingival sin chamfer ni hombro.",
-    "enfoque": "Instrucciones directas de laboratorio sobre cómo enviar el escaneo o modelo del muñón en tallado vertical: lectura del surco desepitelizado, grosor mínimo del material (zirconio o composite híbrido) y adaptación del perfil protésico de emergencia.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "protesis-inmediata-digital-protocolo-paso-a-paso",
-    "keyword": "protesis inmediata digital",
-    "secundarias": [
-      "protesis dental inmediata cad cam",
-      "dentadura inmediata protocolo clinica",
-      "protesis inmediata provisional"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "removible-digital",
-    "prioridad": 85,
-    "por_que": "En GSC la query 'implante dental inmediato coruña' y consultas sobre prótesis inmediata tienen más de 130 impresiones en el dominio. Las clínicas necesitan resolver transiciones de extracciones múltiples sin dejar al paciente sin dientes.",
-    "enfoque": "Protocolo digital de encerado virtual y 'alveolotomía virtual' previa a las extracciones: cómo el odontólogo envía el STL preoperatorio y el laboratorio confecciona la prótesis inmediata en PMMA/DuraFlex lista para colocar el día de la cirugía.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "protesis-dentales-coruna-laboratorio-para-clinicas",
-    "keyword": "protesis dentales coruña",
-    "secundarias": [
-      "protesico dental coruña",
-      "laboratorio protesis dental a coruña",
-      "laboratorio dental o burgo culleredo"
-    ],
-    "intencion": "local",
-    "etapa": "decision",
-    "cluster": "captacion-local",
-    "prioridad": 85,
-    "por_que": "GSC muestra 'protesis dentales coruña' (pos. 7.3, 205 imp.) y 'protesico dental coruña' (pos. 7.1 y 8.8, casi 200 imp combinadas) apuntando directamente a la home con 0 clics. Una landing/artículo transaccional específico captará a clínicas locales y odontólogos de A Coruña y Culleredo.",
-    "enfoque": "Página de destino editorializada para el profesional: por qué elegir un laboratorio de proximidad técnica en O Burgo (Culleredo), recogida y entrega rápida en comarca de A Coruña, asesoramiento telefónico caso a caso con Luis y soporte en software de implantes.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "scan-body-digital-problemas-ajuste-implantes",
-    "keyword": "scan body implantes problemas",
-    "secundarias": [
-      "errores escaneo scan body",
-      "scan body mal posicionado",
-      "biblioteca scan body exocad"
-    ],
-    "intencion": "informativa",
-    "etapa": "descubrimiento",
-    "cluster": "implantologia",
-    "prioridad": 84,
-    "por_que": "Muchos odontólogos sufren rotaciones, discrepancias de altura o scan bodies no detectados por las librerías CAD. El artículo existente en el blog aborda errores generales de escaneo; este se centra exclusivamente en la conexión de implantes (Straumann, BTI, Avinent).",
-    "enfoque": "Guía práctica de taller: causas de desajuste por apriete excesivo/insuficiente del tornillo del scan body, reflejos del titanio vs PEEK y cómo verificar en la vista previa del escáner que la cara plana coincide con la biblioteca antes de dar de alta al paciente.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "dientes-phonares-vs-dientes-resina-convencional",
-    "keyword": "dientes phonares ivoclar comparativa",
-    "secundarias": [
-      "phonares 2 ivoclar opiniones",
-      "dientes de composite para sobredentadura",
-      "resistencia desgaste dientes phonares"
-    ],
-    "intencion": "comparativa",
-    "etapa": "consideracion",
-    "cluster": "removible-digital",
-    "prioridad": 81,
-    "por_que": "Innovadental utiliza Phonares de Ivoclar para barras Toronto y Blender. Las clínicas suelen dudar entre pagar el sobrecoste de dientes de composite nanohíbridos frente al acrílico tradicional en rehabilitaciones sobre implantes con antagonistas duros.",
-    "enfoque": "Análisis comparativo de desgaste abrasivo, pérdida de dimensión vertical y biocompatibilidad con mucosa periimplantaria en prótesis híbridas y sobredentaduras, justificando la longevidad del caso ante el paciente.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "disilicato-de-litio-en-molares-limites-indicaciones",
-    "keyword": "disilicato de litio en molares",
-    "secundarias": [
-      "corona emax molar grosor minimo",
-      "disilicato litio posterior resistencia",
-      "emax vs zirconio en molares"
-    ],
-    "intencion": "informativa",
-    "etapa": "consideracion",
-    "cluster": "protesis-fija",
-    "prioridad": 80,
-    "por_que": "GSC tiene cientos de impresiones en 'corona de disilicato de litio' y 'protesis molares'. Los dentistas dudan constantemente si colocar E-Max en un primer o segundo molar por miedo a la fractura por flexión o si recurrir directamente al zirconio.",
-    "enfoque": "Criterio de laboratorio sobre cuándo sí funciona el disilicato en sector posterior (adhesión a esmalte, espesor mínimo de 1-1.5 mm, tallado anatómico no lesivo) y cuándo Luis recomienda desviar el caso a zirconio monocasco translúcido.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "barra-toronto-vs-blender-fresada-sobredentaduras",
-    "keyword": "barra toronto sobre implantes",
-    "secundarias": [
-      "barra blender zim sobredentadura",
-      "barra fresada con locator o-ring",
-      "diseno barra sobredentadura cad cam",
-      "sobredentaduras implantes laboratorio"
-    ],
-    "intencion": "comparativa",
-    "etapa": "decision",
-    "cluster": "implantologia-avanzada",
-    "prioridad": 79,
-    "por_que": "Continuación natural al post de 'sobredentadura locator vs barra'; clínicos con casos atróficos necesitan saber qué diseño específico de barra (Toronto, Blender fresada o barras fresadas con ataches axiales) optimiza la disipación de cargas parafuncionales.",
-    "enfoque": "Análisis protésico directo: cómo partiendo de un encerado probado y aceptado, la barra fresada (tipo Toronto o Blender de Zim) neutraliza fuerzas transversales y alarga exponencialmente la vida útil de los ataches tipo O-ring frente a pilares individuales.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "ferula-quirurgica-para-implante-unitario-flujo-clinica",
-    "keyword": "guia quirurgica implante unitario",
-    "secundarias": [
-      "guia quirurgica dentosoportada stl cbct",
-      "planificacion guia quirurgica unitaria",
-      "cirugia guiada implante unitario coste rentabilidad"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "cirugia-guiada",
-    "prioridad": 79,
-    "por_que": "Mientras que las cirugías guiadas complejas ya tienen cobertura, las clínicas buscan si realmente compensa diseñar y encargar una guía 3D para una sola pieza en sector estético o molar adyacente a raíces complejas.",
-    "enfoque": "Flujo simplificado de 1 implante dentosoportado: fusión de CBCT + STL de escaneo intraoral, colocación con ventana de inspección, control de angulación protésica y ahorro de tiempo de sillón para la clínica.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "dureza-resistencia-cromo-cobalto-fresado-sinterizado",
-    "keyword": "cromo cobalto dental sinterizado",
-    "secundarias": [
-      "cromo cobalto fresado vs colado propiedades",
-      "ceramica sobre cromo cobalto ceramizacion",
-      "espacio interoclusal reducido cromo cobalto"
-    ],
-    "intencion": "informativa",
-    "etapa": "consideracion",
-    "cluster": "metal-ceramica",
-    "prioridad": 78,
-    "por_que": "Aunque el zirconio es popular, en sectores posteriores con mínimo espacio interoclusal o pacientes con fuerte bruxismo el CrCo con recubrimiento cerámico Stile sigue siendo la alternativa de mayor resistencia a la flexión y coste controlado.",
-    "enfoque": "Guía para clínicos sobre cuándo descartar cerámicas libres de metal en favor del cromo-cobalto sinterizado o fresado de precisión (BTI, Createch, Avinent), detallando espesores mínimos y compatibilidad térmica de la cerámica.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "disilicato-de-litio-fresado-vs-inyectado",
-    "keyword": "disilicato de litio fresado vs inyectado",
-    "secundarias": [
-      "emax press vs cad",
-      "resistencia emax inyectado vs fresado",
-      "ajuste marginal disilicato fresado"
-    ],
-    "intencion": "comparativa",
-    "etapa": "consideracion",
-    "cluster": "protesis-fija",
-    "prioridad": 78,
-    "por_que": "Gran dilema en prostodoncia técnica. Muchos clínicos no saben si especificar en la prescripción CAD/CAM (fresado de bloque cristalizado/precristalizado) o técnica de inyección tradicional Press para carillas finas e incrustaciones.",
-    "enfoque": "Comparación minuciosa de ajuste marginal en márgenes finos (<0.3 mm), comportamiento mecánico a la flexión (MPa), opciones de caracterización estratificada vs maquillaje y cuándo el laboratorio elige inyectar o fresar.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "ferulas-descarga-digitales-michigan-diseño-cad",
-    "keyword": "férula michigan cad cam digital",
-    "secundarias": [
-      "férula oclusal descarga fresada 3d",
-      "ajuste oclusal férula michigan laboratorio",
-      "ferula digital articulador virtual exocad"
-    ],
-    "intencion": "comercial",
-    "etapa": "decision",
-    "cluster": "oclusion-ferulas",
-    "prioridad": 77,
-    "por_que": "Las férulas de descarga tradicionales requieren mucho tiempo de ajuste en clínica por sobremordidas o porosidades en la polimerización. Las férulas mecanizadas o impresas en resina biocompatible digital resuelven ese cuello de botella con articuladores virtuales.",
-    "enfoque": "Cómo el flujo 100% digital con resinas de alta densidad reduce el tiempo de sillón a menos de 5 minutos de equilibrado, destacando la precisión del guiado canino y desoclusión posterior programada digitalmente.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "diseno-de-sonrisa-dsd-del-mockup-al-encerado-definitivo",
-    "keyword": "mock up dental protocolo clinico",
-    "secundarias": [
-      "dsd diseno de sonrisa protocolo",
-      "transferencia mockup a definitivo",
-      "ferula mockup silicona rosa"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "estetica-dental",
-    "prioridad": 77,
-    "por_que": "Las clínicas a menudo usan el mock-up solo como 'foto para convencer al paciente', pero fallan al transferir la forma validada a la prótesis definitiva. Innovadental fabrica férulas de 1 a 8 piezas y silicona rosa.",
-    "enfoque": "Cómo convertir el mock-up motivacional en un biomodelo funcional: protocolo de escaneo del provisional en boca, remisión del STL al laboratorio y copia matemática en CAD para las restauraciones definitivas de E-Max o feldespáticas.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "protesis-hibrida-titanio-composite-ventajas-mantenimiento",
-    "keyword": "prótesis híbrida implantes titanio composite",
-    "secundarias": [
-      "hibrida fresada titanio composite microrelleno",
-      "diferencia hibrida acrilico y composite implantes",
-      "amortiguacion oclusal composite protesis hibrida"
-    ],
-    "intencion": "comparativa",
-    "etapa": "consideracion",
-    "cluster": "rehabilitacion-completa",
-    "prioridad": 76,
-    "por_que": "Frente a las prótesis híbridas clásicas de acrílico que sufren desgaste rápido o fractura de dientes, los clínicos preguntan por estructuras mecanizadas con composites híbridos de última generación que amortiguan impactos masticatorios.",
-    "enfoque": "Análisis de longevidad y amortiguación elástica de las híbridas fresadas en titanio o CrCo terminadas con composites biofuncionales (Enamic, Cera Smart) frente a las tradicionales sobredentaduras de resina y zirconio monolítico.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "munon-oscuro-soluciones-ceramica-disilicato-zirconio",
-    "keyword": "munon oscuro solucion protesica",
-    "secundarias": [
-      "enmascarar diente endodonciado oscuro",
-      "opacidad disilicato munon discromico",
-      "zirconio vs emax munon tetraciclinas"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "protesis-fija",
-    "prioridad": 76,
-    "por_que": "Uno de los principales requisitos de Innovadental al recibir escaneos es 'avisar de muñones oscuros o márgenes subgingivales'. En clínica, una corona estética transparente montada sobre un muñón gris arruina el tratamiento estético.",
-    "enfoque": "Protocolo para dientes discrómicos: selección de pastillas de disilicato de media/alta opacidad (MO/HO) vs casquetes de zirconio translúcido con estratificación vestibular, y guía de toma fotográfica del muñón (sustrato ND).",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "laboratorio-protesis-dental-galicia-envios-soporte-cadcam",
-    "keyword": "laboratorio dental galicia",
-    "secundarias": [
-      "laboratorio protesico santiago vigo coruna",
-      "soporte cad cam clinicas dentales galicia",
-      "envio stl laboratorio dental galicia",
-      "protesis dental b2b galicia"
-    ],
-    "intencion": "local",
-    "etapa": "decision",
-    "cluster": "corporativo-local",
-    "prioridad": 75,
-    "por_que": "GSC evidencia consultas locales de alta intención ('protésico dental coruña', 'laboratorio cad cam cantabria/galicia') pero la home compite contra clínicas dentales; una landing/post B2B enfocada en toda la comunidad gallega captará a directores de clínica que buscan cercanía logística y asesoría telefónica directa con el técnico.",
-    "enfoque": "Propuesta de valor B2B para clínicas de A Coruña, Lugo, Ourense y Pontevedra: logística ágil puerta a puerta, soporte telefónico en directo con Luis para resolver dudas de software CAD y flujo digital abierto multi-marca.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "dispositivo-anti-ronquidos-dam-silensor-clinicas",
-    "keyword": "dispositivo de avance mandibular silensor",
-    "secundarias": [
-      "aparato dam apnea sueno laboratorio dental",
-      "silensor sl erkodent laboratorio galicia",
-      "como mandar caso dam laboratorio dental"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "medicina-dental-sueno",
-    "prioridad": 74,
-    "por_que": "El tratamiento del ronquido y apnea obstructiva del sueño (AOS) leve-moderada es un servicio en rápida expansión en clínicas dentales de Galicia, con poca oferta de laboratorios técnicos locales capacitados en la confección homologada de DAM Silensor.",
-    "enfoque": "Guía práctica para odontólogos sobre toma de mordida constructiva con galga de protrusión, indicación biomecánica del sistema Silensor y fabricación precisa para maximizar la apertura de vías aéreas sin distorsión ATM.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "mantenimiento-sobredentaduras-cambio-teflones-locator",
-    "keyword": "cambio teflones locator sobredentadura",
-    "secundarias": [
-      "mantenimiento protesis locator",
-      "holgura locator solucion clinica",
-      "retencion ataches locator desgastados"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "decision",
-    "cluster": "implantologia",
-    "prioridad": 74,
-    "por_que": "Las clínicas se enfrentan a pacientes que vuelven a los 12 meses porque la prótesis 'se mueve'. Los odontólogos delegan en el laboratorio o cometen fallos al cambiar cápsulas de procesamiento y gomitas macho.",
-    "enfoque": "Guía práctica de taller y gabinete: identificación de divergencias angulares entre implantes (>10°–20°), elección correcta del color del teflón, cambio del pilar desgastado y cuándo remitir la sobredentadura al laboratorio para rebase o refuerzo metálico.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "envio-trabajos-laboratorio-dental-digital-galicia",
-    "keyword": "enviar casos laboratorio dental digital",
-    "secundarias": [
-      "prescripcion protesis dental digital",
-      "exportar stl escaner intraoral laboratorio",
-      "laboratorio dental flujo digital galicia"
-    ],
-    "intencion": "comercial",
-    "etapa": "decision",
-    "cluster": "captacion-local",
-    "prioridad": 72,
-    "por_que": "Directo al objetivo de negocio de Innovadental: clínicas de A Coruña, Pontevedra, Lugo y Ourense que quieren enviar casos pero tienen fricción técnica con formatos (.stl, .ply, .obj), plataformas cerradas (iTero, 3Shape, Medit) o tiempos de logística.",
-    "enfoque": "Guía onboarding para la clínica dental gallega: cómo configurar el buzón de envío directo, requisitos indispensables de escaneo de márgenes y mordida, tiempos de respuesta y soporte telefónico directo con Luis.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "dientes-phonares-resina-caracterizada-protesis-removible",
-    "keyword": "dientes phonares ivoclar",
-    "secundarias": [
-      "dientes de composite protesis removible",
-      "estetica encia caracterizada protesis completa",
-      "montaje de dientes funcional oclusion lingualizada",
-      "laboratorio protesis removible de calidad"
-    ],
-    "intencion": "informativa",
-    "etapa": "consideracion",
-    "cluster": "oclusion-removible",
-    "prioridad": 68,
-    "por_que": "GSC muestra consultas como 'lo último en dentaduras postizas' y 'cuál es la mejor prótesis removible'; el odontólogo busca opciones de alta gama estética para pacientes exigentes que no quieren o no pueden colocarse implantes.",
-    "enfoque": "Cómo pasar de una prótesis removible convencional a una rehabilitación estética biomimética: anatomía de los dientes de composite nano-híbrido Phonares II y modelado mucoso estratificado para eliminar el aspecto artificial 'de caja de dientes'.",
-    "estado": "pendiente"
-  },
-  {
-    "slug": "laboratorio-protesis-dental-coruna-galicia",
-    "keyword": "laboratorio protésico dental a coruña",
-    "secundarias": [
-      "laboratorio dental galicia clinicas",
-      "laboratorio cad cam coruña cullerero",
-      "envío trabajos protesicos galicia"
-    ],
-    "intencion": "local",
-    "etapa": "decision",
-    "cluster": "servicios-laboratorio",
-    "prioridad": 96,
-    "por_que": "En GSC se registran consultas directas de intención transaccional como 'protésico dental coruña' (pos 7-8), 'protesis dentales coruña' y búsquedas zonales de laboratorios. Es la puerta de entrada definitiva para odontólogos gallegos que buscan un proveedor cercano y con soporte telefónico directo.",
-    "enfoque": "Página/artículo enfocado a odontólogos titulares de A Coruña y de toda Galicia: por qué la cercanía física en O Burgo (Culleredo), la resolución conjunta de casos complejos por teléfono y la logística diaria ágil marcan la diferencia frente a centros de fresado anónimos y lejanos.",
-    "estado": "repetido",
-    "motivo": "Solapa con 'Cómo elegir laboratorio de prótesis dental' y prometía plazos no reales. Borrador descartado por el dueño."
-  },
-  {
-    "slug": "toma-de-color-dental-protocolo-fotografia-laboratorio",
-    "keyword": "toma de color dental",
-    "secundarias": [
-      "protocolo toma de color dental",
-      "fotografia toma de color odontologia",
-      "comunicacion color clinica laboratorio",
-      "escala de color vita 3d master"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "estetica-adhesiva",
-    "prioridad": 94,
-    "por_que": "Las búsquedas profesionales muestran frustración constante por discrepancias cromáticas entre clínica y laboratorio; los resultados en Google España son posts genéricos de clínicas para pacientes (definiendo tono/valor/croma de forma superficial) o PDFs teóricos desactualizados, sin un protocolo fotográfico técnico con tarjeta de grises y polarización.",
-    "enfoque": "Protocolo técnico riguroso de transmisión cromática hacia el laboratorio: control de deshidratación previa al tallado, encuadre de la pestaña guía en el mismo plano focal, uso de polarizadores/tarjeta de grises y registro específico de sustrato y muñón para evitar repeticiones.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "planificacion-guias-quirurgicas-cbct-stl",
-    "keyword": "guías quirúrgicas 3d cbct stl",
-    "secundarias": [
-      "guía quirúrgica implantes flujo digital",
-      "planificación cirugía guiada laboratorio",
-      "guía quirúrgica dentosoportada y óseosoportada"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "cirugia-guiada-cadcam",
-    "prioridad": 94,
-    "por_que": "Las búsquedas de implantólogos sobre cómo fusionar CBCT y escaneo intraoral para guías 3D muestran dudas frecuentes sobre discrepancias de espesor mucoso y casquillos. Actualmente rankean portales de software o depósitos genéricos, dejando desatendida la coordinación técnica directa con el laboratorio protésico.",
-    "enfoque": "Guía práctica paso a paso explicada desde la perspectiva del laboratorio: cómo evitar artefactos metálicos en el CBCT, requisitos del escaneo de arcada completa con fondo de vestíbulo y cómo Innovadental asiste telefónicamente al implantólogo durante la planificación.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "incrustacion-veneerlay-disilicato-de-litio-preparacion-adhesion",
-    "keyword": "veneerlay disilicato de litio",
-    "secundarias": [
-      "incrustacion veneerlay",
-      "preparacion veneerlay",
-      "restauraciones indirectas disilicato emax",
-      "cementado adhesivo veneerlay"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "protesis-fija-ceramica",
-    "prioridad": 92,
-    "por_que": "GSC muestra alto volumen huérfano sobre disilicato de litio (coronas de disilicato de litio pos. 8-9) mientras el odontólogo actual busca soluciones mínimamente invasivas en premolares y molares que combinan faceta estética vestibular y recubrimiento oclusal; en Google dominan papers académicos y no hay guías prácticas de laboratorio.",
-    "enfoque": "Criterio de confección protésica en E-Max para premolares con compromiso estético y estructural: grosores críticos según el software CAD, manejo de márgenes en butt-joint frente a bisel, y protocolo de arenado, grabado con fluorhídrico y silanización antes del envío.",
-    "estado": "repetido",
-    "motivo": "«coronas de disilicato de litio» ya da 208 impresiones a https://innovadental.net/es/blog/disilicato-de-litio-para-coronas-dentales"
-  },
-  {
-    "slug": "carillas-non-prep-disilicato-emax-requisitos-clinicos",
-    "keyword": "carillas non prep disilicato de litio",
-    "secundarias": [
-      "carillas sin tallado laboratorio dental",
-      "grosor minimo carilla emax",
-      "adhesion carillas non prep esmalte",
-      "microcarillas ceramica sin tallado"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "estetica-adhesiva",
-    "prioridad": 91,
-    "por_que": "GSC recoge dudas sobre 'disilicato de litio' y 'corona de disilicato', mientras los odontólogos buscan criterios claros para decidir si un caso permite carillas sin preparación (0.2-0.3 mm) o si generará sobrecontorno gingival.",
-    "enfoque": "Límites protésicos reales del 'non-prep' desde la óptica del técnico: cuándo es estrictamente viable estratificar o inyectar E-Max a espesores ultrafinos, cómo gestionar el volumen aditivo y el aislamiento de sustratos oscuros sin tocar esmalte.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "puente-maryland-zirconio-protocolo-adhesion",
-    "keyword": "puente maryland zirconio",
-    "secundarias": [
-      "puente maryland un solo retenedor cantilever",
-      "protocolo cementado maryland zirconio mdp",
-      "indicaciones puente adhesivo zirconio"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "protesis-fija-adhesiva",
-    "prioridad": 91,
-    "por_que": "Los odontólogos debaten intensamente en foros clínicos si usar 1 o 2 aletas y cómo garantizar la adhesión química sin desalojo en agenesias de laterales. La mayoría de artículos en Google España son de clínicas para pacientes o textos desactualizados sobre metal-resina.",
-    "enfoque": "Enfoque técnico de prótesis mínimamente invasiva: por qué el diseño cantilever monoaleta reduce descementados frente al bialeta, cómo preparamos y arenamos el zirconio en laboratorio y el protocolo crítico de cementado adhesivo con silano/MDP en clínica.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "tecnica-bopt-provisionales-pmma-manejo-tejidos-blandos",
-    "keyword": "tecnica bopt provisionales",
-    "secundarias": [
-      "bopt odontologia laboratorio",
-      "perfil de emergencia bopt pmma",
-      "tallado vertical sin linea de terminacion",
-      "provisionales cad cam bopt"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "flujo-digital",
-    "prioridad": 90,
-    "por_que": "La técnica BOPT (preparación vertical) genera continuas dudas en clínica sobre cómo el provisional guía el festoneado gingival; la competencia solo ofrece artículos teóricos de cursos universitarios o páginas comerciales de aseguradoras sin detalle protésico CAD-CAM.",
-    "enfoque": "Cómo diseñar y fresar el provisional en PMMA (TelioCAD/InnovaCAD) para modelar el sellado mucoso y la migración epitelial, explicando la transición desde el muñón cilíndrico hasta la corona definitiva de zirconio o disilicato.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "ferula-de-descarga-digital-impresion-3d-vs-fresada",
-    "keyword": "ferula de descarga digital",
-    "secundarias": [
-      "ferula michigan fresada cad cam",
-      "ferula descarga impresa 3d o fresada",
-      "ajuste oclusal ferula digital",
-      "resina ferula descarga laboratorio"
-    ],
-    "intencion": "comparativa",
-    "etapa": "decision",
-    "cluster": "oclusion-removible",
-    "prioridad": 89,
-    "por_que": "Creciente interés de odontólogos sobre si pedir férulas Michigan impresas o fresadas; los resultados en Google están copados por clínicas explicando el bruxismo al paciente, dejando desatendida la duda clínica sobre estabilidad dimensional, dureza y desgaste en boca.",
-    "enfoque": "Comparativa técnica desde el banco de trabajo: comportamiento biomecánico de discos de PMMA reticulado fresados frente a resinas fotopolimerizables de impresión 3D, tolerancias oclusales CAD y por qué el ajuste digital ahorra tiempo de sillón en clínica.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "sobredentadura-locator-vs-barra-fresada",
-    "keyword": "sobredentadura locator vs barra",
-    "secundarias": [
-      "barra fresada sobre implantes sobredentadura",
-      "cuándo elegir locator o barra titanio",
-      "espacio interoclusal sobredentaduras implantes"
-    ],
-    "intencion": "comparativa",
-    "etapa": "consideracion",
-    "cluster": "implantologia-removible",
-    "prioridad": 89,
-    "por_que": "Existe una disputa constante en rehabilitación sobre retención, espacio vertical disponible (mínimo 9-12 mm para barra vs 8 mm para locator) y biomecánica en maxilar vs mandíbula. Los contenidos actuales se centran en precios para pacientes y no en criterios protésicos de selección clínica.",
-    "enfoque": "Criterio riguroso de laboratorio: análisis del espacio protésico interoclusal, divergencia de implantes y biomecánica parafuncional. Muestra cómo en Innovadental partimos del encerado funcional y diseñamos barras Toronto/Blender o ataches para maximizar la durabilidad.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "escaner-intraoral-errores-escaneado-protesis-fija",
-    "keyword": "errores escaneo intraoral",
-    "secundarias": [
-      "distorsion escaner intraoral",
-      "toma de impresion digital fallos",
-      "escaneo de margenes subgingivales",
-      "como enviar archivos stl al laboratorio"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "descubrimiento",
-    "cluster": "flujo-digital",
-    "prioridad": 88,
-    "por_que": "Las consultas de 'laboratorio dental digital' e 'impresión digital' muestran tracción en GSC; los foros de odontólogos debaten frecuentemente por qué la corona baila o no sella en interproximal si el escáner marcaba verde.",
-    "enfoque": "Guía práctica con la experiencia de Luis en Innovadental: cómo los reflejos por saliva crean triángulos falsos de malla geométrica, la distorsión del stitching en arcada completa y claves clínicas para despejar márgenes subgingivales antes de enviar el STL.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "carillas-feldespaticas-vs-disilicato-de-litio",
-    "keyword": "carillas feldespáticas vs disilicato",
-    "secundarias": [
-      "carilla feldespatica sobre muñon refractario",
-      "resistencia carillas feldespáticas espesor",
-      "carillas non prep ceramica estratificada"
-    ],
-    "intencion": "comparativa",
-    "etapa": "consideracion",
-    "cluster": "estetica-adhesiva",
-    "prioridad": 88,
-    "por_que": "La consulta de GSC sobre 'disilicato de litio' tiene volumen creciente pero el odontólogo estético duda entre la biomimética ultrafina de la feldespática pura (0.2-0.3 mm) y la resistencia mecánica del E-Max en casos sin tallado (Non-Prep).",
-    "enfoque": "Comparativa desde la mesa de trabajo del técnico: grosor mínimo, transmisión lumínica, comportamiento adhesivo tras grabado fluorhídrico y cómo seleccionar una carilla Excellense según el sustrato del muñón subyacente.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "escaner-tactil-industrial-ajuste-pasivo-implantes-galicia",
-    "keyword": "ajuste pasivo protesis implantes",
-    "secundarias": [
-      "escaner tactil laboratorio dental",
-      "tolerancia pasividad protesis sobre implantes",
-      "laboratorio implantes dentales galicia",
-      "fresado estructuras implantes coruña"
-    ],
-    "intencion": "comercial",
-    "etapa": "decision",
-    "cluster": "implantologia-avanzada",
-    "prioridad": 87,
-    "por_que": "GSC muestra cientos de impresiones en 'implantes coruña', 'laboratorio cad cam' y 'estructuras fresadas'; casi ningún laboratorio en Galicia visibiliza el escaneado táctil industrial por coordenadas (CMM) para rehabilitaciones completas, posicionando a Innovadental como referente de máxima precisión.",
-    "enfoque": "Explicación biomecánica de la tensión biológica en rehabilitaciones de más de 4 implantes y cómo el protocolo de palpado táctil industrial garantiza un ajuste pasivo micrométrico real sin depender de la refracción óptica.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "mockup-dental-silicona-vs-ferula-impresa-comunicacion",
-    "keyword": "mock up dental ferula impresa",
-    "secundarias": [
-      "confeccion mockup resina bisacrilica",
-      "llave de silicona mockup estetica",
-      "dsd diseno digital sonrisa laboratorio",
-      "mockup funcional rehabilitacion estetica"
-    ],
-    "intencion": "comparativa",
-    "etapa": "descubrimiento",
-    "cluster": "estetica-adhesiva",
-    "prioridad": 86,
-    "por_que": "El mock-up es la principal herramienta de venta de tratamientos estéticos para los dentistas; en Google solo rankean definiciones elementales para pacientes ('qué es el mock up'), ignorando la disyuntiva del clínico: llave tradicional de silicona versus férula rígida impresa 3D seccionada.",
-    "enfoque": "Técnica comparada entre la férula de transferencia impresa 3D (para 1 a 8 piezas con inserción pasiva) frente a matrices de silicona de laboratorio con encía rosa para evaluar proporciones antes del tallado definitivo.",
-    "estado": "repetido",
-    "motivo": "https://innovadental.net/es/blog/encerado-diagnostico-digital-mockup-clinico: El artículo existente sobre 'Encerado diagnóstico digital y mock-up: protocolo CAD y clínico' ya cubre la transferencia clínica y diseño del mock-up a partir del flujo digital, canibalizando la intención de búsqueda de téc"
-  },
-  {
-    "slug": "esqueletico-cromo-cobalto-cad-cam-vs-colado",
-    "keyword": "esquelético cromo cobalto cad cam",
-    "secundarias": [
-      "esqueléticos dentales sinterizados por láser",
-      "impresión digital protesis removible esqueletico",
-      "ajuste pasivo ppr cromo cobalto digital"
-    ],
-    "intencion": "comparativa",
-    "etapa": "consideracion",
-    "cluster": "removible-metalica",
-    "prioridad": 86,
-    "por_que": "En GSC la query 'protesis dentales removibles modernas' y 'lo último en dentaduras postizas' suma cientos de impresiones en Top 8-10. Los clínicos quieren saber si los esqueléticos fresados o sinterizados por láser ajustan mejor que los colados convencionales sin distorsión de ganchos.",
-    "enfoque": "Análisis comparativo de ajuste pasivo entre sinterizado láser y colado tradicional a la cera perdida, explicando cómo el diseño en software CAD elimina tensiones y holguras en la inserción en clínica dental.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "protesis-peek-removible-indicaciones-clinicas",
-    "keyword": "prótesis peek removible",
-    "secundarias": [
-      "polimero peek protesis dental indicaciones",
-      "esqueletico peek ventajas desventajas",
-      "peek dental biocompatibilidad modulo elasticidad"
-    ],
-    "intencion": "informativa",
-    "etapa": "consideracion",
-    "cluster": "materiales-innovadores",
-    "prioridad": 85,
-    "por_que": "GSC muestra múltiples impresiones para 'protesis peek' y 'protesis peek removible' en posiciones 8-9. Las clínicas y pacientes buscan alternativas ligeras y sin metal a los esqueléticos clásicos, pero hay dudas clínicas sobre rigidez y unión de dientes de acrílico.",
-    "enfoque": "Revisión técnica de las propiedades del PEEK (módulo de elasticidad similar al hueso esponjoso, ligereza, biocompatibilidad en alérgicos a metales) y contraste honesto sobre sus limitaciones de adhesión mecánica frente a las resinas convencionales.",
-    "estado": "descartado",
-    "motivo": "Calidad insuficiente tras 3 ediciones: ['expresión prohibida: «revolucion»']"
-  },
-  {
-    "slug": "guias-quirurgicas-apicectomia-gingivectomia-flujo-digital",
-    "keyword": "guias quirurgicas endodoncia y cirugia",
-    "secundarias": [
-      "guia quirurgica apicectomia 3d",
-      "guia de corte oseo mandibular",
-      "guia quirurgica gingivectomia cad cam",
-      "planificacion quirurgica 3d odontologia"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "cirugia-guiada",
-    "prioridad": 85,
-    "por_que": "Tras el buen posicionamiento del post de guías CBCT de implantes (pos. 4.4 en GSC), el público clínico busca expandir el flujo guiado a cirugías complejas de tejido blando, apicectomías guiadas y caninos retenidos, donde la oferta informativa de laboratorios es nula.",
-    "enfoque": "Protocolo integral para confeccionar férulas guiadas en cirugías no implantológicas: fusionar CBCT con mallas de tejidos blandos para cortes milimétricos en apicectomías apicales, fenestraciones de caninos y recortes de rama mandibular.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "resina-duraflex-protesis-removible-ventajas-diseno",
-    "keyword": "protesis duraflex cad cam",
-    "secundarias": [
-      "nylon vs duraflex dental",
-      "protesis removible termoplastica flexible",
-      "gancho estetico duraflex",
-      "protesis dentales removibles modernas"
-    ],
-    "intencion": "informativa",
-    "etapa": "consideracion",
-    "cluster": "oclusion-removible",
-    "prioridad": 84,
-    "por_que": "GSC acumula cientos de impresiones en 'lo último en prótesis dentales removibles', 'nuevas protesis' y 'prótesis removibles modernas' que caen en un post genérico con CTR bajo. En el sector hay saturación de hablar de valplast antiguo pero falta análisis del DuraFlex procesado por CAD-CAM.",
-    "enfoque": "Análisis clínico-protésico de la resina DuraFlex procesada digitalmente: elasticidad controlada frente a la porosidad de resinas tradicionales, diseño de ganchos estéticos retentivos camuflados y protocolos de rebasado y pulido en laboratorio.",
-    "estado": "descartado",
-    "motivo": "Calidad insuficiente tras 3 ediciones: ['expresión prohibida: «revolucion»']"
-  },
-  {
-    "slug": "encerado-diagnostico-digital-mockup-clinico",
-    "keyword": "encerado diagnóstico digital mockup",
-    "secundarias": [
-      "diseño de sonrisa dsd laboratorio dental",
-      "férula mockup silicona laboratorio",
-      "comunicacion clinica laboratorio encerado funcional"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "planificacion-estetica",
-    "prioridad": 84,
-    "por_que": "Muchos odontólogos estéticos buscan cómo transferir con precisión el diseño digital 3D a la boca del paciente sin perder información interproximal ni oclusal durante la prueba estética preliminar.",
-    "enfoque": "Flujo de trabajo paso a paso: recepción de STL y registros fotográficos, confección del prototipo impreso, férulas de 1 a 8 piezas con silicona rosa y validación clínica con el paciente antes de tocar tejido sano.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "base-titanio-vs-aditamento-mecanizado-implantes",
-    "keyword": "bases de titanio prótesis sobre implantes",
-    "secundarias": [
-      "ti base zirconio chimenea angulada",
-      "cementado pasivo corona sobre ti-base",
-      "conexión implante base titanio precisión"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "protesis-sobre-implantes",
-    "prioridad": 83,
-    "por_que": "En implantoprótesis existe debate sobre las interfaces de titanio (Ti-Base) frente a pilares directos de zirconio por riesgo de aflojamiento o fractura del hexágono. Enfoque técnico altamente buscado por implantólogos y rehabilitadores.",
-    "enfoque": "Explicación biomecánica de por qué en Innovadental recomendamos siempre base de titanio con zirconio PRIME (Ivoclar): ajuste metal-metal con la plataforma del implante, preservación del sellado biológico y cementado extraoral libre de restos de composite en el surco.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "escaner-tactil-industrial-grandes-estructuras-implantes",
-    "keyword": "escáner táctil industrial prótesis implantes",
-    "secundarias": [
-      "ajuste pasivo estructuras implantes tolerancia",
-      "escaner optico vs escaner tactil laboratorio dental",
-      "deformacion arco completo implantes fresado"
-    ],
-    "intencion": "informativa",
-    "etapa": "consideracion",
-    "cluster": "tecnologia-precision",
-    "prioridad": 82,
-    "por_que": "El ajuste pasivo en rehabilitaciones de arcada completa (más de 4 implantes) es el mayor quebradero de cabeza para evitar fracturas de tornillos o pérdida ósea marginal. Prácticamente ningún laboratorio de Galicia comunica su control metrológico con escáner táctil.",
-    "enfoque": "Artículo técnico diferencial: cómo el escaneo táctil industrial por contacto microniza los errores angulares del escaneo óptico en arcadas completas sobre titanio y CrCo, garantizando un ajuste pasivo micrométrico verificado.",
-    "estado": "repetido",
-    "motivo": "https://innovadental.net/es/blog/escaner-tactil-industrial-ajuste-pasivo-implantes-galicia: Existe una canibalización directa de la intención de búsqueda. La URL existente ya aborda el uso del escáner táctil industrial y la metrología para lograr el ajuste pasivo en prótesis sobre implantes, cubrien"
-  },
-  {
-    "slug": "materiales-hibridos-cad-cam-enamic-lava-cera-smart",
-    "keyword": "bloques hibridos ceramica composite cad cam",
-    "secundarias": [
-      "vita enamic vs lava ultimate",
-      "cera smart gc odontologia",
-      "resinas nanoceramicas incrustaciones",
-      "fresado materiales hibridos protesis"
-    ],
-    "intencion": "comparativa",
-    "etapa": "descubrimiento",
-    "cluster": "protesis-fija-ceramica",
-    "prioridad": 81,
-    "por_que": "Las clínicas con escáner e impresoras/fresadoras dudan constantemente entre cerámica pura y matrices duales híbridas (polímeros infiltrados con cerámica); los artículos actuales son fichas técnicas de fabricantes en PDF sin comparativa clínica de desgaste frente al antagonista.",
-    "enfoque": "Comparativa biomecánica de materiales híbridos disponibles en el laboratorio (Enamic, Cera Smart, Lava Ultimate, Tetric CAD): módulo de elasticidad similar a la dentina, absorción de fuerzas de masticación en pacientes bruxómanos y su idoneidad para técnicas mínimamente invasivas.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "provisionales-pmma-fresado-carga-inmediata-emergencia",
-    "keyword": "provisionales pmma carga inmediata",
-    "secundarias": [
-      "perfil de emergencia provisional implante",
-      "resina pmma fresada multicapa carga inmediata",
-      "acabado pulido provisional tejidos blandos"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "carga-inmediata",
-    "prioridad": 80,
-    "por_que": "La query 'implante dental inmediato coruña' y 'provisional carga inmediata' revelan interés en tiempos de respuesta quirúrgicos y manejo de tejidos. Los dentistas necesitan soluciones de provisionalización rígidas que modelen la encía sin romperse.",
-    "enfoque": "Protocolo de confección de provisionales en PMMA multicapa caracterizado (Anaxdent / TelioCAD): rigidez en espesores delgados, baja permeabilidad bacteriana y diseño cóncavo/convexo del perfil de emergencia para guiar el tejido conectivo.",
-    "estado": "repetido",
-    "motivo": "https://innovadental.net/es/blog/provisional-carga-inmediata-implantes: Existe canibalización directa de la intención de búsqueda con el artículo ya publicado 'Provisional carga inmediata implantes: guía para el dentista', el cual cubre el mismo tema central (provisionales para carga inmediata en cl"
-  },
-  {
-    "slug": "dispositivo-silensor-dam-apnea-ronquido-protocolo-clinico",
-    "keyword": "dispositivo silensor dam apnea",
-    "secundarias": [
-      "aparato antirronquidos silensor erkodent",
-      "ferula de avance mandibular laboratorio",
-      "registro mordida dam silensor",
-      "dispositivo intraoral apnea del sueno clinica"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "oclusion-removible",
-    "prioridad": 80,
-    "por_que": "El tratamiento odontológico de la apnea leve/moderada y del ronquido es una de las áreas de mayor crecimiento para clínicas en España; las búsquedas se centran en el ajuste de conectores y la mordida en protrusión, con escasa información sobre la fabricación técnica del Silensor.",
-    "enfoque": "Guía práctica de prescripción del DAM Silensor para la clínica: registro del avance mandibular con galga de George, selección de calibres de bielas propulsoras y fabricación bicapa termoformada para evitar movilidades dentarias.",
-    "estado": "publicado"
-  }
+ {
+  "slug": "coronas-disilicato-de-litio-vs-zirconia",
+  "keyword": "coronas disilicato de litio vs zirconia",
+  "secundarias": [
+   "disilicato de litio o zirconio",
+   "e.max vs zirconio",
+   "corona disilicato o zirconio"
+  ],
+  "titulo_fijo": "Coronas de disilicato de litio vs zirconia",
+  "titulo_seo_fijo": "Coronas de disilicato de litio vs zirconia: guía clínica",
+  "intencion": "comparativa",
+  "etapa": "consideracion",
+  "cluster": "protesis-fija",
+  "prioridad": 100,
+  "por_que": "Pedido por el dueño: demanda comprobada en Search Console.",
+  "enfoque": "Guía técnica centrada en la decisión clínica del dentista: cuándo indicar cada material (zona anterior/posterior, bruxismo, espacio interoclusal, color del muñón, diente natural o implante), la preparación dentaria que exige cada uno (grosores mínimos, tipo de terminación, reducción oclusal), la cimentación (adhesiva o convencional, tratamiento de la superficie del material) y la estética (translucidez, monolítico o estratificado, muñones oscuros). Incluye una tabla comparativa de decisión. Datos técnicos solo de fabricantes o literatura con fuente.",
+  "instrucciones": "Guía técnica centrada en la decisión clínica del dentista: cuándo indicar cada material (zona anterior/posterior, bruxismo, espacio interoclusal, color del muñón, diente natural o implante), la preparación dentaria que exige cada uno (grosores mínimos, tipo de terminación, reducción oclusal), la cimentación (adhesiva o convencional, tratamiento de la superficie del material) y la estética (translucidez, monolítico o estratificado, muñones oscuros). Incluye una tabla comparativa de decisión. Datos técnicos solo de fabricantes o literatura con fuente.",
+  "manual": true,
+  "estado": "pendiente"
+ },
+ {
+  "slug": "metal-ceramica-vs-zirconio",
+  "keyword": "metal ceramica vs zirconio",
+  "secundarias": [
+   "corona metal porcelana o zirconio",
+   "metal cerámica o zirconio",
+   "coronas de zirconio vs metal porcelana"
+  ],
+  "titulo_fijo": "Metal-cerámica vs zirconio",
+  "titulo_seo_fijo": "Metal-cerámica vs zirconio: guía clínica para elegir",
+  "intencion": "comparativa",
+  "etapa": "consideracion",
+  "cluster": "protesis-fija",
+  "prioridad": 99,
+  "por_que": "Pedido por el dueño: demanda comprobada en Search Console.",
+  "enfoque": "Guía técnica centrada en la decisión clínica del dentista: cuándo indicar cada material (zona anterior/posterior, bruxismo, espacio interoclusal, color del muñón, diente natural o implante), la preparación dentaria que exige cada uno (grosores mínimos, tipo de terminación, reducción oclusal), la cimentación (adhesiva o convencional, tratamiento de la superficie del material) y la estética (translucidez, monolítico o estratificado, muñones oscuros). Incluye una tabla comparativa de decisión. Datos técnicos solo de fabricantes o literatura con fuente.",
+  "instrucciones": "Guía técnica centrada en la decisión clínica del dentista: cuándo indicar cada material (zona anterior/posterior, bruxismo, espacio interoclusal, color del muñón, diente natural o implante), la preparación dentaria que exige cada uno (grosores mínimos, tipo de terminación, reducción oclusal), la cimentación (adhesiva o convencional, tratamiento de la superficie del material) y la estética (translucidez, monolítico o estratificado, muñones oscuros). Incluye una tabla comparativa de decisión. Datos técnicos solo de fabricantes o literatura con fuente.",
+  "manual": true,
+  "estado": "pendiente"
+ },
+ {
+  "slug": "registro-de-mordida-digital-escaner-intraoral",
+  "keyword": "registro de mordida digital",
+  "secundarias": [
+   "escaneo de mordida intraoral",
+   "alineacion de mordida escaner intraoral",
+   "registro intermaxilar digital"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "flujo-digital",
+  "prioridad": 92,
+  "por_que": "Las clínicas cometen continuos fallos al capturar el registro oclusal con escáner (falta de contactos posteriores, distorsión por presión del paciente), generando discrepancias que el laboratorio detecta al articular virtualmente en CAD. En SERP dominan artículos comerciales de software o clínicas generales sin pautas técnicas de laboratorio.",
+  "enfoque": "Protocolo técnico desde el laboratorio de prótesis: cómo capturar correctamente la relación intermaxilar en dinámica y estática, técnica de doble registro vestibular y cómo evitar desalineaciones al importar el archivo en exocad.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "protesis-completa-digital-protocolo-fresado-impreso",
+  "keyword": "protesis completa digital",
+  "secundarias": [
+   "protesis total cad cam",
+   "protocolo protesis completa digital",
+   "protesis completa fresada vs impresa"
+  ],
+  "intencion": "comparativa",
+  "etapa": "consideracion",
+  "cluster": "removible-digital",
+  "prioridad": 89,
+  "por_que": "Creciente interés de clínicas por abandonar las cubetas individuales y rodetes analógicos hacia flujos digitales con escaneo mucoso o duplicado digital. La SERP actual está copada por papers académicos de UCAM/iSanidad o fabricantes de material (VITA), sin visión práctica de un laboratorio gallego que fabrica con Ivoclar.",
+  "enfoque": "Comparativa técnica entre base fresada vs impresa 3D y dientes comerciales (Phonares) vs monolíticos fresados: cuántas citas clínicas requiere, qué archivos necesita Innovadental y cómo asegurar el sellado periférico sin pasta zinquenólica.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "cementado-base-de-titanio-protocolo-laboratorio-clinica",
+  "keyword": "cementado base de titanio",
+  "secundarias": [
+   "protocolo cementado ti base",
+   "cemento para base de titanio",
+   "despegamiento ti base corona zirconio"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "implantologia",
+  "prioridad": 88,
+  "por_que": "El descementado de coronas de zirconio sobre bases de titanio (Ti-Base) es una de las mayores frustraciones en clínica dental. En Google hay dudas frecuentes en foros sobre si cementar en clínica o pedirlo cementado del laboratorio, y qué primers/cementos de resina emplear.",
+  "enfoque": "Guía paso a paso de arenado, silanizado/primer metálico y cementado con resina autopolimerizable/dual (protocolo de laboratorio) vs cementado en clínica tras prueba de chimenea, garantizando ajuste pasivo y retención biológica.",
+  "estado": "repetido",
+  "motivo": "https://innovadental.net/es/blog/base-titanio-vs-aditamento-mecanizado-implantes: El artículo existente sobre bases de titanio vs. aditamento mecanizado ya aborda el uso, ajuste y protocolo clínico-protésico de las bases de titanio (ti-bases), canibalizando la intención de búsqueda técnica sobre el "
+ },
+ {
+  "slug": "tallado-vertical-bopt-fresado-laboratorio",
+  "keyword": "tallado vertical bopt",
+  "secundarias": [
+   "preparacion vertical bopt",
+   "tecnica bopt tallado",
+   "bopt corona definitiva laboratorio"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "protesis-fija",
+  "prioridad": 86,
+  "por_que": "Mientras que el artículo ya existente en cola trata de provisionales BOPT, los odontólogos buscan intensamente cómo afrontar el tallado vertical y qué información requiere el laboratorio para delimitar la línea de terminación gingival sin chamfer ni hombro.",
+  "enfoque": "Instrucciones directas de laboratorio sobre cómo enviar el escaneo o modelo del muñón en tallado vertical: lectura del surco desepitelizado, grosor mínimo del material (zirconio o composite híbrido) y adaptación del perfil protésico de emergencia.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "protesis-inmediata-digital-protocolo-paso-a-paso",
+  "keyword": "protesis inmediata digital",
+  "secundarias": [
+   "protesis dental inmediata cad cam",
+   "dentadura inmediata protocolo clinica",
+   "protesis inmediata provisional"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "removible-digital",
+  "prioridad": 85,
+  "por_que": "En GSC la query 'implante dental inmediato coruña' y consultas sobre prótesis inmediata tienen más de 130 impresiones en el dominio. Las clínicas necesitan resolver transiciones de extracciones múltiples sin dejar al paciente sin dientes.",
+  "enfoque": "Protocolo digital de encerado virtual y 'alveolotomía virtual' previa a las extracciones: cómo el odontólogo envía el STL preoperatorio y el laboratorio confecciona la prótesis inmediata en PMMA/DuraFlex lista para colocar el día de la cirugía.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "protesis-dentales-coruna-laboratorio-para-clinicas",
+  "keyword": "protesis dentales coruña",
+  "secundarias": [
+   "protesico dental coruña",
+   "laboratorio protesis dental a coruña",
+   "laboratorio dental o burgo culleredo"
+  ],
+  "intencion": "local",
+  "etapa": "decision",
+  "cluster": "captacion-local",
+  "prioridad": 85,
+  "por_que": "GSC muestra 'protesis dentales coruña' (pos. 7.3, 205 imp.) y 'protesico dental coruña' (pos. 7.1 y 8.8, casi 200 imp combinadas) apuntando directamente a la home con 0 clics. Una landing/artículo transaccional específico captará a clínicas locales y odontólogos de A Coruña y Culleredo.",
+  "enfoque": "Página de destino editorializada para el profesional: por qué elegir un laboratorio de proximidad técnica en O Burgo (Culleredo), recogida y entrega rápida en comarca de A Coruña, asesoramiento telefónico caso a caso con Luis y soporte en software de implantes.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "scan-body-digital-problemas-ajuste-implantes",
+  "keyword": "scan body implantes problemas",
+  "secundarias": [
+   "errores escaneo scan body",
+   "scan body mal posicionado",
+   "biblioteca scan body exocad"
+  ],
+  "intencion": "informativa",
+  "etapa": "descubrimiento",
+  "cluster": "implantologia",
+  "prioridad": 84,
+  "por_que": "Muchos odontólogos sufren rotaciones, discrepancias de altura o scan bodies no detectados por las librerías CAD. El artículo existente en el blog aborda errores generales de escaneo; este se centra exclusivamente en la conexión de implantes (Straumann, BTI, Avinent).",
+  "enfoque": "Guía práctica de taller: causas de desajuste por apriete excesivo/insuficiente del tornillo del scan body, reflejos del titanio vs PEEK y cómo verificar en la vista previa del escáner que la cara plana coincide con la biblioteca antes de dar de alta al paciente.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "dientes-phonares-vs-dientes-resina-convencional",
+  "keyword": "dientes phonares ivoclar comparativa",
+  "secundarias": [
+   "phonares 2 ivoclar opiniones",
+   "dientes de composite para sobredentadura",
+   "resistencia desgaste dientes phonares"
+  ],
+  "intencion": "comparativa",
+  "etapa": "consideracion",
+  "cluster": "removible-digital",
+  "prioridad": 81,
+  "por_que": "Innovadental utiliza Phonares de Ivoclar para barras Toronto y Blender. Las clínicas suelen dudar entre pagar el sobrecoste de dientes de composite nanohíbridos frente al acrílico tradicional en rehabilitaciones sobre implantes con antagonistas duros.",
+  "enfoque": "Análisis comparativo de desgaste abrasivo, pérdida de dimensión vertical y biocompatibilidad con mucosa periimplantaria en prótesis híbridas y sobredentaduras, justificando la longevidad del caso ante el paciente.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "disilicato-de-litio-en-molares-limites-indicaciones",
+  "keyword": "disilicato de litio en molares",
+  "secundarias": [
+   "corona emax molar grosor minimo",
+   "disilicato litio posterior resistencia",
+   "emax vs zirconio en molares"
+  ],
+  "intencion": "informativa",
+  "etapa": "consideracion",
+  "cluster": "protesis-fija",
+  "prioridad": 80,
+  "por_que": "GSC tiene cientos de impresiones en 'corona de disilicato de litio' y 'protesis molares'. Los dentistas dudan constantemente si colocar E-Max en un primer o segundo molar por miedo a la fractura por flexión o si recurrir directamente al zirconio.",
+  "enfoque": "Criterio de laboratorio sobre cuándo sí funciona el disilicato en sector posterior (adhesión a esmalte, espesor mínimo de 1-1.5 mm, tallado anatómico no lesivo) y cuándo Luis recomienda desviar el caso a zirconio monocasco translúcido.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "barra-toronto-vs-blender-fresada-sobredentaduras",
+  "keyword": "barra toronto sobre implantes",
+  "secundarias": [
+   "barra blender zim sobredentadura",
+   "barra fresada con locator o-ring",
+   "diseno barra sobredentadura cad cam",
+   "sobredentaduras implantes laboratorio"
+  ],
+  "intencion": "comparativa",
+  "etapa": "decision",
+  "cluster": "implantologia-avanzada",
+  "prioridad": 79,
+  "por_que": "Continuación natural al post de 'sobredentadura locator vs barra'; clínicos con casos atróficos necesitan saber qué diseño específico de barra (Toronto, Blender fresada o barras fresadas con ataches axiales) optimiza la disipación de cargas parafuncionales.",
+  "enfoque": "Análisis protésico directo: cómo partiendo de un encerado probado y aceptado, la barra fresada (tipo Toronto o Blender de Zim) neutraliza fuerzas transversales y alarga exponencialmente la vida útil de los ataches tipo O-ring frente a pilares individuales.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "ferula-quirurgica-para-implante-unitario-flujo-clinica",
+  "keyword": "guia quirurgica implante unitario",
+  "secundarias": [
+   "guia quirurgica dentosoportada stl cbct",
+   "planificacion guia quirurgica unitaria",
+   "cirugia guiada implante unitario coste rentabilidad"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "cirugia-guiada",
+  "prioridad": 79,
+  "por_que": "Mientras que las cirugías guiadas complejas ya tienen cobertura, las clínicas buscan si realmente compensa diseñar y encargar una guía 3D para una sola pieza en sector estético o molar adyacente a raíces complejas.",
+  "enfoque": "Flujo simplificado de 1 implante dentosoportado: fusión de CBCT + STL de escaneo intraoral, colocación con ventana de inspección, control de angulación protésica y ahorro de tiempo de sillón para la clínica.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "dureza-resistencia-cromo-cobalto-fresado-sinterizado",
+  "keyword": "cromo cobalto dental sinterizado",
+  "secundarias": [
+   "cromo cobalto fresado vs colado propiedades",
+   "ceramica sobre cromo cobalto ceramizacion",
+   "espacio interoclusal reducido cromo cobalto"
+  ],
+  "intencion": "informativa",
+  "etapa": "consideracion",
+  "cluster": "metal-ceramica",
+  "prioridad": 78,
+  "por_que": "Aunque el zirconio es popular, en sectores posteriores con mínimo espacio interoclusal o pacientes con fuerte bruxismo el CrCo con recubrimiento cerámico Stile sigue siendo la alternativa de mayor resistencia a la flexión y coste controlado.",
+  "enfoque": "Guía para clínicos sobre cuándo descartar cerámicas libres de metal en favor del cromo-cobalto sinterizado o fresado de precisión (BTI, Createch, Avinent), detallando espesores mínimos y compatibilidad térmica de la cerámica.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "disilicato-de-litio-fresado-vs-inyectado",
+  "keyword": "disilicato de litio fresado vs inyectado",
+  "secundarias": [
+   "emax press vs cad",
+   "resistencia emax inyectado vs fresado",
+   "ajuste marginal disilicato fresado"
+  ],
+  "intencion": "comparativa",
+  "etapa": "consideracion",
+  "cluster": "protesis-fija",
+  "prioridad": 78,
+  "por_que": "Gran dilema en prostodoncia técnica. Muchos clínicos no saben si especificar en la prescripción CAD/CAM (fresado de bloque cristalizado/precristalizado) o técnica de inyección tradicional Press para carillas finas e incrustaciones.",
+  "enfoque": "Comparación minuciosa de ajuste marginal en márgenes finos (<0.3 mm), comportamiento mecánico a la flexión (MPa), opciones de caracterización estratificada vs maquillaje y cuándo el laboratorio elige inyectar o fresar.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "ferulas-descarga-digitales-michigan-diseño-cad",
+  "keyword": "férula michigan cad cam digital",
+  "secundarias": [
+   "férula oclusal descarga fresada 3d",
+   "ajuste oclusal férula michigan laboratorio",
+   "ferula digital articulador virtual exocad"
+  ],
+  "intencion": "comercial",
+  "etapa": "decision",
+  "cluster": "oclusion-ferulas",
+  "prioridad": 77,
+  "por_que": "Las férulas de descarga tradicionales requieren mucho tiempo de ajuste en clínica por sobremordidas o porosidades en la polimerización. Las férulas mecanizadas o impresas en resina biocompatible digital resuelven ese cuello de botella con articuladores virtuales.",
+  "enfoque": "Cómo el flujo 100% digital con resinas de alta densidad reduce el tiempo de sillón a menos de 5 minutos de equilibrado, destacando la precisión del guiado canino y desoclusión posterior programada digitalmente.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "diseno-de-sonrisa-dsd-del-mockup-al-encerado-definitivo",
+  "keyword": "mock up dental protocolo clinico",
+  "secundarias": [
+   "dsd diseno de sonrisa protocolo",
+   "transferencia mockup a definitivo",
+   "ferula mockup silicona rosa"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "estetica-dental",
+  "prioridad": 77,
+  "por_que": "Las clínicas a menudo usan el mock-up solo como 'foto para convencer al paciente', pero fallan al transferir la forma validada a la prótesis definitiva. Innovadental fabrica férulas de 1 a 8 piezas y silicona rosa.",
+  "enfoque": "Cómo convertir el mock-up motivacional en un biomodelo funcional: protocolo de escaneo del provisional en boca, remisión del STL al laboratorio y copia matemática en CAD para las restauraciones definitivas de E-Max o feldespáticas.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "protesis-hibrida-titanio-composite-ventajas-mantenimiento",
+  "keyword": "prótesis híbrida implantes titanio composite",
+  "secundarias": [
+   "hibrida fresada titanio composite microrelleno",
+   "diferencia hibrida acrilico y composite implantes",
+   "amortiguacion oclusal composite protesis hibrida"
+  ],
+  "intencion": "comparativa",
+  "etapa": "consideracion",
+  "cluster": "rehabilitacion-completa",
+  "prioridad": 76,
+  "por_que": "Frente a las prótesis híbridas clásicas de acrílico que sufren desgaste rápido o fractura de dientes, los clínicos preguntan por estructuras mecanizadas con composites híbridos de última generación que amortiguan impactos masticatorios.",
+  "enfoque": "Análisis de longevidad y amortiguación elástica de las híbridas fresadas en titanio o CrCo terminadas con composites biofuncionales (Enamic, Cera Smart) frente a las tradicionales sobredentaduras de resina y zirconio monolítico.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "munon-oscuro-soluciones-ceramica-disilicato-zirconio",
+  "keyword": "munon oscuro solucion protesica",
+  "secundarias": [
+   "enmascarar diente endodonciado oscuro",
+   "opacidad disilicato munon discromico",
+   "zirconio vs emax munon tetraciclinas"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "protesis-fija",
+  "prioridad": 76,
+  "por_que": "Uno de los principales requisitos de Innovadental al recibir escaneos es 'avisar de muñones oscuros o márgenes subgingivales'. En clínica, una corona estética transparente montada sobre un muñón gris arruina el tratamiento estético.",
+  "enfoque": "Protocolo para dientes discrómicos: selección de pastillas de disilicato de media/alta opacidad (MO/HO) vs casquetes de zirconio translúcido con estratificación vestibular, y guía de toma fotográfica del muñón (sustrato ND).",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "laboratorio-protesis-dental-galicia-envios-soporte-cadcam",
+  "keyword": "laboratorio dental galicia",
+  "secundarias": [
+   "laboratorio protesico santiago vigo coruna",
+   "soporte cad cam clinicas dentales galicia",
+   "envio stl laboratorio dental galicia",
+   "protesis dental b2b galicia"
+  ],
+  "intencion": "local",
+  "etapa": "decision",
+  "cluster": "corporativo-local",
+  "prioridad": 75,
+  "por_que": "GSC evidencia consultas locales de alta intención ('protésico dental coruña', 'laboratorio cad cam cantabria/galicia') pero la home compite contra clínicas dentales; una landing/post B2B enfocada en toda la comunidad gallega captará a directores de clínica que buscan cercanía logística y asesoría telefónica directa con el técnico.",
+  "enfoque": "Propuesta de valor B2B para clínicas de A Coruña, Lugo, Ourense y Pontevedra: logística ágil puerta a puerta, soporte telefónico en directo con Luis para resolver dudas de software CAD y flujo digital abierto multi-marca.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "dispositivo-anti-ronquidos-dam-silensor-clinicas",
+  "keyword": "dispositivo de avance mandibular silensor",
+  "secundarias": [
+   "aparato dam apnea sueno laboratorio dental",
+   "silensor sl erkodent laboratorio galicia",
+   "como mandar caso dam laboratorio dental"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "medicina-dental-sueno",
+  "prioridad": 74,
+  "por_que": "El tratamiento del ronquido y apnea obstructiva del sueño (AOS) leve-moderada es un servicio en rápida expansión en clínicas dentales de Galicia, con poca oferta de laboratorios técnicos locales capacitados en la confección homologada de DAM Silensor.",
+  "enfoque": "Guía práctica para odontólogos sobre toma de mordida constructiva con galga de protrusión, indicación biomecánica del sistema Silensor y fabricación precisa para maximizar la apertura de vías aéreas sin distorsión ATM.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "mantenimiento-sobredentaduras-cambio-teflones-locator",
+  "keyword": "cambio teflones locator sobredentadura",
+  "secundarias": [
+   "mantenimiento protesis locator",
+   "holgura locator solucion clinica",
+   "retencion ataches locator desgastados"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "decision",
+  "cluster": "implantologia",
+  "prioridad": 74,
+  "por_que": "Las clínicas se enfrentan a pacientes que vuelven a los 12 meses porque la prótesis 'se mueve'. Los odontólogos delegan en el laboratorio o cometen fallos al cambiar cápsulas de procesamiento y gomitas macho.",
+  "enfoque": "Guía práctica de taller y gabinete: identificación de divergencias angulares entre implantes (>10°–20°), elección correcta del color del teflón, cambio del pilar desgastado y cuándo remitir la sobredentadura al laboratorio para rebase o refuerzo metálico.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "envio-trabajos-laboratorio-dental-digital-galicia",
+  "keyword": "enviar casos laboratorio dental digital",
+  "secundarias": [
+   "prescripcion protesis dental digital",
+   "exportar stl escaner intraoral laboratorio",
+   "laboratorio dental flujo digital galicia"
+  ],
+  "intencion": "comercial",
+  "etapa": "decision",
+  "cluster": "captacion-local",
+  "prioridad": 72,
+  "por_que": "Directo al objetivo de negocio de Innovadental: clínicas de A Coruña, Pontevedra, Lugo y Ourense que quieren enviar casos pero tienen fricción técnica con formatos (.stl, .ply, .obj), plataformas cerradas (iTero, 3Shape, Medit) o tiempos de logística.",
+  "enfoque": "Guía onboarding para la clínica dental gallega: cómo configurar el buzón de envío directo, requisitos indispensables de escaneo de márgenes y mordida, tiempos de respuesta y soporte telefónico directo con Luis.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "dientes-phonares-resina-caracterizada-protesis-removible",
+  "keyword": "dientes phonares ivoclar",
+  "secundarias": [
+   "dientes de composite protesis removible",
+   "estetica encia caracterizada protesis completa",
+   "montaje de dientes funcional oclusion lingualizada",
+   "laboratorio protesis removible de calidad"
+  ],
+  "intencion": "informativa",
+  "etapa": "consideracion",
+  "cluster": "oclusion-removible",
+  "prioridad": 68,
+  "por_que": "GSC muestra consultas como 'lo último en dentaduras postizas' y 'cuál es la mejor prótesis removible'; el odontólogo busca opciones de alta gama estética para pacientes exigentes que no quieren o no pueden colocarse implantes.",
+  "enfoque": "Cómo pasar de una prótesis removible convencional a una rehabilitación estética biomimética: anatomía de los dientes de composite nano-híbrido Phonares II y modelado mucoso estratificado para eliminar el aspecto artificial 'de caja de dientes'.",
+  "estado": "pendiente"
+ },
+ {
+  "slug": "laboratorio-protesis-dental-coruna-galicia",
+  "keyword": "laboratorio protésico dental a coruña",
+  "secundarias": [
+   "laboratorio dental galicia clinicas",
+   "laboratorio cad cam coruña cullerero",
+   "envío trabajos protesicos galicia"
+  ],
+  "intencion": "local",
+  "etapa": "decision",
+  "cluster": "servicios-laboratorio",
+  "prioridad": 96,
+  "por_que": "En GSC se registran consultas directas de intención transaccional como 'protésico dental coruña' (pos 7-8), 'protesis dentales coruña' y búsquedas zonales de laboratorios. Es la puerta de entrada definitiva para odontólogos gallegos que buscan un proveedor cercano y con soporte telefónico directo.",
+  "enfoque": "Página/artículo enfocado a odontólogos titulares de A Coruña y de toda Galicia: por qué la cercanía física en O Burgo (Culleredo), la resolución conjunta de casos complejos por teléfono y la logística diaria ágil marcan la diferencia frente a centros de fresado anónimos y lejanos.",
+  "estado": "repetido",
+  "motivo": "Solapa con 'Cómo elegir laboratorio de prótesis dental' y prometía plazos no reales. Borrador descartado por el dueño."
+ },
+ {
+  "slug": "toma-de-color-dental-protocolo-fotografia-laboratorio",
+  "keyword": "toma de color dental",
+  "secundarias": [
+   "protocolo toma de color dental",
+   "fotografia toma de color odontologia",
+   "comunicacion color clinica laboratorio",
+   "escala de color vita 3d master"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "estetica-adhesiva",
+  "prioridad": 94,
+  "por_que": "Las búsquedas profesionales muestran frustración constante por discrepancias cromáticas entre clínica y laboratorio; los resultados en Google España son posts genéricos de clínicas para pacientes (definiendo tono/valor/croma de forma superficial) o PDFs teóricos desactualizados, sin un protocolo fotográfico técnico con tarjeta de grises y polarización.",
+  "enfoque": "Protocolo técnico riguroso de transmisión cromática hacia el laboratorio: control de deshidratación previa al tallado, encuadre de la pestaña guía en el mismo plano focal, uso de polarizadores/tarjeta de grises y registro específico de sustrato y muñón para evitar repeticiones.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "planificacion-guias-quirurgicas-cbct-stl",
+  "keyword": "guías quirúrgicas 3d cbct stl",
+  "secundarias": [
+   "guía quirúrgica implantes flujo digital",
+   "planificación cirugía guiada laboratorio",
+   "guía quirúrgica dentosoportada y óseosoportada"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "cirugia-guiada-cadcam",
+  "prioridad": 94,
+  "por_que": "Las búsquedas de implantólogos sobre cómo fusionar CBCT y escaneo intraoral para guías 3D muestran dudas frecuentes sobre discrepancias de espesor mucoso y casquillos. Actualmente rankean portales de software o depósitos genéricos, dejando desatendida la coordinación técnica directa con el laboratorio protésico.",
+  "enfoque": "Guía práctica paso a paso explicada desde la perspectiva del laboratorio: cómo evitar artefactos metálicos en el CBCT, requisitos del escaneo de arcada completa con fondo de vestíbulo y cómo Innovadental asiste telefónicamente al implantólogo durante la planificación.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "incrustacion-veneerlay-disilicato-de-litio-preparacion-adhesion",
+  "keyword": "veneerlay disilicato de litio",
+  "secundarias": [
+   "incrustacion veneerlay",
+   "preparacion veneerlay",
+   "restauraciones indirectas disilicato emax",
+   "cementado adhesivo veneerlay"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "protesis-fija-ceramica",
+  "prioridad": 92,
+  "por_que": "GSC muestra alto volumen huérfano sobre disilicato de litio (coronas de disilicato de litio pos. 8-9) mientras el odontólogo actual busca soluciones mínimamente invasivas en premolares y molares que combinan faceta estética vestibular y recubrimiento oclusal; en Google dominan papers académicos y no hay guías prácticas de laboratorio.",
+  "enfoque": "Criterio de confección protésica en E-Max para premolares con compromiso estético y estructural: grosores críticos según el software CAD, manejo de márgenes en butt-joint frente a bisel, y protocolo de arenado, grabado con fluorhídrico y silanización antes del envío.",
+  "estado": "repetido",
+  "motivo": "«coronas de disilicato de litio» ya da 208 impresiones a https://innovadental.net/es/blog/disilicato-de-litio-para-coronas-dentales"
+ },
+ {
+  "slug": "carillas-non-prep-disilicato-emax-requisitos-clinicos",
+  "keyword": "carillas non prep disilicato de litio",
+  "secundarias": [
+   "carillas sin tallado laboratorio dental",
+   "grosor minimo carilla emax",
+   "adhesion carillas non prep esmalte",
+   "microcarillas ceramica sin tallado"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "estetica-adhesiva",
+  "prioridad": 91,
+  "por_que": "GSC recoge dudas sobre 'disilicato de litio' y 'corona de disilicato', mientras los odontólogos buscan criterios claros para decidir si un caso permite carillas sin preparación (0.2-0.3 mm) o si generará sobrecontorno gingival.",
+  "enfoque": "Límites protésicos reales del 'non-prep' desde la óptica del técnico: cuándo es estrictamente viable estratificar o inyectar E-Max a espesores ultrafinos, cómo gestionar el volumen aditivo y el aislamiento de sustratos oscuros sin tocar esmalte.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "puente-maryland-zirconio-protocolo-adhesion",
+  "keyword": "puente maryland zirconio",
+  "secundarias": [
+   "puente maryland un solo retenedor cantilever",
+   "protocolo cementado maryland zirconio mdp",
+   "indicaciones puente adhesivo zirconio"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "protesis-fija-adhesiva",
+  "prioridad": 91,
+  "por_que": "Los odontólogos debaten intensamente en foros clínicos si usar 1 o 2 aletas y cómo garantizar la adhesión química sin desalojo en agenesias de laterales. La mayoría de artículos en Google España son de clínicas para pacientes o textos desactualizados sobre metal-resina.",
+  "enfoque": "Enfoque técnico de prótesis mínimamente invasiva: por qué el diseño cantilever monoaleta reduce descementados frente al bialeta, cómo preparamos y arenamos el zirconio en laboratorio y el protocolo crítico de cementado adhesivo con silano/MDP en clínica.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "tecnica-bopt-provisionales-pmma-manejo-tejidos-blandos",
+  "keyword": "tecnica bopt provisionales",
+  "secundarias": [
+   "bopt odontologia laboratorio",
+   "perfil de emergencia bopt pmma",
+   "tallado vertical sin linea de terminacion",
+   "provisionales cad cam bopt"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "flujo-digital",
+  "prioridad": 90,
+  "por_que": "La técnica BOPT (preparación vertical) genera continuas dudas en clínica sobre cómo el provisional guía el festoneado gingival; la competencia solo ofrece artículos teóricos de cursos universitarios o páginas comerciales de aseguradoras sin detalle protésico CAD-CAM.",
+  "enfoque": "Cómo diseñar y fresar el provisional en PMMA (TelioCAD/InnovaCAD) para modelar el sellado mucoso y la migración epitelial, explicando la transición desde el muñón cilíndrico hasta la corona definitiva de zirconio o disilicato.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "ferula-de-descarga-digital-impresion-3d-vs-fresada",
+  "keyword": "ferula de descarga digital",
+  "secundarias": [
+   "ferula michigan fresada cad cam",
+   "ferula descarga impresa 3d o fresada",
+   "ajuste oclusal ferula digital",
+   "resina ferula descarga laboratorio"
+  ],
+  "intencion": "comparativa",
+  "etapa": "decision",
+  "cluster": "oclusion-removible",
+  "prioridad": 89,
+  "por_que": "Creciente interés de odontólogos sobre si pedir férulas Michigan impresas o fresadas; los resultados en Google están copados por clínicas explicando el bruxismo al paciente, dejando desatendida la duda clínica sobre estabilidad dimensional, dureza y desgaste en boca.",
+  "enfoque": "Comparativa técnica desde el banco de trabajo: comportamiento biomecánico de discos de PMMA reticulado fresados frente a resinas fotopolimerizables de impresión 3D, tolerancias oclusales CAD y por qué el ajuste digital ahorra tiempo de sillón en clínica.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "sobredentadura-locator-vs-barra-fresada",
+  "keyword": "sobredentadura locator vs barra",
+  "secundarias": [
+   "barra fresada sobre implantes sobredentadura",
+   "cuándo elegir locator o barra titanio",
+   "espacio interoclusal sobredentaduras implantes"
+  ],
+  "intencion": "comparativa",
+  "etapa": "consideracion",
+  "cluster": "implantologia-removible",
+  "prioridad": 89,
+  "por_que": "Existe una disputa constante en rehabilitación sobre retención, espacio vertical disponible (mínimo 9-12 mm para barra vs 8 mm para locator) y biomecánica en maxilar vs mandíbula. Los contenidos actuales se centran en precios para pacientes y no en criterios protésicos de selección clínica.",
+  "enfoque": "Criterio riguroso de laboratorio: análisis del espacio protésico interoclusal, divergencia de implantes y biomecánica parafuncional. Muestra cómo en Innovadental partimos del encerado funcional y diseñamos barras Toronto/Blender o ataches para maximizar la durabilidad.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "escaner-intraoral-errores-escaneado-protesis-fija",
+  "keyword": "errores escaneo intraoral",
+  "secundarias": [
+   "distorsion escaner intraoral",
+   "toma de impresion digital fallos",
+   "escaneo de margenes subgingivales",
+   "como enviar archivos stl al laboratorio"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "descubrimiento",
+  "cluster": "flujo-digital",
+  "prioridad": 88,
+  "por_que": "Las consultas de 'laboratorio dental digital' e 'impresión digital' muestran tracción en GSC; los foros de odontólogos debaten frecuentemente por qué la corona baila o no sella en interproximal si el escáner marcaba verde.",
+  "enfoque": "Guía práctica con la experiencia de Luis en Innovadental: cómo los reflejos por saliva crean triángulos falsos de malla geométrica, la distorsión del stitching en arcada completa y claves clínicas para despejar márgenes subgingivales antes de enviar el STL.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "carillas-feldespaticas-vs-disilicato-de-litio",
+  "keyword": "carillas feldespáticas vs disilicato",
+  "secundarias": [
+   "carilla feldespatica sobre muñon refractario",
+   "resistencia carillas feldespáticas espesor",
+   "carillas non prep ceramica estratificada"
+  ],
+  "intencion": "comparativa",
+  "etapa": "consideracion",
+  "cluster": "estetica-adhesiva",
+  "prioridad": 88,
+  "por_que": "La consulta de GSC sobre 'disilicato de litio' tiene volumen creciente pero el odontólogo estético duda entre la biomimética ultrafina de la feldespática pura (0.2-0.3 mm) y la resistencia mecánica del E-Max en casos sin tallado (Non-Prep).",
+  "enfoque": "Comparativa desde la mesa de trabajo del técnico: grosor mínimo, transmisión lumínica, comportamiento adhesivo tras grabado fluorhídrico y cómo seleccionar una carilla Excellense según el sustrato del muñón subyacente.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "escaner-tactil-industrial-ajuste-pasivo-implantes-galicia",
+  "keyword": "ajuste pasivo protesis implantes",
+  "secundarias": [
+   "escaner tactil laboratorio dental",
+   "tolerancia pasividad protesis sobre implantes",
+   "laboratorio implantes dentales galicia",
+   "fresado estructuras implantes coruña"
+  ],
+  "intencion": "comercial",
+  "etapa": "decision",
+  "cluster": "implantologia-avanzada",
+  "prioridad": 87,
+  "por_que": "GSC muestra cientos de impresiones en 'implantes coruña', 'laboratorio cad cam' y 'estructuras fresadas'; casi ningún laboratorio en Galicia visibiliza el escaneado táctil industrial por coordenadas (CMM) para rehabilitaciones completas, posicionando a Innovadental como referente de máxima precisión.",
+  "enfoque": "Explicación biomecánica de la tensión biológica en rehabilitaciones de más de 4 implantes y cómo el protocolo de palpado táctil industrial garantiza un ajuste pasivo micrométrico real sin depender de la refracción óptica.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "mockup-dental-silicona-vs-ferula-impresa-comunicacion",
+  "keyword": "mock up dental ferula impresa",
+  "secundarias": [
+   "confeccion mockup resina bisacrilica",
+   "llave de silicona mockup estetica",
+   "dsd diseno digital sonrisa laboratorio",
+   "mockup funcional rehabilitacion estetica"
+  ],
+  "intencion": "comparativa",
+  "etapa": "descubrimiento",
+  "cluster": "estetica-adhesiva",
+  "prioridad": 86,
+  "por_que": "El mock-up es la principal herramienta de venta de tratamientos estéticos para los dentistas; en Google solo rankean definiciones elementales para pacientes ('qué es el mock up'), ignorando la disyuntiva del clínico: llave tradicional de silicona versus férula rígida impresa 3D seccionada.",
+  "enfoque": "Técnica comparada entre la férula de transferencia impresa 3D (para 1 a 8 piezas con inserción pasiva) frente a matrices de silicona de laboratorio con encía rosa para evaluar proporciones antes del tallado definitivo.",
+  "estado": "repetido",
+  "motivo": "https://innovadental.net/es/blog/encerado-diagnostico-digital-mockup-clinico: El artículo existente sobre 'Encerado diagnóstico digital y mock-up: protocolo CAD y clínico' ya cubre la transferencia clínica y diseño del mock-up a partir del flujo digital, canibalizando la intención de búsqueda de téc"
+ },
+ {
+  "slug": "esqueletico-cromo-cobalto-cad-cam-vs-colado",
+  "keyword": "esquelético cromo cobalto cad cam",
+  "secundarias": [
+   "esqueléticos dentales sinterizados por láser",
+   "impresión digital protesis removible esqueletico",
+   "ajuste pasivo ppr cromo cobalto digital"
+  ],
+  "intencion": "comparativa",
+  "etapa": "consideracion",
+  "cluster": "removible-metalica",
+  "prioridad": 86,
+  "por_que": "En GSC la query 'protesis dentales removibles modernas' y 'lo último en dentaduras postizas' suma cientos de impresiones en Top 8-10. Los clínicos quieren saber si los esqueléticos fresados o sinterizados por láser ajustan mejor que los colados convencionales sin distorsión de ganchos.",
+  "enfoque": "Análisis comparativo de ajuste pasivo entre sinterizado láser y colado tradicional a la cera perdida, explicando cómo el diseño en software CAD elimina tensiones y holguras en la inserción en clínica dental.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "protesis-peek-removible-indicaciones-clinicas",
+  "keyword": "prótesis peek removible",
+  "secundarias": [
+   "polimero peek protesis dental indicaciones",
+   "esqueletico peek ventajas desventajas",
+   "peek dental biocompatibilidad modulo elasticidad"
+  ],
+  "intencion": "informativa",
+  "etapa": "consideracion",
+  "cluster": "materiales-innovadores",
+  "prioridad": 85,
+  "por_que": "GSC muestra múltiples impresiones para 'protesis peek' y 'protesis peek removible' en posiciones 8-9. Las clínicas y pacientes buscan alternativas ligeras y sin metal a los esqueléticos clásicos, pero hay dudas clínicas sobre rigidez y unión de dientes de acrílico.",
+  "enfoque": "Revisión técnica de las propiedades del PEEK (módulo de elasticidad similar al hueso esponjoso, ligereza, biocompatibilidad en alérgicos a metales) y contraste honesto sobre sus limitaciones de adhesión mecánica frente a las resinas convencionales.",
+  "estado": "descartado",
+  "motivo": "Calidad insuficiente tras 3 ediciones: ['expresión prohibida: «revolucion»']"
+ },
+ {
+  "slug": "guias-quirurgicas-apicectomia-gingivectomia-flujo-digital",
+  "keyword": "guias quirurgicas endodoncia y cirugia",
+  "secundarias": [
+   "guia quirurgica apicectomia 3d",
+   "guia de corte oseo mandibular",
+   "guia quirurgica gingivectomia cad cam",
+   "planificacion quirurgica 3d odontologia"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "cirugia-guiada",
+  "prioridad": 85,
+  "por_que": "Tras el buen posicionamiento del post de guías CBCT de implantes (pos. 4.4 en GSC), el público clínico busca expandir el flujo guiado a cirugías complejas de tejido blando, apicectomías guiadas y caninos retenidos, donde la oferta informativa de laboratorios es nula.",
+  "enfoque": "Protocolo integral para confeccionar férulas guiadas en cirugías no implantológicas: fusionar CBCT con mallas de tejidos blandos para cortes milimétricos en apicectomías apicales, fenestraciones de caninos y recortes de rama mandibular.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "resina-duraflex-protesis-removible-ventajas-diseno",
+  "keyword": "protesis duraflex cad cam",
+  "secundarias": [
+   "nylon vs duraflex dental",
+   "protesis removible termoplastica flexible",
+   "gancho estetico duraflex",
+   "protesis dentales removibles modernas"
+  ],
+  "intencion": "informativa",
+  "etapa": "consideracion",
+  "cluster": "oclusion-removible",
+  "prioridad": 84,
+  "por_que": "GSC acumula cientos de impresiones en 'lo último en prótesis dentales removibles', 'nuevas protesis' y 'prótesis removibles modernas' que caen en un post genérico con CTR bajo. En el sector hay saturación de hablar de valplast antiguo pero falta análisis del DuraFlex procesado por CAD-CAM.",
+  "enfoque": "Análisis clínico-protésico de la resina DuraFlex procesada digitalmente: elasticidad controlada frente a la porosidad de resinas tradicionales, diseño de ganchos estéticos retentivos camuflados y protocolos de rebasado y pulido en laboratorio.",
+  "estado": "descartado",
+  "motivo": "Calidad insuficiente tras 3 ediciones: ['expresión prohibida: «revolucion»']"
+ },
+ {
+  "slug": "encerado-diagnostico-digital-mockup-clinico",
+  "keyword": "encerado diagnóstico digital mockup",
+  "secundarias": [
+   "diseño de sonrisa dsd laboratorio dental",
+   "férula mockup silicona laboratorio",
+   "comunicacion clinica laboratorio encerado funcional"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "planificacion-estetica",
+  "prioridad": 84,
+  "por_que": "Muchos odontólogos estéticos buscan cómo transferir con precisión el diseño digital 3D a la boca del paciente sin perder información interproximal ni oclusal durante la prueba estética preliminar.",
+  "enfoque": "Flujo de trabajo paso a paso: recepción de STL y registros fotográficos, confección del prototipo impreso, férulas de 1 a 8 piezas con silicona rosa y validación clínica con el paciente antes de tocar tejido sano.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "base-titanio-vs-aditamento-mecanizado-implantes",
+  "keyword": "bases de titanio prótesis sobre implantes",
+  "secundarias": [
+   "ti base zirconio chimenea angulada",
+   "cementado pasivo corona sobre ti-base",
+   "conexión implante base titanio precisión"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "protesis-sobre-implantes",
+  "prioridad": 83,
+  "por_que": "En implantoprótesis existe debate sobre las interfaces de titanio (Ti-Base) frente a pilares directos de zirconio por riesgo de aflojamiento o fractura del hexágono. Enfoque técnico altamente buscado por implantólogos y rehabilitadores.",
+  "enfoque": "Explicación biomecánica de por qué en Innovadental recomendamos siempre base de titanio con zirconio PRIME (Ivoclar): ajuste metal-metal con la plataforma del implante, preservación del sellado biológico y cementado extraoral libre de restos de composite en el surco.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "escaner-tactil-industrial-grandes-estructuras-implantes",
+  "keyword": "escáner táctil industrial prótesis implantes",
+  "secundarias": [
+   "ajuste pasivo estructuras implantes tolerancia",
+   "escaner optico vs escaner tactil laboratorio dental",
+   "deformacion arco completo implantes fresado"
+  ],
+  "intencion": "informativa",
+  "etapa": "consideracion",
+  "cluster": "tecnologia-precision",
+  "prioridad": 82,
+  "por_que": "El ajuste pasivo en rehabilitaciones de arcada completa (más de 4 implantes) es el mayor quebradero de cabeza para evitar fracturas de tornillos o pérdida ósea marginal. Prácticamente ningún laboratorio de Galicia comunica su control metrológico con escáner táctil.",
+  "enfoque": "Artículo técnico diferencial: cómo el escaneo táctil industrial por contacto microniza los errores angulares del escaneo óptico en arcadas completas sobre titanio y CrCo, garantizando un ajuste pasivo micrométrico verificado.",
+  "estado": "repetido",
+  "motivo": "https://innovadental.net/es/blog/escaner-tactil-industrial-ajuste-pasivo-implantes-galicia: Existe una canibalización directa de la intención de búsqueda. La URL existente ya aborda el uso del escáner táctil industrial y la metrología para lograr el ajuste pasivo en prótesis sobre implantes, cubrien"
+ },
+ {
+  "slug": "materiales-hibridos-cad-cam-enamic-lava-cera-smart",
+  "keyword": "bloques hibridos ceramica composite cad cam",
+  "secundarias": [
+   "vita enamic vs lava ultimate",
+   "cera smart gc odontologia",
+   "resinas nanoceramicas incrustaciones",
+   "fresado materiales hibridos protesis"
+  ],
+  "intencion": "comparativa",
+  "etapa": "descubrimiento",
+  "cluster": "protesis-fija-ceramica",
+  "prioridad": 81,
+  "por_que": "Las clínicas con escáner e impresoras/fresadoras dudan constantemente entre cerámica pura y matrices duales híbridas (polímeros infiltrados con cerámica); los artículos actuales son fichas técnicas de fabricantes en PDF sin comparativa clínica de desgaste frente al antagonista.",
+  "enfoque": "Comparativa biomecánica de materiales híbridos disponibles en el laboratorio (Enamic, Cera Smart, Lava Ultimate, Tetric CAD): módulo de elasticidad similar a la dentina, absorción de fuerzas de masticación en pacientes bruxómanos y su idoneidad para técnicas mínimamente invasivas.",
+  "estado": "publicado"
+ },
+ {
+  "slug": "provisionales-pmma-fresado-carga-inmediata-emergencia",
+  "keyword": "provisionales pmma carga inmediata",
+  "secundarias": [
+   "perfil de emergencia provisional implante",
+   "resina pmma fresada multicapa carga inmediata",
+   "acabado pulido provisional tejidos blandos"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "carga-inmediata",
+  "prioridad": 80,
+  "por_que": "La query 'implante dental inmediato coruña' y 'provisional carga inmediata' revelan interés en tiempos de respuesta quirúrgicos y manejo de tejidos. Los dentistas necesitan soluciones de provisionalización rígidas que modelen la encía sin romperse.",
+  "enfoque": "Protocolo de confección de provisionales en PMMA multicapa caracterizado (Anaxdent / TelioCAD): rigidez en espesores delgados, baja permeabilidad bacteriana y diseño cóncavo/convexo del perfil de emergencia para guiar el tejido conectivo.",
+  "estado": "repetido",
+  "motivo": "https://innovadental.net/es/blog/provisional-carga-inmediata-implantes: Existe canibalización directa de la intención de búsqueda con el artículo ya publicado 'Provisional carga inmediata implantes: guía para el dentista', el cual cubre el mismo tema central (provisionales para carga inmediata en cl"
+ },
+ {
+  "slug": "dispositivo-silensor-dam-apnea-ronquido-protocolo-clinico",
+  "keyword": "dispositivo silensor dam apnea",
+  "secundarias": [
+   "aparato antirronquidos silensor erkodent",
+   "ferula de avance mandibular laboratorio",
+   "registro mordida dam silensor",
+   "dispositivo intraoral apnea del sueno clinica"
+  ],
+  "intencion": "procedimiento",
+  "etapa": "consideracion",
+  "cluster": "oclusion-removible",
+  "prioridad": 80,
+  "por_que": "El tratamiento odontológico de la apnea leve/moderada y del ronquido es una de las áreas de mayor crecimiento para clínicas en España; las búsquedas se centran en el ajuste de conectores y la mordida en protrusión, con escasa información sobre la fabricación técnica del Silensor.",
+  "enfoque": "Guía práctica de prescripción del DAM Silensor para la clínica: registro del avance mandibular con galga de George, selección de calibres de bielas propulsoras y fabricación bicapa termoformada para evitar movilidades dentarias.",
+  "estado": "publicado"
+ }
 ]

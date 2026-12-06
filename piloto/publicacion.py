@@ -71,6 +71,9 @@ def siguiente_tema():
     pend = [t for t in temas if t["estado"] == "pendiente"]
     if not pend:
         return None, temas
+    manual = [t for t in pend if t.get("manual")]  # temas pedidos por el dueño: van primero, en orden
+    if manual:
+        return manual[0], temas
     # 80 % explota la mejor prioridad, 20 % explora otro tema de la cola para no sesgar el aprendizaje
     tema = pend[0] if random.random() < 0.8 or len(pend) < 3 else random.choice(pend[1:min(len(pend), 8)])
     return tema, temas
@@ -87,7 +90,7 @@ def publicar_uno(intentos=2, borrador=False):
         if not tema:
             registrar("sin_temas")
             return None
-        conflicto, motivo = redaccion.canibaliza(tema, ex)
+        conflicto, motivo = (False, "") if tema.get("manual") else redaccion.canibaliza(tema, ex)
         if conflicto:  # no se escribe sobre lo que ya existe; no cuenta como fallo
             tema["estado"], tema["motivo"] = "repetido", motivo[:300]
             guardar("temas.json", temas)
