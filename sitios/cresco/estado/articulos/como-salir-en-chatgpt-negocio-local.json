@@ -1,0 +1,264 @@
+{
+  "articulo": {
+    "titulo": "Cómo salir en ChatGPT con tu negocio local: guía práctica de GEO",
+    "titulo_seo": "Cómo salir en ChatGPT con tu negocio local: guía GEO",
+    "meta_description": "Descubre cómo salir en ChatGPT con tu negocio local gracias a los datos estructurados, Bing Places y consistencia NAP para que la IA te recomiende.",
+    "resumen": "Aprende qué señales técnicas y de contenido revisan ChatGPT, Perplexity y Gemini para recomendar un negocio local y cómo preparar tu web sin tecnicismos.",
+    "bloques": [
+      {
+        "tipo": "p",
+        "texto": "<strong>Para entender cómo salir en ChatGPT con tu negocio local (y en motores como Perplexity o Gemini), la base técnica consiste en que las inteligencias artificiales puedan verificar que tu empresa es una entidad real, activa y con ubicación física comprobada.</strong> Esto se consigue mediante datos estructurados Schema LocalBusiness en formato JSON-LD, una rigurosa consistencia de nombre, dirección y teléfono (NAP) en la web y directorios oficiales, y textos directos que respondan a las consultas concretas de tus clientes."
+      },
+      {
+        "tipo": "p",
+        "texto": "Un ejemplo habitual: martes, 22:47. Una persona con dolor lumbar no abre el buscador para navegar entre diez resultados cargados de anuncios. Abre ChatGPT o la aplicación de Perplexity en el móvil y escribe: «Recomiéndame una clínica de fisioterapia en A Coruña que trate hernias discales, tenga buenas opiniones y abra por las tardes». En tres segundos, la herramienta redacta un párrafo con dos nombres concretos, explica el motivo de su elección y facilita el enlace a sus webs."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si tu clínica no aparece entre esas dos recomendaciones, para ese paciente no existes."
+      },
+      {
+        "tipo": "p",
+        "texto": "Esta forma de buscar se conoce como GEO (<em>Generative Engine Optimization</em> u optimización para motores generativos). No sustituye al SEO local de toda la vida; se apoya en él. Si comprendes cómo recopilan información estos sistemas, puedes colocar tu empresa en su radar sin depender de fórmulas milagrosas ni presupuestos desproporcionados."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Qué necesita tu negocio local para salir en ChatGPT y Perplexity"
+      },
+      {
+        "tipo": "p",
+        "texto": "Los modelos de lenguaje no tienen preferencias personales ni adivinan la calidad de un taller mecánico o un restaurante. Cuando alguien introduce una consulta con intención local y comercial, el sistema activa una búsqueda web en tiempo real para localizar candidatos fiables."
+      },
+      {
+        "tipo": "p",
+        "texto": "Aunque comparten criterios generales, cada herramienta consulta fuentes con prioridades distintas:"
+      },
+      {
+        "tipo": "ul",
+        "texto": "ChatGPT: Utiliza su rastreador OAI-SearchBot y se apoya en el índice de Bing y directorios abiertos para contrastar que el negocio existe y mantiene datos vigentes.\nPerplexity: Rastrea con PerplexityBot y prioriza la frescura informativa, menciones en medios locales o guías de la zona, y páginas web que resuelven dudas directas.\nGemini: Forma parte del ecosistema de Google, por lo que consulta de forma prioritaria las fichas de Google Business Profile, las reseñas en Google Maps y los datos estructurados indexados por Googlebot."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si un modelo detecta discrepancias entre lo que dice tu web y lo que figura en los mapas, o si no logra interpretar tus servicios en el código, simplemente elegirá a otro. El algoritmo busca reducir el riesgo de inventar datos o recomendar un negocio cerrado."
+      },
+      {
+        "tipo": "h2",
+        "texto": "El humo del posicionamiento garantizado en inteligencia artificial"
+      },
+      {
+        "tipo": "p",
+        "texto": "Con la popularidad de estas herramientas han aparecido ofertas de agencias que prometen posicionar en exclusiva dentro de ChatGPT por tarifas de miles de euros al mes. Conviene hablar con claridad: nadie tiene una línea directa con OpenAI ni acuerdos bajo la mesa para manipular las respuestas de forma artificial."
+      },
+      {
+        "tipo": "p",
+        "texto": "A nuestro juicio, la inmensa mayoría de lo que hace que una IA recomiende tu negocio coincide con las buenas prácticas de desarrollo web e indexación técnica. Se trata de estructurar tu código, tus fichas públicas y tus textos para que cualquier máquina entienda quién eres y dónde operas. Pagar una fortuna por supuestos trucos secretos suele ser tirar el dinero cuando el trabajo real consiste en sanear la base técnica."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Tener solo redes sociales o ficha en Google Maps no basta para las IA"
+      },
+      {
+        "tipo": "p",
+        "texto": "Muchos autónomos y dueños de pequeños comercios se preguntan si basta con mantener un perfil de Instagram activo o una ficha en Google Maps. Ya explicamos en detalle si <a href=\"https://cresco.es/blog/necesito-pagina-web-si-tengo-instagram\">necesitas página web si tienes Instagram para tu negocio</a>, y frente a los modelos generativos la respuesta es todavía más clara: depender únicamente de redes sociales te deja fuera de la inmensa mayoría de citaciones."
+      },
+      {
+        "tipo": "p",
+        "texto": "Las redes sociales son entornos cerrados cuyo contenido efímero los rastreadores difícilmente pueden procesar de forma exhaustiva. Y aunque la ficha de Google Maps es necesaria para Gemini, resulta insuficiente para ChatGPT o Perplexity si no existe un sitio web corporativo de respaldo que confirme los datos y amplíe la información."
+      },
+      {
+        "tipo": "p",
+        "texto": "Tu página web es la fuente oficial donde tú defines quién eres, qué servicios ofreces, qué precios orientativos manejas y en qué zona trabajas."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Consistencia NAP: la regla que los rastreadores no perdonan"
+      },
+      {
+        "tipo": "p",
+        "texto": "El término NAP reúne las siglas de <em>Name, Address, Phone</em> (Nombre, Dirección y Teléfono). Para cualquier algoritmo, estos tres datos representan el ancla que une tu presencia física con el mundo digital."
+      },
+      {
+        "tipo": "p",
+        "texto": "Un error clásico en pequeñas empresas es la disparidad de datos acumulada con los años. Si en la web figuras como «Fisioterapia y Osteopatía García», en Google Maps como «García Fisios», en Bing Places conservas un teléfono fijo antiguo y en un directorio local tu dirección tiene el término «Calle» abreviado de forma extraña, se produce un conflicto de entidad."
+      },
+      {
+        "tipo": "p",
+        "texto": "Ante la menor duda sobre si el local sigue abierto o si el teléfono está operativo, el modelo opta por recomendar al competidor de la acera de enfrente cuyos datos coinciden en todos los registros. Si detectas incoherencias en tus perfiles, te aconsejamos consultar nuestra guía sobre <a href=\"https://cresco.es/blog/por-que-mi-negocio-no-aparece-en-google-maps\">por qué mi negocio no aparece en Google Maps y cómo solucionarlo</a> para sanear esa base."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Schema LocalBusiness en JSON-LD: la ficha técnica que lee la IA"
+      },
+      {
+        "tipo": "p",
+        "texto": "Mientras las personas ven colores, fotos del equipo y tipografías en tu web, los robots de los modelos procesan código fuente. Para estructurar esa información de manera inequívoca existe el estándar de <a href=\"https://schema.org/LocalBusiness\">Schema.org para LocalBusiness</a>, que se inserta mediante un bloque JSON-LD en la cabecera de la página siguiendo las directrices de <a href=\"https://developers.google.com/search/docs/appearance/structured-data/local-business\">datos estructurados locales de Google</a>."
+      },
+      {
+        "tipo": "p",
+        "texto": "Dentro de este marcado estructurado, hay tres propiedades especialmente útiles para la indexación generativa:"
+      },
+      {
+        "tipo": "ul",
+        "texto": "areaServed: Delimita el municipio, provincia o códigos postales concretos donde prestas tus servicios, impidiendo que la IA te recomiende fuera de tu zona de trabajo.\nknowsAbout: Especifica tus especialidades técnicas (por ejemplo, reparación de cajas de cambio, ortodoncia invisible o fisioterapia deportiva) para que el modelo identifique con precisión en qué materias eres experto.\nsameAs: Enlaza tus perfiles oficiales externos (Google Maps, Bing Places, directorios de colegios profesionales y redes sociales), demostrando al modelo que todos esos perfiles pertenecen a la misma empresa."
+      },
+      {
+        "tipo": "tabla",
+        "texto": "Elemento en tu web | Lo que ve una persona | Lo que extrae la IA en JSON-LD\nHorario de apertura | Frase en el pie: «Lunes a viernes en horario comercial» | Propiedad openingHoursSpecification con días de la semana y franjas\nUbicación física | Mapa incrustado en la página de contacto | Coordenadas exactas en geo:latitude y geo:longitude\nEspecialidad del negocio | Fotografías y nombres de tratamientos o servicios | Términos normalizados en la propiedad knowsAbout\nIdentidad de la empresa | Logotipo en la cabecera | Propiedad @id conectada mediante sameAs a perfiles oficiales"
+      },
+      {
+        "tipo": "p",
+        "texto": "Si una web utiliza plantillas sobrecargadas o maquetadores pesados que no generan este marcado de forma limpia, OAI-SearchBot o PerplexityBot tendrán dificultades para interpretar a qué te dedicas con certeza algorítmica."
+      },
+      {
+        "tipo": "p",
+        "texto": "El estándar de rastreadores para motores generativos evoluciona con rapidez según las plataformas actualizan sus acuerdos de indexación y directivas de robots.txt. Según la <a href=\"https://platform.openai.com/docs/bots\">documentación oficial de rastreadores de OpenAI</a>, bloquear OAI-SearchBot en tu archivo robots.txt retira tu web de las respuestas de búsqueda de ChatGPT. Por eso conviene revisar que cortafuegos o complementos de seguridad no impidan su acceso por error."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Redacción directa: escribe para responder antes de adornar"
+      },
+      {
+        "tipo": "p",
+        "texto": "Muchas páginas corporativas abusan de frases hechas como «somos un equipo multidisciplinar apasionado por la excelencia». Para un modelo de lenguaje, esa frase contiene cero información útil. Las herramientas generativas premian el formato de respuesta directa."
+      },
+      {
+        "tipo": "p",
+        "texto": "El método de respuesta directa consiste en resolver la duda principal del cliente en las dos primeras líneas de cada página o sección, pasando después a los detalles y condiciones. Si tienes un taller mecánico, tu texto debe comenzar explicando: «Realizamos diagnosis electrónica y cambio de embrague en A Coruña con presupuesto cerrado previo y coche de sustitución». Es concreto, responde a la intención de búsqueda y facilita que la IA lo sintetice en su respuesta."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Reseñas con detalle y presencia en Bing Places"
+      },
+      {
+        "tipo": "p",
+        "texto": "Cuando dos negocios locales disponen de una web técnicamente correcta, las opiniones de los clientes inclinan la balanza. Las inteligencias artificiales no se limitan a contar estrellas; analizan el texto de las valoraciones para evaluar la experiencia de los clientes."
+      },
+      {
+        "tipo": "p",
+        "texto": "Un comentario que dice «me atendieron de urgencia un sábado por la mañana con una fuga de agua y lo solucionaron en una hora» aporta un contexto determinante sobre disponibilidad que una simple puntuación sin texto no puede ofrecer. Te explicamos el proceso para solicitarlas en nuestra guía sobre <a href=\"https://cresco.es/blog/como-conseguir-resenas-en-google-negocio-local\">cómo conseguir reseñas en Google para tu negocio local</a>."
+      },
+      {
+        "tipo": "p",
+        "texto": "En paralelo, conviene prestar atención al buscador de Microsoft. Al estar ChatGPT estrechamente vinculado al índice de Bing para consultas web, dar de alta y verificar tu negocio en Bing Places for Business es una acción gratuita que puedes realizar hoy mismo importando los datos de Google Business Profile. Algo similar ocurre con Apple Business Connect para usuarios que realizan consultas desde el ecosistema iOS."
+      },
+      {
+        "tipo": "p",
+        "texto": "Conviene tener presente que la velocidad de indexación y la adopción de cambios en las respuestas de ChatGPT depende de los ciclos de rastreo de Bing y de OpenAI, ajenos al control directo del negocio. Corregir una dirección o publicar un nuevo marcado estructurado no altera las respuestas de la IA al instante; el sistema necesita que sus rastreadores vuelvan a procesar la página y actualicen sus índices."
+      },
+      {
+        "tipo": "h2",
+        "texto": "De la recomendación en ChatGPT al contacto directo"
+      },
+      {
+        "tipo": "p",
+        "texto": "Conseguir que ChatGPT o Perplexity mencionen tu negocio solo abre la puerta. Si el cliente pulsa en el enlace de la recomendación y llega a una página lenta, desordenada o sin vías claras de comunicación, volverá atrás y consultará a la siguiente opción."
+      },
+      {
+        "tipo": "p",
+        "texto": "En un negocio local, cada visita debe llevar a una acción inmediata. Contar con un <a href=\"https://cresco.es/blog/boton-whatsapp-pagina-web-negocio-local\">botón de WhatsApp en la página web</a>, teléfono accesible en cabecera y una lista clara de servicios con precios orientativos es lo que convierte una recomendación generativa en una consulta en tu agenda."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Una web profesional optimizada para Google y ChatGPT por 69,90 € al mes"
+      },
+      {
+        "tipo": "p",
+        "texto": "Mantener una web al día, revisar los datos estructurados en JSON-LD, vigilar que el archivo robots.txt no bloquee por error a OAI-SearchBot o PerplexityBot y redactar respuestas directas requiere constancia técnica. La jornada de cualquier autónomo o dueño de un negocio local debe centrarse en sus clientes, no en pelearse con etiquetas informáticas."
+      },
+      {
+        "tipo": "p",
+        "texto": "En Cresco resolvemos esto con nuestro Plan Cresco Web por 69,90 €/mes + IVA, sin permanencia: puedes cancelar al final del mes en curso y el dominio se transfiere a tu nombre si decides marcharte. Incluye diseño a medida adaptado a móvil, textos profesionales, dominio, hosting y certificado SSL, ficha de Google Business optimizada, cambios de contenido cada mes, informe mensual de visitas y contactos, y soporte por WhatsApp y email."
+      },
+      {
+        "tipo": "p",
+        "texto": "Trabajamos con agentes de inteligencia artificial supervisados por nuestro equipo: un agente SEO que optimiza tu visibilidad en Google, un agente GEO que mantiene los datos estructurados y las respuestas claras para ChatGPT, Gemini y Perplexity, y un agente CRO para el orden de contenidos y llamadas a la acción. Si quieres comprobarlo en tu caso, preparamos la portada gratis en 72 horas para que veas el resultado antes de pagar nada."
+      },
+      {
+        "tipo": "p",
+        "texto": "También puedes comprobar cómo está tu empresa hoy mismo solicitando nuestro <a href=\"https://cresco.es/diagnostico.html\">diagnóstico gratuito de presencia online</a> para conocer tu puntuación frente a la competencia en Google Maps."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Es necesario pagar una suscripción a OpenAI o crear un GPT para salir en las respuestas?",
+        "a": "No. ChatGPT no cobra a los negocios locales por aparecer en sus respuestas ni ofrece opciones de patrocinio comercial para destacar comercios locales. Cuando una persona busca un servicio en su ciudad, el motor rastrea la web abierta con OAI-SearchBot o consulta el índice de Bing en tiempo real. Un GPT personalizado solo es visible para quien entra expresamente a usar ese asistente dentro de la plataforma de OpenAI, no para el público general que consulta en el chat habitual."
+      },
+      {
+        "q": "¿Aparecer en ChatGPT sustituye al posicionamiento local tradicional de Google?",
+        "a": "No lo sustituye, sino que se construye sobre él. Los modelos generativos contrastan los datos en fuentes consolidadas en internet como Google Business Profile, registros oficiales y páginas web con datos estructurados. Sin una base técnica correcta en buscadores convencionales, es improbable que una IA considere a un negocio como una recomendación fiable."
+      }
+    ],
+    "tags": [
+      "SEO Local",
+      "GEO",
+      "ChatGPT para empresas",
+      "Diseño web"
+    ],
+    "foto": "innovadental.jpg",
+    "alt_foto": "Estructura web optimizada para motores de inteligencia artificial y búsqueda local en España"
+  },
+  "brief": {
+    "intencion": "Informativa e instructiva transaccional: dueños de negocios locales en España que descubren que sus clientes potenciales ya le preguntan a ChatGPT o Perplexity en lugar de hacer la búsqueda clásica en Google, y necesitan entender cómo funciona el GEO (Generative Engine Optimization) paso a paso sin humo técnico ni costes desorbitados.",
+    "respuesta_directa": "Para que ChatGPT, Perplexity o Gemini recomienden tu negocio local, las inteligencias artificiales necesitan validar que eres una entidad real, fiable y con ubicación contrastada. Esto se consigue con una web estructurada en JSON-LD (Schema LocalBusiness), una rigurosa consistencia de datos NAP (Nombre, Dirección, Teléfono) sincronizada en directorios de autoridad (Google Business Profile, Bing Places, Apple Maps) y contenido en lenguaje natural directo que responda exactamente a las dudas de tus clientes.",
+    "que_cubren_los_top": [
+      "Diferencia entre SEO tradicional (posiciones en lista de enlaces) y GEO (mención y citación en respuestas generativas de IA).",
+      "Rastreadores y bots que no deben estar bloqueados en robots.txt (OAI-SearchBot para ChatGPT, PerplexityBot para Perplexity, Googlebot para Gemini).",
+      "La importancia del índice de Bing y Bing Places para las búsquedas locales en ChatGPT.",
+      "El papel crítico de las reseñas de Google y plataformas sectoriales como prueba social para que la IA elija recomendar un negocio.",
+      "Estructura básica de contenido 'Answer-first' (la respuesta concisa en las dos primeras frases antes de desarrollar el tema)."
+    ],
+    "huecos": [
+      "Nadie explica con claridad que tener solo redes sociales o una web básica sin datos estructurados te deja fuera del 95% de citaciones de IA, porque los LLMs necesitan entidades conectadas (knowsAbout, areaServed, sameAs).",
+      "Falta de advertencia pragmática sobre el 'humo' del mercado: agencias que cobran miles de euros vendiendo 'posicionamiento exclusivo en ChatGPT' cuando el 80% depende de una base técnica bien hecha y sincronizada.",
+      "No concretan cómo un pequeño negocio o autónomo (un fisio, taller o clínica) puede mantener al día estas señales de IA sin dedicar horas cada semana ni contratar un consultor sénior.",
+      "Desconexión entre el rastreo de IA y la conversión: de nada sirve que ChatGPT te mencione si tu web no tiene contacto inmediato (WhatsApp directo, reserva local clara y precios transparentes)."
+    ],
+    "preguntas_reales": [
+      "¿Por qué ChatGPT recomienda a mi competidor de al lado y a mí no me menciona?",
+      "¿Es necesario pagar una suscripción especial a OpenAI o crear un GPT para aparecer en las respuestas?",
+      "¿Qué diferencia hay entre lo que busca Gemini y lo que consulta Perplexity para un negocio local?",
+      "¿Qué pasa si tengo bloqueado el robots.txt o si mi web está hecha con plantillas pesadas que no cargan datos estructurados?",
+      "¿Puedo salir en las respuestas de ChatGPT si solo tengo ficha de Google Maps o Instagram y no tengo página web propia?"
+    ],
+    "estructura": [
+      "¿Por qué tus clientes ya no buscan en Google y le preguntan directamente a ChatGPT?",
+      "Cómo deciden ChatGPT, Gemini y Perplexity a qué fontanero, dentista o taller recomendar",
+      "El pilar técnico invisible: consistencia NAP y por qué un dato descuadrado confunde a la IA",
+      "Schema LocalBusiness en JSON-LD: la ficha técnica que los robots de IA leen en milisegundos",
+      "Contenido 'Answer-first': cómo redactar los servicios de tu web para ser la respuesta elegida",
+      "El papel de Bing Places, Google Business Profile y las reseñas para generar confianza algorítmica",
+      "Cómo automatizar el SEO y GEO de tu negocio por 69,90 €/mes sin volverte técnico ni perder horas"
+    ],
+    "palabras_objetivo": 1850,
+    "entidades": [
+      "GEO (Generative Engine Optimization)",
+      "LocalBusiness Schema",
+      "JSON-LD",
+      "Consistencia NAP (Name, Address, Phone)",
+      "OAI-SearchBot",
+      "PerplexityBot",
+      "Bing Places for Business",
+      "Google Business Profile",
+      "Apple Business Connect",
+      "sameAs",
+      "areaServed",
+      "knowsAbout",
+      "E-E-A-T (Experiencia, Conocimiento, Autoridad, Confianza)"
+    ],
+    "fuentes_verificadas": [
+      {
+        "url": "https://contenidon.com/como-aparecer-en-chatgpt/",
+        "dato": "OpenAI anunció que ChatGPT cuenta con más de 900 millones de usuarios semanales y utiliza OAI-SearchBot junto con el índice de Bing y directorios cruzados para responder consultas comerciales locales."
+      },
+      {
+        "url": "https://hubspot.es/recursos/marketing/guia-aeo-chatgpt-gemini-perplexity",
+        "dato": "El 80% de la optimización generativa es compartida (entidad, Schema, NAP), pero cada motor prioriza fuentes concretas: Gemini se apoya fuertemente en Google Business y Maps, Perplexity en frescura y citas web actualizadas, y ChatGPT en validación de entidades e indexación de Bing."
+      },
+      {
+        "url": "https://wxperts.co/localbusiness-schema-markup-geo-aeo-local-seo/",
+        "dato": "El marcado estructurado LocalBusiness en formato JSON-LD permite a los motores generativos mapear coordenadas geográficas, horarios y catálogo de servicios sin margen de error algorítmico."
+      }
+    ]
+  },
+  "html": "<p><strong>Para entender cómo salir en ChatGPT con tu negocio local (y en motores como Perplexity o Gemini), la base técnica consiste en que las inteligencias artificiales puedan verificar que tu empresa es una entidad real, activa y con ubicación física comprobada.</strong> Esto se consigue mediante datos estructurados Schema LocalBusiness en formato JSON-LD, una rigurosa consistencia de nombre, dirección y teléfono (NAP) en la web y directorios oficiales, y textos directos que respondan a las consultas concretas de tus clientes.</p>\n<p>Un ejemplo habitual: martes, 22:47. Una persona con dolor lumbar no abre el buscador para navegar entre diez resultados cargados de anuncios. Abre ChatGPT o la aplicación de Perplexity en el móvil y escribe: «Recomiéndame una clínica de fisioterapia en A Coruña que trate hernias discales, tenga buenas opiniones y abra por las tardes». En tres segundos, la herramienta redacta un párrafo con dos nombres concretos, explica el motivo de su elección y facilita el enlace a sus webs.</p>\n<p>Si tu clínica no aparece entre esas dos recomendaciones, para ese paciente no existes.</p>\n<p>Esta forma de buscar se conoce como GEO (<em>Generative Engine Optimization</em> u optimización para motores generativos). No sustituye al SEO local de toda la vida; se apoya en él. Si comprendes cómo recopilan información estos sistemas, puedes colocar tu empresa en su radar sin depender de fórmulas milagrosas ni presupuestos desproporcionados.</p>\n<h2>Qué necesita tu negocio local para salir en ChatGPT y Perplexity</h2>\n<p>Los modelos de lenguaje no tienen preferencias personales ni adivinan la calidad de un taller mecánico o un restaurante. Cuando alguien introduce una consulta con intención local y comercial, el sistema activa una búsqueda web en tiempo real para localizar candidatos fiables.</p>\n<p>Aunque comparten criterios generales, cada herramienta consulta fuentes con prioridades distintas:</p>\n<ul><li>ChatGPT: Utiliza su rastreador OAI-SearchBot y se apoya en el índice de Bing y directorios abiertos para contrastar que el negocio existe y mantiene datos vigentes.</li><li>Perplexity: Rastrea con PerplexityBot y prioriza la frescura informativa, menciones en medios locales o guías de la zona, y páginas web que resuelven dudas directas.</li><li>Gemini: Forma parte del ecosistema de Google, por lo que consulta de forma prioritaria las fichas de Google Business Profile, las reseñas en Google Maps y los datos estructurados indexados por Googlebot.</li></ul>\n<p>Si un modelo detecta discrepancias entre lo que dice tu web y lo que figura en los mapas, o si no logra interpretar tus servicios en el código, simplemente elegirá a otro. El algoritmo busca reducir el riesgo de inventar datos o recomendar un negocio cerrado.</p>\n<h2>El humo del posicionamiento garantizado en inteligencia artificial</h2>\n<p>Con la popularidad de estas herramientas han aparecido ofertas de agencias que prometen posicionar en exclusiva dentro de ChatGPT por tarifas de miles de euros al mes. Conviene hablar con claridad: nadie tiene una línea directa con OpenAI ni acuerdos bajo la mesa para manipular las respuestas de forma artificial.</p>\n<p>A nuestro juicio, la inmensa mayoría de lo que hace que una IA recomiende tu negocio coincide con las buenas prácticas de desarrollo web e indexación técnica. Se trata de estructurar tu código, tus fichas públicas y tus textos para que cualquier máquina entienda quién eres y dónde operas. Pagar una fortuna por supuestos trucos secretos suele ser tirar el dinero cuando el trabajo real consiste en sanear la base técnica.</p>\n<h2>Tener solo redes sociales o ficha en Google Maps no basta para las IA</h2>\n<p>Muchos autónomos y dueños de pequeños comercios se preguntan si basta con mantener un perfil de Instagram activo o una ficha en Google Maps. Ya explicamos en detalle si <a href=\"https://cresco.es/blog/necesito-pagina-web-si-tengo-instagram\">necesitas página web si tienes Instagram para tu negocio</a>, y frente a los modelos generativos la respuesta es todavía más clara: depender únicamente de redes sociales te deja fuera de la inmensa mayoría de citaciones.</p>\n<p>Las redes sociales son entornos cerrados cuyo contenido efímero los rastreadores difícilmente pueden procesar de forma exhaustiva. Y aunque la ficha de Google Maps es necesaria para Gemini, resulta insuficiente para ChatGPT o Perplexity si no existe un sitio web corporativo de respaldo que confirme los datos y amplíe la información.</p>\n<p>Tu página web es la fuente oficial donde tú defines quién eres, qué servicios ofreces, qué precios orientativos manejas y en qué zona trabajas.</p>\n<h2>Consistencia NAP: la regla que los rastreadores no perdonan</h2>\n<p>El término NAP reúne las siglas de <em>Name, Address, Phone</em> (Nombre, Dirección y Teléfono). Para cualquier algoritmo, estos tres datos representan el ancla que une tu presencia física con el mundo digital.</p>\n<p>Un error clásico en pequeñas empresas es la disparidad de datos acumulada con los años. Si en la web figuras como «Fisioterapia y Osteopatía García», en Google Maps como «García Fisios», en Bing Places conservas un teléfono fijo antiguo y en un directorio local tu dirección tiene el término «Calle» abreviado de forma extraña, se produce un conflicto de entidad.</p>\n<p>Ante la menor duda sobre si el local sigue abierto o si el teléfono está operativo, el modelo opta por recomendar al competidor de la acera de enfrente cuyos datos coinciden en todos los registros. Si detectas incoherencias en tus perfiles, te aconsejamos consultar nuestra guía sobre <a href=\"https://cresco.es/blog/por-que-mi-negocio-no-aparece-en-google-maps\">por qué mi negocio no aparece en Google Maps y cómo solucionarlo</a> para sanear esa base.</p>\n<h2>Schema LocalBusiness en JSON-LD: la ficha técnica que lee la IA</h2>\n<p>Mientras las personas ven colores, fotos del equipo y tipografías en tu web, los robots de los modelos procesan código fuente. Para estructurar esa información de manera inequívoca existe el estándar de <a href=\"https://schema.org/LocalBusiness\" target=\"_blank\" rel=\"noopener\">Schema.org para LocalBusiness</a>, que se inserta mediante un bloque JSON-LD en la cabecera de la página siguiendo las directrices de <a href=\"https://developers.google.com/search/docs/appearance/structured-data/local-business\" target=\"_blank\" rel=\"noopener\">datos estructurados locales de Google</a>.</p>\n<p>Dentro de este marcado estructurado, hay tres propiedades especialmente útiles para la indexación generativa:</p>\n<ul><li>areaServed: Delimita el municipio, provincia o códigos postales concretos donde prestas tus servicios, impidiendo que la IA te recomiende fuera de tu zona de trabajo.</li><li>knowsAbout: Especifica tus especialidades técnicas (por ejemplo, reparación de cajas de cambio, ortodoncia invisible o fisioterapia deportiva) para que el modelo identifique con precisión en qué materias eres experto.</li><li>sameAs: Enlaza tus perfiles oficiales externos (Google Maps, Bing Places, directorios de colegios profesionales y redes sociales), demostrando al modelo que todos esos perfiles pertenecen a la misma empresa.</li></ul>\n<div style=\"overflow-x:auto\"><table><thead><tr><th>Elemento en tu web</th><th>Lo que ve una persona</th><th>Lo que extrae la IA en JSON-LD</th></tr></thead><tbody><tr><td>Horario de apertura</td><td>Frase en el pie: «Lunes a viernes en horario comercial»</td><td>Propiedad openingHoursSpecification con días de la semana y franjas</td></tr><tr><td>Ubicación física</td><td>Mapa incrustado en la página de contacto</td><td>Coordenadas exactas en geo:latitude y geo:longitude</td></tr><tr><td>Especialidad del negocio</td><td>Fotografías y nombres de tratamientos o servicios</td><td>Términos normalizados en la propiedad knowsAbout</td></tr><tr><td>Identidad de la empresa</td><td>Logotipo en la cabecera</td><td>Propiedad @id conectada mediante sameAs a perfiles oficiales</td></tr></tbody></table></div>\n<p>Si una web utiliza plantillas sobrecargadas o maquetadores pesados que no generan este marcado de forma limpia, OAI-SearchBot o PerplexityBot tendrán dificultades para interpretar a qué te dedicas con certeza algorítmica.</p>\n<p>El estándar de rastreadores para motores generativos evoluciona con rapidez según las plataformas actualizan sus acuerdos de indexación y directivas de robots.txt. Según la <a href=\"https://platform.openai.com/docs/bots\" target=\"_blank\" rel=\"noopener\">documentación oficial de rastreadores de OpenAI</a>, bloquear OAI-SearchBot en tu archivo robots.txt retira tu web de las respuestas de búsqueda de ChatGPT. Por eso conviene revisar que cortafuegos o complementos de seguridad no impidan su acceso por error.</p>\n<h2>Redacción directa: escribe para responder antes de adornar</h2>\n<p>Muchas páginas corporativas abusan de frases hechas como «somos un equipo multidisciplinar apasionado por la excelencia». Para un modelo de lenguaje, esa frase contiene cero información útil. Las herramientas generativas premian el formato de respuesta directa.</p>\n<p>El método de respuesta directa consiste en resolver la duda principal del cliente en las dos primeras líneas de cada página o sección, pasando después a los detalles y condiciones. Si tienes un taller mecánico, tu texto debe comenzar explicando: «Realizamos diagnosis electrónica y cambio de embrague en A Coruña con presupuesto cerrado previo y coche de sustitución». Es concreto, responde a la intención de búsqueda y facilita que la IA lo sintetice en su respuesta.</p>\n<h2>Reseñas con detalle y presencia en Bing Places</h2>\n<p>Cuando dos negocios locales disponen de una web técnicamente correcta, las opiniones de los clientes inclinan la balanza. Las inteligencias artificiales no se limitan a contar estrellas; analizan el texto de las valoraciones para evaluar la experiencia de los clientes.</p>\n<p>Un comentario que dice «me atendieron de urgencia un sábado por la mañana con una fuga de agua y lo solucionaron en una hora» aporta un contexto determinante sobre disponibilidad que una simple puntuación sin texto no puede ofrecer. Te explicamos el proceso para solicitarlas en nuestra guía sobre <a href=\"https://cresco.es/blog/como-conseguir-resenas-en-google-negocio-local\">cómo conseguir reseñas en Google para tu negocio local</a>.</p>\n<p>En paralelo, conviene prestar atención al buscador de Microsoft. Al estar ChatGPT estrechamente vinculado al índice de Bing para consultas web, dar de alta y verificar tu negocio en Bing Places for Business es una acción gratuita que puedes realizar hoy mismo importando los datos de Google Business Profile. Algo similar ocurre con Apple Business Connect para usuarios que realizan consultas desde el ecosistema iOS.</p>\n<p>Conviene tener presente que la velocidad de indexación y la adopción de cambios en las respuestas de ChatGPT depende de los ciclos de rastreo de Bing y de OpenAI, ajenos al control directo del negocio. Corregir una dirección o publicar un nuevo marcado estructurado no altera las respuestas de la IA al instante; el sistema necesita que sus rastreadores vuelvan a procesar la página y actualicen sus índices.</p>\n<h2>De la recomendación en ChatGPT al contacto directo</h2>\n<p>Conseguir que ChatGPT o Perplexity mencionen tu negocio solo abre la puerta. Si el cliente pulsa en el enlace de la recomendación y llega a una página lenta, desordenada o sin vías claras de comunicación, volverá atrás y consultará a la siguiente opción.</p>\n<p>En un negocio local, cada visita debe llevar a una acción inmediata. Contar con un <a href=\"https://cresco.es/blog/boton-whatsapp-pagina-web-negocio-local\">botón de WhatsApp en la página web</a>, teléfono accesible en cabecera y una lista clara de servicios con precios orientativos es lo que convierte una recomendación generativa en una consulta en tu agenda.</p>\n<h2>Una web profesional optimizada para Google y ChatGPT por 69,90 € al mes</h2>\n<p>Mantener una web al día, revisar los datos estructurados en JSON-LD, vigilar que el archivo robots.txt no bloquee por error a OAI-SearchBot o PerplexityBot y redactar respuestas directas requiere constancia técnica. La jornada de cualquier autónomo o dueño de un negocio local debe centrarse en sus clientes, no en pelearse con etiquetas informáticas.</p>\n<p>En Cresco resolvemos esto con nuestro Plan Cresco Web por 69,90 €/mes + IVA, sin permanencia: puedes cancelar al final del mes en curso y el dominio se transfiere a tu nombre si decides marcharte. Incluye diseño a medida adaptado a móvil, textos profesionales, dominio, hosting y certificado SSL, ficha de Google Business optimizada, cambios de contenido cada mes, informe mensual de visitas y contactos, y soporte por WhatsApp y email.</p>\n<p>Trabajamos con agentes de inteligencia artificial supervisados por nuestro equipo: un agente SEO que optimiza tu visibilidad en Google, un agente GEO que mantiene los datos estructurados y las respuestas claras para ChatGPT, Gemini y Perplexity, y un agente CRO para el orden de contenidos y llamadas a la acción. Si quieres comprobarlo en tu caso, preparamos la portada gratis en 72 horas para que veas el resultado antes de pagar nada.</p>\n<p>También puedes comprobar cómo está tu empresa hoy mismo solicitando nuestro <a href=\"https://cresco.es/diagnostico.html\">diagnóstico gratuito de presencia online</a> para conocer tu puntuación frente a la competencia en Google Maps.</p>\n<h2>Preguntas frecuentes</h2>\n<h3>¿Es necesario pagar una suscripción a OpenAI o crear un GPT para salir en las respuestas?</h3><p>No. ChatGPT no cobra a los negocios locales por aparecer en sus respuestas ni ofrece opciones de patrocinio comercial para destacar comercios locales. Cuando una persona busca un servicio en su ciudad, el motor rastrea la web abierta con OAI-SearchBot o consulta el índice de Bing en tiempo real. Un GPT personalizado solo es visible para quien entra expresamente a usar ese asistente dentro de la plataforma de OpenAI, no para el público general que consulta en el chat habitual.</p>\n<h3>¿Aparecer en ChatGPT sustituye al posicionamiento local tradicional de Google?</h3><p>No lo sustituye, sino que se construye sobre él. Los modelos generativos contrastan los datos en fuentes consolidadas en internet como Google Business Profile, registros oficiales y páginas web con datos estructurados. Sin una base técnica correcta en buscadores convencionales, es improbable que una IA considere a un negocio como una recomendación fiable.</p>"
+}
