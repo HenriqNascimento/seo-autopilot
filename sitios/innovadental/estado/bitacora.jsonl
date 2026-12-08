@@ -126,3 +126,7 @@
 {"t": "2026-12-06T03:05:14", "sitio": "innovadental", "evento": "coste", "usd": 0.1288, "modelo": "gemini-3.8-flash", "entrada": 14427, "salida": 31469, "busquedas": 0}
 {"t": "2026-12-06T15:23:32", "sitio": "innovadental", "evento": "aprendizaje", "clusters": 8, "hipotesis": 0, "frecuencia_recomendada": 3}
 {"t": "2026-12-06T15:23:32", "sitio": "innovadental", "evento": "coste", "usd": 0.0082, "modelo": "gemini-3.8-flash", "entrada": 7760, "salida": 627, "busquedas": 0}
+{"t": "2026-12-08T17:54:23", "sitio": "innovadental", "evento": "tema_repetido", "slug": "tallado-vertical-bopt-fresado-laboratorio", "motivo": "https://innovadental.net/es/blog/tecnica-bopt-provisionales-pmma-manejo-tejidos-blandos: El artículo existente ya aborda la técnica BOPT, el diseño protésico CAD/CAM y el perfil de emergencia en el ma"}
+{"t": "2026-12-08T17:58:03", "sitio": "innovadental", "evento": "edicion", "slug": "protesis-inmediata-digital-protocolo-paso-a-paso", "intento": 1, "nota_min": 9, "problemas": 2}
+{"t": "2026-12-08T17:58:05", "sitio": "innovadental", "evento": "publicado", "slug": "protesis-inmediata-digital-protocolo-paso-a-paso", "url": "https://innovadental.net/es/blog/protesis-inmediata-digital-protocolo-paso-a-paso", "palabras": 1866}
+{"t": "2026-12-08T17:58:05", "sitio": "innovadental", "evento": "coste", "usd": 0.1461, "modelo": "gemini-3.8-flash", "entrada": 34191, "salida": 32122, "busquedas": 5}

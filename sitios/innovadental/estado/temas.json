@@ -13,7 +13,8 @@
     "prioridad": 86,
     "por_que": "Mientras que el artículo ya existente en cola trata de provisionales BOPT, los odontólogos buscan intensamente cómo afrontar el tallado vertical y qué información requiere el laboratorio para delimitar la línea de terminación gingival sin chamfer ni hombro.",
     "enfoque": "Instrucciones directas de laboratorio sobre cómo enviar el escaneo o modelo del muñón en tallado vertical: lectura del surco desepitelizado, grosor mínimo del material (zirconio o composite híbrido) y adaptación del perfil protésico de emergencia.",
-    "estado": "pendiente"
+    "estado": "repetido",
+    "motivo": "https://innovadental.net/es/blog/tecnica-bopt-provisionales-pmma-manejo-tejidos-blandos: El artículo existente ya aborda la técnica BOPT, el diseño protésico CAD/CAM y el perfil de emergencia en el manejo de tejidos blandos. Añadir un artículo centrado en tallado vertical BOPT y perfil protésico can"
   },
   {
     "slug": "protesis-inmediata-digital-protocolo-paso-a-paso",
@@ -29,7 +30,7 @@
     "prioridad": 85,
     "por_que": "En GSC la query 'implante dental inmediato coruña' y consultas sobre prótesis inmediata tienen más de 130 impresiones en el dominio. Las clínicas necesitan resolver transiciones de extracciones múltiples sin dejar al paciente sin dientes.",
     "enfoque": "Protocolo digital de encerado virtual y 'alveolotomía virtual' previa a las extracciones: cómo el odontólogo envía el STL preoperatorio y el laboratorio confecciona la prótesis inmediata en PMMA/DuraFlex lista para colocar el día de la cirugía.",
-    "estado": "pendiente"
+    "estado": "publicado"
   },
   {
     "slug": "protesis-dentales-coruna-laboratorio-para-clinicas",

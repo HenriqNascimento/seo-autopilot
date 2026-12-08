@@ -1,0 +1,232 @@
+{
+  "articulo": {
+    "titulo": "Prótesis inmediata digital: protocolo clínico y diseño CAD/CAM",
+    "titulo_seo": "Prótesis inmediata digital: protocolo clínico y CAD/CAM",
+    "meta_description": "Protocolo de prótesis inmediata digital: alveolotomía virtual en CAD, registro de DVO, fresado en PMMA y colocación postextracción en gabinete.",
+    "resumen": "Guía técnica para odontólogos sobre prótesis inmediata digital: del escaneado sin riesgo de avulsión a la alveolotomía en CAD y el fresado en PMMA.",
+    "bloques": [
+      {
+        "tipo": "p",
+        "texto": "La <strong>prótesis inmediata digital</strong> es una rehabilitación provisional (completa o parcial) fabricada mediante tecnología CAD/CAM antes de realizar las extracciones dentales planificadas. A partir de un escaneado intraoral preoperatorio y el registro de la dimensión vertical de oclusión (DVO), el laboratorio ejecuta la extracción virtual de las piezas y el remodelado alveolar en software como exocad o 3Shape para fresar o imprimir la prótesis en resinas biocompatibles o PMMA. El odontólogo coloca la prótesis al concluir la cirugía en una única sesión, garantizando ajuste marginal, hemostasia primaria y preservación de la función estética y fonética sin sorpresas en gabinete."
+      },
+      {
+        "tipo": "p",
+        "texto": "Durante décadas, la prótesis inmediata analógica ha sido una fuente habitual de estrés clínico. La toma de impresiones con alginato o elastómeros sobre dientes con soporte periodontal comprometido implicaba un riesgo notable de avulsión accidental. El vaciado en escayola y el rascado manual con espátula dejaban el sellado periférico en manos de una estimación visual poco reproducible. El flujo digital sustituye esa incertidumbre por un control milimétrico del tejido que se va a remodelar."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Por qué la prótesis inmediata digital supera al protocolo analógico"
+      },
+      {
+        "tipo": "p",
+        "texto": "El primer factor diferencial es la seguridad del paciente con periodontitis avanzada. Cuando existen piezas anteriores con movilidad de grado III, introducir una cubeta estándar cargada con alginato genera fuerzas de tracción y succión que pueden avulsionar el diente al retirar la toma. Este percance, además del mal trago para el paciente, acarrea un conflicto médico-legal evitable. El escáner intraoral registra la anatomía con luz óptica, sin ejercer presión mecánica sobre las coronas debilitadas."
+      },
+      {
+        "tipo": "p",
+        "texto": "El segundo punto es la estabilidad oclusal. Un estudio retrospectivo de AvaDent sobre rehabilitaciones inmediatas constata que la dimensión vertical de oclusión se mantiene dentro de un margen de ±0.5 mm respecto a la medida preoperatoria en el 91 % de los casos tratados con flujo digital, frente a un 63 % cuando se emplean modelos convencionales articulados a mano. Al no existir la distorsión volumétrica del alginato ni la expansión de fraguado del yeso, el montaje virtual conserva la relación intermaxilar de partida."
+      },
+      {
+        "tipo": "p",
+        "texto": "También se gana en tiempo de sillón. Un reporte clínico publicado en The Open Dentistry Journal (2024) muestra que el protocolo digital de prótesis inmediata permite resolver las fases previas a la cirugía en solo dos citas frente a las cinco habituales del circuito analógico tradicional. Tomas registros, envías los archivos y recibes la prótesis lista para la intervención."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Paso a paso en clínica: escaneado intraoral y estabilización de la DVO"
+      },
+      {
+        "tipo": "p",
+        "texto": "La prótesis inmediata solo ajusta si la información que entra al software es limpia. En el laboratorio necesitamos que el archivo STL o PLY recoja con nitidez no solo las coronas dentales, sino una arcada completa con un margen generoso de mucosa: fondo de vestíbulo sin recortar, tuberosidades maxilares completas, surcos hamulares y, en mandíbula, las papilas piriformes bilaterales."
+      },
+      {
+        "tipo": "p",
+        "texto": "Hay que secar con gasas y evitar apoyar la punta del escáner en dientes móviles. Conviene retirar bien la saliva y evitar reflejos en metales antiguos, porque el software interpreta ese brillo como volumen geométrico falso. Si detectas muñones oscuros o márgenes subgingivales que debamos respetar al diseñar los futuros márgenes, anótalo en la prescripción."
+      },
+      {
+        "tipo": "p",
+        "texto": "El registro oclusal depende del remanente dentario. Con soporte posterior estable, basta un registro de mordida vestibular bilateral con el escáner en máxima intercuspidación. Si el paciente presenta colapso posterior o pérdida acusada de DVO, no escanees en su cierre habitual: prepara un tope anterior rígido de resina o composite (tipo jig) sobre los incisivos, desprograma y escanea con el tope interpuesto. Si el caso combina tramos edéntulos muy amplios sin referencias, una plancha base digital con rodillo de mordida resolverá la altura antes de entrar a diseñar."
+      },
+      {
+        "tipo": "p",
+        "texto": "Para revisar las pautas de captura intraoral de la relación intermaxilar, puedes consultar nuestra guía sobre <a href=\"https://innovadental.net/es/blog/registro-de-mordida-digital-escaner-intraoral\">registro de mordida digital con escáner intraoral</a>."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Fase de laboratorio: extracción virtual, alveolotomía milimétrica y sellado CAD"
+      },
+      {
+        "tipo": "p",
+        "texto": "Una vez importadas las mallas en exocad DentalCAD (módulo Full Denture) o 3Shape Dental System, el primer paso consiste en segmentar cada pieza condenada. El software elimina las coronas y cierra la encía virtualmente. Si dejáramos el modelo ahí, la prótesis fracasaría: el hueso y el periostio tras la extracción sufren una contracción tridimensional inmediata que el diseño debe prever."
+      },
+      {
+        "tipo": "p",
+        "texto": "Aquí entra en juego la alveolotomía virtual. Reducimos el volumen alveolar de forma controlada en las zonas de mayor remodelación postquirúrgica. La pauta biomecánica estándar pide restar entre 1.5 y 2.0 mm en la tabla vestibular del tercio crestal, donde se concentra el colapso óseo tras perder el ligamento periodontal. En la vertiente palatina o lingual, la reabsorción cortical es mucho más lenta, por lo que aplicamos un alivio mínimo de 0.2 a 0.5 mm para conservar el soporte."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si el laboratorio no resta suficiente volumen, la prótesis basculará sobre los alvéolos, quedará alta y perderá el sellado periférico. Si resta en exceso, la base ejercerá una sobrepresión continua que provocará isquemia persistente, dolor agudo y necrosis compresiva de la mucosa."
+      },
+      {
+        "tipo": "p",
+        "texto": "Modelamos la zona rosa para que tenga un aspecto natural y evite retener restos de comida, algo en lo que ponemos especial cuidado en nuestras prótesis completas. En casos donde el cirujano planifica una regularización ósea importante de crestas o espículas, diseñamos una férula quirúrgica transparente de comprobación alveolar. Al colocarla tras las extracciones, las zonas de choque óseo se delatan como áreas blanquecinas por isquemia, marcando con exactitud dónde regularizar con la fresa antes de asentar la prótesis. En nuestro <a href=\"https://innovadental.net/es/blog/laboratorio-protesis-dental-coruna-galicia\">laboratorio dental en A Coruña</a> coordinamos estas tolerancias caso a caso con la clínica."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Materiales: disco de PMMA fresado frente a resinas 3D"
+      },
+      {
+        "tipo": "p",
+        "texto": "El material condiciona la resistencia a la fractura, el comportamiento biológico ante la placa bacteriana y la respuesta a los rebases. Hoy trabajamos con dos opciones digitales: el fresado de discos prepolimerizados y la impresión 3D aditiva con resinas biocompatibles Clase IIa."
+      },
+      {
+        "tipo": "p",
+        "texto": "El PMMA fresado de alto peso molecular (como Ivotion de Ivoclar o discos de PMMA multicapa) aporta la mayor densidad estructural. Al polimerizarse en bloque bajo condiciones industriales de presión y calor, el monómero residual libre es mínimo y la porosidad resulta casi nula. Logra resistencias a flexión superiores a 110-130 MPa, conserva el pulido frente a la colonización de Candida albicans y ofrece una adhesión excelente cuando se aplican acondicionadores en clínica."
+      },
+      {
+        "tipo": "p",
+        "texto": "La impresión 3D con resinas para base (como Lucitone Digital Print o resinas Clase IIa específicas) permite una fabricación rápida para tratamientos provisionales. Requiere un lavado riguroso en alcohol isopropílico y un curado estricto para eliminar monómeros libres. Su resistencia a flexión ronda los 75 a 95 MPa. Funciona bien como provisional inmediato de corta estancia, aunque su mayor hidrofilia exige controles de higiene más frecuentes."
+      },
+      {
+        "tipo": "tabla",
+        "texto": "Parámetro técnico | PMMA fresado de alto impacto | Resina de impresión 3D (Clase IIa)\nResistencia a la flexión | 110 – 135 MPa | 75 – 95 MPa\nMonómero residual | Mínimo (< 1 %), polimerizado industrial | Variable según curado final en cámara UV\nRugosidad tras pulido mecánico | Muy baja (Ra < 0.2 µm), brillo estable | Media-baja (requiere barniz de curado o pulido meticuloso)\nUnión a acondicionadores blandos | Alta mediante monómero o silano | Media, precisa arenado y primer específico\nMétodo de manufactura | Sustractivo en fresadora de 5 ejes | Aditivo por capas (SLA / DLP)"
+      },
+      {
+        "tipo": "p",
+        "texto": "Si quieres profundizar en los dos sistemas de manufactura, puedes revisar nuestro análisis sobre <a href=\"https://innovadental.net/es/blog/protesis-completa-digital-protocolo-fresado-impreso\">prótesis completa digital y protocolo de fresado frente a impresión</a>."
+      },
+      {
+        "tipo": "h2",
+        "texto": "El día de la cirugía: inserción, control de isquemia y ajuste oclusal"
+      },
+      {
+        "tipo": "p",
+        "texto": "La cirugía debe buscar la mínima invasión tisular. Es preferible extraer con periótomo o terminal piezoeléctrico para preservar la tabla vestibular intacta, evitando levantar colgajos si no hay que remodelar hueso."
+      },
+      {
+        "tipo": "p",
+        "texto": "Tras el legrado alveolar, la sutura marca la diferencia en el asentamiento protésico. Recomendamos puntos simples o continuos con hilo de bajo perfil (PTFE o poliglactina de 4-0 o 5-0). Los nudos voluminosos sobre la cresta comprimen el intradós, impiden que la prótesis selle y generan dolor al morder."
+      },
+      {
+        "tipo": "p",
+        "texto": "Al asentar la prótesis en boca, una isquemia blanquecina transitoria durante el primer minuto es normal por la hemostasia que ejerce la base sobre los alvéolos. Pero si a los tres minutos persisten zonas blancas marcadas en el fondo de vestíbulo o en las eminencias caninas, retira la prótesis, localiza los puntos con pasta indicadora de presión (PIP) y alivia el acrílico con fresa de tungsteno."
+      },
+      {
+        "tipo": "p",
+        "texto": "El ajuste oclusal inmediato debe ser conservador. Deja contactos bilaterales simultáneos en céntrica sobre premolares y molares, liberando por completo lateralidades y protrusiva. En el sector anterior, deja un resalte ligero sin contacto para evitar que las cargas masticatorias desplacen la prótesis y presionen la zona anterior en cicatrización."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Mantenimiento postoperatorio y transición hacia la definitiva"
+      },
+      {
+        "tipo": "p",
+        "texto": "Durante las primeras 24 horas, el paciente no debe retirarse la prótesis ni para dormir. Funciona como una férula de compresión que limita el edema, reduce el hematoma y protege el coágulo. Si se la quita esa primera noche, la inflamación impedirá recolocarla al día siguiente."
+      },
+      {
+        "tipo": "p",
+        "texto": "A las 48 horas se retira en clínica, se lava con suero y se revisa la mucosa. Hacia la segunda semana, retiradas las suturas, el remodelado alveolar empieza a dejar holgura entre la cresta y el intradós."
+      },
+      {
+        "tipo": "p",
+        "texto": "Para rebasar con acondicionadores tisulares tipo Visco-gel o Coe-Comfort, el procedimiento es directo: arenar el intradós con óxido de aluminio de 50 µm o crear microasperezas con fresa de tungsteno, aplicar el adhesivo monómero y cargar el material en boca pidiendo al paciente movimientos funcionales suaves. Este material viscoelástico conviene renovarlo cada tres o cuatro semanas."
+      },
+      {
+        "tipo": "p",
+        "texto": "La remodelación ósea profunda tarda entre cuatro y seis meses en asentarse. Pasado ese tiempo, no hay que empezar de cero: la prótesis inmediata bien adaptada sirve como registro de referencia. Un escaneado intraoral de la propia prótesis rebasada permite duplicar en el software la forma de los dientes, el soporte labial y el plano oclusal para mecanizar la definitiva en PMMA de alto impacto o resina inyectada."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Checklist para enviar un caso de inmediata digital"
+      },
+      {
+        "tipo": "p",
+        "texto": "Para planificar con seguridad y tener la prótesis en gabinete antes de la cita quirúrgica, conviene revisar estos puntos antes de cerrar la orden de trabajo:"
+      },
+      {
+        "tipo": "ul",
+        "texto": "Archivos STL o PLY de ambas arcadas: comprobando fondos de vestíbulo y tuberosidades nítidos, sin distorsiones por saliva ni pliegues de mucosa.\nRegistro oclusal digital: verificado en el visor 3D para confirmar que no hay saltos de mordida entre el escaneado y la relación céntrica planificada.\nFotografías clínicas frontales y de perfil: con sonrisa amplia para referenciar la línea media facial, la línea bipupilar y el plano oclusal.\nIndicación exacta de exodoncias y cirugía ósea: señalando las piezas que se extraen y si habrá regularización de cresta para calibrar la alveolotomía virtual o diseñar férula transparente.\nMaterial de elección: especificando PMMA fresado de alto impacto o resina biocompatible impresa 3D según el tiempo previsto de provisionalidad."
+      },
+      {
+        "tipo": "p",
+        "texto": "Una buena coordinación previa evita sorpresas en cirugía. Si dudas con algún software durante la toma de registros o quieres contrastar el volumen de reducción virtual de un caso complejo, llámanos al laboratorio (981 65 20 66) o contacta con nosotros. Ayudándonos mutuamente, planificar es más fácil y el resultado queda mucho más predecible."
+      }
+    ],
+    "faq": [],
+    "tags": [
+      "prótesis completa",
+      "flujo digital",
+      "CAD/CAM"
+    ],
+    "foto": "lab-protesis-hibrida-encia-caracterizada.jpg",
+    "alt_foto": "Prótesis dental con caracterización de encía rosa y sector anterior diseñada digitalmente para colocación inmediata."
+  },
+  "brief": {
+    "intencion": "Informativa técnica y transaccional B2B (orientada a odontólogos y prostodoncistas que buscan un flujo de trabajo predecible para prótesis inmediatas sin cubetas ni alginatos, con interés secundario de pacientes que necesitan saber si saldrán con dientes el mismo día de las extracciones).",
+    "respuesta_directa": "La prótesis inmediata digital es una rehabilitación provisional (completa o parcial) fabricada mediante CAD/CAM antes de realizar las extracciones dentales. A partir de un escaneado intraoral preoperatorio y el registro de la dimensión vertical, el laboratorio realiza la 'extracción virtual' y el remodelado óseo alveolar en software CAD (exocad o 3Shape) para fresar o imprimir la prótesis en PMMA o resinas biocompatibles. Esto permite al odontólogo colocar la prótesis justo al finalizar la cirugía en una sola sesión, garantizando ajuste marginal, sellado periférico y preservación de la función fonética y estética sin sorpresas en gabinete.",
+    "que_cubren_los_top": [
+      "Definición básica de dentadura inmediata y tiempos biológicos habituales.",
+      "Comparativa genérica entre flujo analógico (alginatos, modelos de escayola recortados a mano) frente a digital.",
+      "Uso de fresado CAD/CAM vs. impresión 3D para la base protésica.",
+      "Mención superficial a la carga inmediata sobre implantes (confundiendo a menudo prótesis inmediata mucosoportada con provisional sobre implantes).",
+      "Instrucciones postoperatorias estándar para el paciente (rebase temporal, apósitos, dieta blanda)."
+    ],
+    "huecos": [
+      "Protocolo milimétrico de alveolotomía virtual en CAD: cuánto hueso y tejido blando 'restar' digitalmente (habitualmente 1.5 a 2 mm a nivel vestibular y crestal) para prever el colapso alveolar postextracción sin generar puntos de sobrepresión que produzcan necrosis por compresión.",
+      "El peligro de arrastrar dientes con movilidad grado III durante la toma de impresión convencional y cómo el escáner intraoral previene este riesgo médico-legal.",
+      "Estrategia de registro de la Dimensión Vertical de Oclusión (DVO) y Relación Céntrica previa a las extracciones aprovechando las referencias estables remanentes.",
+      "Diseño de la cubeta oclusal y la férula quirúrgica de control alveolar transparente en casos de remodelado óseo agresivo.",
+      "Selección rigurosa de materiales: disco de PMMA de alto peso molecular fresado (Ivoclar Ivotion, PMMA multicapa) vs. resinas 3D clase IIa (DuraFlex, Lucitone Digital Print) y su protocolo de acondicionamiento para futuros rebases con acondicionadores tisulares (Visco-gel, Coe-Comfort).",
+      "Flujo de comunicación clínica-laboratorio gallego: tiempos de entrega entre envío del STL preoperatorio y el día de la cita quirúrgica fijada."
+    ],
+    "preguntas_reales": [
+      "¿Cuánto volumen de encía/hueso se debe eliminar virtualmente en el software para que la prótesis selle sin clavarse?",
+      "¿Qué material es preferible para una inmediata: PMMA fresado o resina impresa 3D?",
+      "¿Cómo registrar la mordida si el paciente ha perdido el soporte posterior y presenta colapso de la DVO?",
+      "¿Se puede rebasar una prótesis digital de resina 3D o PMMA fresado con materiales tradicionales de clínica?",
+      "¿Es necesario realizar una prueba estética previa o se fresa directamente desde el STL?",
+      "¿Cómo evitar que los dientes móviles interfieran en el escaneado intraoral?"
+    ],
+    "estructura": [
+      "Qué es una prótesis inmediata digital y por qué supera al protocolo analógico en gabinete",
+      "Paso a paso clínico: del escaneo intraoral y registro de DVO a la recepción del STL",
+      "Fase de laboratorio: encerado virtual, alveolotomía digital y diseño del sellado periférico",
+      "Materiales de fabricación: PMMA fresado de alto impacto vs. resinas 3D de última generación",
+      "El día de la cirugía: colocación, control de isquemia tisular y adaptación inmediata",
+      "Protocolo de mantenimiento, rebases blandos y transición hacia la prótesis definitiva",
+      "Checklist para la clínica dental: cómo solicitar y enviar un caso de inmediata digital a Innovadental"
+    ],
+    "palabras_objetivo": 1850,
+    "entidades": [
+      "Alveolotomía virtual / Alveoloplastia digital",
+      "Dimensión Vertical de Oclusión (DVO)",
+      "PMMA fresado (polimetilmetacrilato)",
+      "Resinas de impresión 3D biocompatibles Clase IIa",
+      "exocad DentalCAD (módulo Full Denture)",
+      "3Shape Dental System",
+      "Ivotion (Ivoclar)",
+      "Lucitone Digital Print",
+      "Acondicionador de tejidos (Visco-gel / Coe-Comfort)",
+      "Férula transparente de comprobación alveolar",
+      "Escáner intraoral (TRIOS, Medit, iTero)",
+      "Sellado periférico vestibular"
+    ],
+    "fuentes_verificadas": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31952863/",
+        "dato": "Protocolo digital publicado en The Journal of Prosthetic Dentistry (2020) que demuestra la transición de prótesis inmediata CAD/CAM a definitiva en dos citas replicando el encerado virtual y preservando la anatomía preoperatoria."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33325048/",
+        "dato": "Estudio clínico de la Universidad de Michigan en Journal of Prosthodontics que valida el protocolo digital de 'virtual teeth extraction and alveoloplasty' e impresión 3D para dentaduras completas inmediatas."
+      },
+      {
+        "url": "https://opendentistryjournal.com/VOLUME/18/ELOCATOR/e18742106307137/",
+        "dato": "Publicación clínica (Open Dentistry Journal, 2024) que constata la reducción de citas clínicas a solo 2 visitas en el protocolo de prótesis completa inmediata mediante extracción digital frente a las 5 tradicionales analógicas."
+      },
+      {
+        "url": "https://www.avadent.com/the-complete-guide-to-digital-immediate-dentures/",
+        "dato": "Estudio retrospectivo en prótesis inmediatas digitales que constata que la DVO se mantiene dentro de ±0.5 mm de la medida preextracción en el 91% de los casos frente al 63% con flujo convencional."
+      }
+    ]
+  },
+  "html": "<p>La <strong>prótesis inmediata digital</strong> es una rehabilitación provisional (completa o parcial) fabricada mediante tecnología CAD/CAM antes de realizar las extracciones dentales planificadas. A partir de un escaneado intraoral preoperatorio y el registro de la dimensión vertical de oclusión (DVO), el laboratorio ejecuta la extracción virtual de las piezas y el remodelado alveolar en software como exocad o 3Shape para fresar o imprimir la prótesis en resinas biocompatibles o PMMA. El odontólogo coloca la prótesis al concluir la cirugía en una única sesión, garantizando ajuste marginal, hemostasia primaria y preservación de la función estética y fonética sin sorpresas en gabinete.</p>\n<p>Durante décadas, la prótesis inmediata analógica ha sido una fuente habitual de estrés clínico. La toma de impresiones con alginato o elastómeros sobre dientes con soporte periodontal comprometido implicaba un riesgo notable de avulsión accidental. El vaciado en escayola y el rascado manual con espátula dejaban el sellado periférico en manos de una estimación visual poco reproducible. El flujo digital sustituye esa incertidumbre por un control milimétrico del tejido que se va a remodelar.</p>\n<h2>Por qué la prótesis inmediata digital supera al protocolo analógico</h2>\n<p>El primer factor diferencial es la seguridad del paciente con periodontitis avanzada. Cuando existen piezas anteriores con movilidad de grado III, introducir una cubeta estándar cargada con alginato genera fuerzas de tracción y succión que pueden avulsionar el diente al retirar la toma. Este percance, además del mal trago para el paciente, acarrea un conflicto médico-legal evitable. El escáner intraoral registra la anatomía con luz óptica, sin ejercer presión mecánica sobre las coronas debilitadas.</p>\n<p>El segundo punto es la estabilidad oclusal. Un estudio retrospectivo de AvaDent sobre rehabilitaciones inmediatas constata que la dimensión vertical de oclusión se mantiene dentro de un margen de ±0.5 mm respecto a la medida preoperatoria en el 91 % de los casos tratados con flujo digital, frente a un 63 % cuando se emplean modelos convencionales articulados a mano. Al no existir la distorsión volumétrica del alginato ni la expansión de fraguado del yeso, el montaje virtual conserva la relación intermaxilar de partida.</p>\n<p>También se gana en tiempo de sillón. Un reporte clínico publicado en The Open Dentistry Journal (2024) muestra que el protocolo digital de prótesis inmediata permite resolver las fases previas a la cirugía en solo dos citas frente a las cinco habituales del circuito analógico tradicional. Tomas registros, envías los archivos y recibes la prótesis lista para la intervención.</p>\n<h2>Paso a paso en clínica: escaneado intraoral y estabilización de la DVO</h2>\n<p>La prótesis inmediata solo ajusta si la información que entra al software es limpia. En el laboratorio necesitamos que el archivo STL o PLY recoja con nitidez no solo las coronas dentales, sino una arcada completa con un margen generoso de mucosa: fondo de vestíbulo sin recortar, tuberosidades maxilares completas, surcos hamulares y, en mandíbula, las papilas piriformes bilaterales.</p>\n<p>Hay que secar con gasas y evitar apoyar la punta del escáner en dientes móviles. Conviene retirar bien la saliva y evitar reflejos en metales antiguos, porque el software interpreta ese brillo como volumen geométrico falso. Si detectas muñones oscuros o márgenes subgingivales que debamos respetar al diseñar los futuros márgenes, anótalo en la prescripción.</p>\n<p>El registro oclusal depende del remanente dentario. Con soporte posterior estable, basta un registro de mordida vestibular bilateral con el escáner en máxima intercuspidación. Si el paciente presenta colapso posterior o pérdida acusada de DVO, no escanees en su cierre habitual: prepara un tope anterior rígido de resina o composite (tipo jig) sobre los incisivos, desprograma y escanea con el tope interpuesto. Si el caso combina tramos edéntulos muy amplios sin referencias, una plancha base digital con rodillo de mordida resolverá la altura antes de entrar a diseñar.</p>\n<p>Para revisar las pautas de captura intraoral de la relación intermaxilar, puedes consultar nuestra guía sobre <a href=\"https://innovadental.net/es/blog/registro-de-mordida-digital-escaner-intraoral\">registro de mordida digital con escáner intraoral</a>.</p>\n<h2>Fase de laboratorio: extracción virtual, alveolotomía milimétrica y sellado CAD</h2>\n<p>Una vez importadas las mallas en exocad DentalCAD (módulo Full Denture) o 3Shape Dental System, el primer paso consiste en segmentar cada pieza condenada. El software elimina las coronas y cierra la encía virtualmente. Si dejáramos el modelo ahí, la prótesis fracasaría: el hueso y el periostio tras la extracción sufren una contracción tridimensional inmediata que el diseño debe prever.</p>\n<p>Aquí entra en juego la alveolotomía virtual. Reducimos el volumen alveolar de forma controlada en las zonas de mayor remodelación postquirúrgica. La pauta biomecánica estándar pide restar entre 1.5 y 2.0 mm en la tabla vestibular del tercio crestal, donde se concentra el colapso óseo tras perder el ligamento periodontal. En la vertiente palatina o lingual, la reabsorción cortical es mucho más lenta, por lo que aplicamos un alivio mínimo de 0.2 a 0.5 mm para conservar el soporte.</p>\n<p>Si el laboratorio no resta suficiente volumen, la prótesis basculará sobre los alvéolos, quedará alta y perderá el sellado periférico. Si resta en exceso, la base ejercerá una sobrepresión continua que provocará isquemia persistente, dolor agudo y necrosis compresiva de la mucosa.</p>\n<p>Modelamos la zona rosa para que tenga un aspecto natural y evite retener restos de comida, algo en lo que ponemos especial cuidado en nuestras prótesis completas. En casos donde el cirujano planifica una regularización ósea importante de crestas o espículas, diseñamos una férula quirúrgica transparente de comprobación alveolar. Al colocarla tras las extracciones, las zonas de choque óseo se delatan como áreas blanquecinas por isquemia, marcando con exactitud dónde regularizar con la fresa antes de asentar la prótesis. En nuestro <a href=\"https://innovadental.net/es/blog/laboratorio-protesis-dental-coruna-galicia\">laboratorio dental en A Coruña</a> coordinamos estas tolerancias caso a caso con la clínica.</p>\n<h2>Materiales: disco de PMMA fresado frente a resinas 3D</h2>\n<p>El material condiciona la resistencia a la fractura, el comportamiento biológico ante la placa bacteriana y la respuesta a los rebases. Hoy trabajamos con dos opciones digitales: el fresado de discos prepolimerizados y la impresión 3D aditiva con resinas biocompatibles Clase IIa.</p>\n<p>El PMMA fresado de alto peso molecular (como Ivotion de Ivoclar o discos de PMMA multicapa) aporta la mayor densidad estructural. Al polimerizarse en bloque bajo condiciones industriales de presión y calor, el monómero residual libre es mínimo y la porosidad resulta casi nula. Logra resistencias a flexión superiores a 110-130 MPa, conserva el pulido frente a la colonización de Candida albicans y ofrece una adhesión excelente cuando se aplican acondicionadores en clínica.</p>\n<p>La impresión 3D con resinas para base (como Lucitone Digital Print o resinas Clase IIa específicas) permite una fabricación rápida para tratamientos provisionales. Requiere un lavado riguroso en alcohol isopropílico y un curado estricto para eliminar monómeros libres. Su resistencia a flexión ronda los 75 a 95 MPa. Funciona bien como provisional inmediato de corta estancia, aunque su mayor hidrofilia exige controles de higiene más frecuentes.</p>\n<div style=\"overflow-x:auto\"><table><thead><tr><th>Parámetro técnico</th><th>PMMA fresado de alto impacto</th><th>Resina de impresión 3D (Clase IIa)</th></tr></thead><tbody><tr><td>Resistencia a la flexión</td><td>110 – 135 MPa</td><td>75 – 95 MPa</td></tr><tr><td>Monómero residual</td><td>Mínimo (&lt; 1 %), polimerizado industrial</td><td>Variable según curado final en cámara UV</td></tr><tr><td>Rugosidad tras pulido mecánico</td><td>Muy baja (Ra &lt; 0.2 µm), brillo estable</td><td>Media-baja (requiere barniz de curado o pulido meticuloso)</td></tr><tr><td>Unión a acondicionadores blandos</td><td>Alta mediante monómero o silano</td><td>Media, precisa arenado y primer específico</td></tr><tr><td>Método de manufactura</td><td>Sustractivo en fresadora de 5 ejes</td><td>Aditivo por capas (SLA / DLP)</td></tr></tbody></table></div>\n<p>Si quieres profundizar en los dos sistemas de manufactura, puedes revisar nuestro análisis sobre <a href=\"https://innovadental.net/es/blog/protesis-completa-digital-protocolo-fresado-impreso\">prótesis completa digital y protocolo de fresado frente a impresión</a>.</p>\n<h2>El día de la cirugía: inserción, control de isquemia y ajuste oclusal</h2>\n<p>La cirugía debe buscar la mínima invasión tisular. Es preferible extraer con periótomo o terminal piezoeléctrico para preservar la tabla vestibular intacta, evitando levantar colgajos si no hay que remodelar hueso.</p>\n<p>Tras el legrado alveolar, la sutura marca la diferencia en el asentamiento protésico. Recomendamos puntos simples o continuos con hilo de bajo perfil (PTFE o poliglactina de 4-0 o 5-0). Los nudos voluminosos sobre la cresta comprimen el intradós, impiden que la prótesis selle y generan dolor al morder.</p>\n<p>Al asentar la prótesis en boca, una isquemia blanquecina transitoria durante el primer minuto es normal por la hemostasia que ejerce la base sobre los alvéolos. Pero si a los tres minutos persisten zonas blancas marcadas en el fondo de vestíbulo o en las eminencias caninas, retira la prótesis, localiza los puntos con pasta indicadora de presión (PIP) y alivia el acrílico con fresa de tungsteno.</p>\n<p>El ajuste oclusal inmediato debe ser conservador. Deja contactos bilaterales simultáneos en céntrica sobre premolares y molares, liberando por completo lateralidades y protrusiva. En el sector anterior, deja un resalte ligero sin contacto para evitar que las cargas masticatorias desplacen la prótesis y presionen la zona anterior en cicatrización.</p>\n<h2>Mantenimiento postoperatorio y transición hacia la definitiva</h2>\n<p>Durante las primeras 24 horas, el paciente no debe retirarse la prótesis ni para dormir. Funciona como una férula de compresión que limita el edema, reduce el hematoma y protege el coágulo. Si se la quita esa primera noche, la inflamación impedirá recolocarla al día siguiente.</p>\n<p>A las 48 horas se retira en clínica, se lava con suero y se revisa la mucosa. Hacia la segunda semana, retiradas las suturas, el remodelado alveolar empieza a dejar holgura entre la cresta y el intradós.</p>\n<p>Para rebasar con acondicionadores tisulares tipo Visco-gel o Coe-Comfort, el procedimiento es directo: arenar el intradós con óxido de aluminio de 50 µm o crear microasperezas con fresa de tungsteno, aplicar el adhesivo monómero y cargar el material en boca pidiendo al paciente movimientos funcionales suaves. Este material viscoelástico conviene renovarlo cada tres o cuatro semanas.</p>\n<p>La remodelación ósea profunda tarda entre cuatro y seis meses en asentarse. Pasado ese tiempo, no hay que empezar de cero: la prótesis inmediata bien adaptada sirve como registro de referencia. Un escaneado intraoral de la propia prótesis rebasada permite duplicar en el software la forma de los dientes, el soporte labial y el plano oclusal para mecanizar la definitiva en PMMA de alto impacto o resina inyectada.</p>\n<h2>Checklist para enviar un caso de inmediata digital</h2>\n<p>Para planificar con seguridad y tener la prótesis en gabinete antes de la cita quirúrgica, conviene revisar estos puntos antes de cerrar la orden de trabajo:</p>\n<ul><li>Archivos STL o PLY de ambas arcadas: comprobando fondos de vestíbulo y tuberosidades nítidos, sin distorsiones por saliva ni pliegues de mucosa.</li><li>Registro oclusal digital: verificado en el visor 3D para confirmar que no hay saltos de mordida entre el escaneado y la relación céntrica planificada.</li><li>Fotografías clínicas frontales y de perfil: con sonrisa amplia para referenciar la línea media facial, la línea bipupilar y el plano oclusal.</li><li>Indicación exacta de exodoncias y cirugía ósea: señalando las piezas que se extraen y si habrá regularización de cresta para calibrar la alveolotomía virtual o diseñar férula transparente.</li><li>Material de elección: especificando PMMA fresado de alto impacto o resina biocompatible impresa 3D según el tiempo previsto de provisionalidad.</li></ul>\n<p>Una buena coordinación previa evita sorpresas en cirugía. Si dudas con algún software durante la toma de registros o quieres contrastar el volumen de reducción virtual de un caso complejo, llámanos al laboratorio (981 65 20 66) o contacta con nosotros. Ayudándonos mutuamente, planificar es más fácil y el resultado queda mucho más predecible.</p>"
+}

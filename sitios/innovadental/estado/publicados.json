@@ -644,5 +644,39 @@
     "publicado": "2026-12-05",
     "simulado": false,
     "borrador": false
+  },
+  {
+    "slug": "protesis-inmediata-digital-protocolo-paso-a-paso",
+    "post_id": "534300897486",
+    "url": "https://innovadental.net/es/blog/protesis-inmediata-digital-protocolo-paso-a-paso",
+    "titulo": "Prótesis inmediata digital: protocolo clínico y diseño CAD/CAM",
+    "titulo_seo": "Prótesis inmediata digital: protocolo clínico y CAD/CAM",
+    "meta_description": "Protocolo de prótesis inmediata digital: alveolotomía virtual en CAD, registro de DVO, fresado en PMMA y colocación postextracción en gabinete.",
+    "keyword": "protesis inmediata digital",
+    "cluster": "removible-digital",
+    "intencion": "procedimiento",
+    "etapa": "consideracion",
+    "prioridad": 85,
+    "palabras": 1866,
+    "h2": 7,
+    "tablas": 1,
+    "faq": 0,
+    "variante": {
+      "experimento": "longitud",
+      "brazo": "B",
+      "descripcion": "Extensión 1900-2400 palabras, cobertura exhaustiva del tema.",
+      "estrato": "innovadental:removible-digital"
+    },
+    "foto": "lab-protesis-hibrida-encia-caracterizada.jpg",
+    "nota_editor": {
+      "utilidad": 10,
+      "rigor": 10,
+      "naturalidad": 9,
+      "seo": 10,
+      "experiencia": 9
+    },
+    "publicado": "2026-12-08",
+    "simulado": false,
+    "borrador": false
   }
 ]

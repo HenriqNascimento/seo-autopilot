@@ -109,3 +109,9 @@
 {"t": "2026-12-07T18:48:26", "sitio": "cresco", "evento": "publicado", "slug": "como-salir-en-chatgpt-negocio-local", "url": "https://cresco.es/blog/como-salir-en-chatgpt-negocio-local", "palabras": 1916}
 {"t": "2026-12-07T18:48:26", "sitio": "cresco", "evento": "coste", "usd": 0.1802, "modelo": "gemini-3.8-flash", "entrada": 39185, "salida": 40209, "busquedas": 12}
 {"t": "2026-12-07T18:48:26", "sitio": "cresco", "evento": "sitemap_enviado", "url": "https://cresco.es/sitemap.xml"}
+{"t": "2026-12-08T17:52:30", "sitio": "cresco", "evento": "edicion", "slug": "pagina-web-para-veterinarios", "intento": 1, "nota_min": 9, "problemas": 2}
+{"t": "2026-12-08T17:54:01", "sitio": "cresco", "evento": "edicion", "slug": "pagina-web-para-veterinarios", "intento": 2, "nota_min": 9, "problemas": 0}
+{"t": "2026-12-08T17:54:02", "sitio": "cresco", "evento": "estatico_publicado", "slug": "pagina-web-para-veterinarios", "archivo": "public/blog/pagina-web-para-veterinarios.html"}
+{"t": "2026-12-08T17:54:02", "sitio": "cresco", "evento": "publicado", "slug": "pagina-web-para-veterinarios", "url": "https://cresco.es/blog/pagina-web-para-veterinarios", "palabras": 1146}
+{"t": "2026-12-08T17:54:02", "sitio": "cresco", "evento": "coste", "usd": 0.1563, "modelo": "gemini-3.8-flash", "entrada": 33401, "salida": 34987, "busquedas": 14}
+{"t": "2026-12-08T17:54:03", "sitio": "cresco", "evento": "sitemap_enviado", "url": "https://cresco.es/sitemap.xml"}

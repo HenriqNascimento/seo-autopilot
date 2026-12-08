@@ -508,5 +508,39 @@
     "publicado": "2026-12-07",
     "simulado": false,
     "borrador": false
+  },
+  {
+    "slug": "pagina-web-para-veterinarios",
+    "post_id": "pagina-web-para-veterinarios",
+    "url": "https://cresco.es/blog/pagina-web-para-veterinarios",
+    "titulo": "Página web para clínica veterinaria: cómo atraer pacientes locales",
+    "titulo_seo": "Página web para clínica veterinaria: guía práctica",
+    "meta_description": "Descubre qué necesita la página web de tu clínica veterinaria para captar clientes locales, atender urgencias y competir con las grandes cadenas.",
+    "keyword": "pagina web para clinica veterinaria",
+    "cluster": "verticales-locales",
+    "intencion": "comercial",
+    "etapa": "decision",
+    "prioridad": 84,
+    "palabras": 1146,
+    "h2": 6,
+    "tablas": 1,
+    "faq": 3,
+    "variante": {
+      "experimento": "longitud",
+      "brazo": "A",
+      "descripcion": "Extensión 1000-1300 palabras, directo al grano.",
+      "estrato": "cresco:verticales-locales"
+    },
+    "foto": "lapacar.jpg",
+    "nota_editor": {
+      "utilidad": 9,
+      "rigor": 10,
+      "naturalidad": 9,
+      "seo": 10,
+      "experiencia": 9
+    },
+    "publicado": "2026-12-08",
+    "simulado": false,
+    "borrador": false
   }
 ]

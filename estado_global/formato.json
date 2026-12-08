@@ -310,6 +310,24 @@
         "publicado": "2026-12-07",
         "url": "https://cresco.es/blog/como-salir-en-chatgpt-negocio-local",
         "sitio": "cresco"
+      },
+      {
+        "slug": "pagina-web-para-veterinarios",
+        "brazo": "A",
+        "estrato": "cresco:verticales-locales",
+        "prioridad": 84,
+        "publicado": "2026-12-08",
+        "url": "https://cresco.es/blog/pagina-web-para-veterinarios",
+        "sitio": "cresco"
+      },
+      {
+        "slug": "protesis-inmediata-digital-protocolo-paso-a-paso",
+        "brazo": "B",
+        "estrato": "innovadental:removible-digital",
+        "prioridad": 85,
+        "publicado": "2026-12-08",
+        "url": "https://innovadental.net/es/blog/protesis-inmediata-digital-protocolo-paso-a-paso",
+        "sitio": "innovadental"
       }
     ]
   },
