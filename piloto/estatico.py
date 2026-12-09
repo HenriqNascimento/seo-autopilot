@@ -135,7 +135,9 @@ def _render(d):
         {"@type": "BlogPosting", "@id": url + "#articulo", "headline": d["name"], "description": d["metaDescription"],
          "datePublished": hoy, "dateModified": hoy, "inLanguage": "es-ES", "mainEntityOfPage": url,
          **({"image": d["featuredImage"]} if d.get("featuredImage") else {}),
-         "author": {"@type": "Person", "name": s["autor"].split(",")[0]},
+         "author": {"@type": "Person", "name": s["autor"].split(",")[0],
+                    "worksFor": {"@id": s["url"].rstrip("/") + "/#negocio"},
+                    **({"sameAs": s["autor_sameas"]} if s.get("autor_sameas") else {})},
          "publisher": {"@type": "Organization", "@id": s["url"].rstrip("/") + "/#negocio", "name": s["nombre"], "url": s["url"]}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Inicio", "item": s["url"].rstrip("/") + "/"},

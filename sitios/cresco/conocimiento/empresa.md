@@ -15,7 +15,7 @@ Usar SOLO estos datos como experiencia propia o condiciones comerciales. Lo dem�
 - Respuesta a solicitudes en 24 h laborables.
 - Se limitan las altas a 10 webs nuevas al mes.
 - Comparativa de la propia web (orientativa): agencia tradicional + mantenimiento ≈ 3.000 € el primer año; Cresco 838,80 € el primer año.
-- Diagnóstico gratuito en cresco.es/diagnostico.html: puntuación de la presencia online y comparación con la competencia en Google Maps.
+- Diagnóstico gratuito en cresco.es/diagnostico: puntuación de la presencia online y comparación con la competencia en Google Maps.
 
 ## Trabajos reales (se pueden citar)
 - Innovadental: web, blog y SEO local para un laboratorio de prótesis dental de O Burgo (A Coruña) que trabaja con clínicas de toda Galicia.
