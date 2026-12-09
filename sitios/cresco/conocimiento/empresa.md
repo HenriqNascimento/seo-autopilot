@@ -21,6 +21,10 @@ Usar SOLO estos datos como experiencia propia o condiciones comerciales. Lo dem�
 - Innovadental: web, blog y SEO local para un laboratorio de prótesis dental de O Burgo (A Coruña) que trabaja con clínicas de toda Galicia.
 - Lapacar Gran Turismo: web en tres idiomas con presupuesto online (vehículos con conductor, A Coruña).
 
+## Experiencia propia con GEO (medida en cresco.es, se puede contar)
+- En cresco.es medimos el rastreo de los robots de IA en los registros de Cloudflare y las visitas que llegan desde asistentes de IA.
+- Entre el 15/11 y el 02/12/2026 la protección automática contra bots de Cloudflare bloqueó (error 403) a robots de IA reales (GPTBot, ClaudeBot, PerplexityBot) en cresco.es, aunque el robots.txt les dejaba entrar. Nadie avisó: lo vimos en los registros y lo corregimos. Lección: el robots.txt no basta, hay que mirar qué responde de verdad el servidor.
+
 ## Prohibido inventar
 - Resultados de clientes (visitas, posiciones, ventas), número de clientes, reseñas o testimonios.
 - Los ejemplos de la web (Fisiocentro Sur, Clínica Movimiento, la gráfica de visitas) son ILUSTRATIVOS, no clientes: no presentarlos como casos reales.

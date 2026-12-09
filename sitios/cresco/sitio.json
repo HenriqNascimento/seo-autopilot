@@ -2,7 +2,10 @@
   "nombre": "Cresco",
   "url": "https://cresco.es",
   "gsc_sitio": "sc-domain:cresco.es",
-  "sitemap_gsc": {"url": "https://cresco.es/sitemap.xml", "alerta_dias": 14},
+  "sitemap_gsc": {
+    "url": "https://cresco.es/sitemap.xml",
+    "alerta_dias": 14
+  },
   "idioma": "es",
   "publicador": {
     "tipo": "estatico",
@@ -49,7 +52,14 @@
     "dominio propio para negocio",
     "web que no trae clientes",
     "botón de whatsapp en la web",
-    "cuánto tarda una web en salir en google"
+    "cuánto tarda una web en salir en google",
+    "qué es geo seo",
+    "cómo recomienda chatgpt negocios",
+    "datos estructurados negocio local",
+    "llms.txt",
+    "robots de ia gptbot",
+    "chatgpt información incorrecta de mi negocio",
+    "perplexity negocio local"
   ],
   "leads": {
     "tipo": "cloudflare_kv",

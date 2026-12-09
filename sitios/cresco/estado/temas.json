@@ -20,6 +20,122 @@
   "estado": "pendiente"
  },
  {
+  "slug": "como-decide-chatgpt-que-negocio-recomendar",
+  "keyword": "como decide chatgpt que negocio recomendar",
+  "secundarias": [
+   "como recomienda chatgpt negocios",
+   "de donde saca chatgpt la informacion"
+  ],
+  "titulo_fijo": "Cómo decide ChatGPT qué negocio recomendar",
+  "titulo_seo_fijo": "Cómo decide ChatGPT qué negocio recomendar (y Gemini)",
+  "intencion": "informativa",
+  "etapa": "descubrimiento",
+  "cluster": "geo-ia",
+  "prioridad": 99,
+  "por_que": "Cluster educativo de GEO pedido por el dueño (10/12/2026) tras el AI Search Grader.",
+  "enfoque": "Explica de dónde sacan los asistentes de IA la información de un negocio local (búsqueda web en tiempo real, datos de entrenamiento, fichas como Google Business, reseñas, directorios, la propia web) y qué señales hacen que uno salga y otro no. Diferencia entre asistentes que buscan en la web (Perplexity, ChatGPT con búsqueda, Gemini con Google) y los que responden de memoria. Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
+  "instrucciones": "Explica de dónde sacan los asistentes de IA la información de un negocio local (búsqueda web en tiempo real, datos de entrenamiento, fichas como Google Business, reseñas, directorios, la propia web) y qué señales hacen que uno salga y otro no. Diferencia entre asistentes que buscan en la web (Perplexity, ChatGPT con búsqueda, Gemini con Google) y los que responden de memoria. Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
+  "manual": true,
+  "estado": "pendiente"
+ },
+ {
+  "slug": "como-saber-si-chatgpt-recomienda-mi-negocio",
+  "keyword": "como saber si chatgpt recomienda mi negocio",
+  "secundarias": [
+   "comprobar visibilidad en chatgpt",
+   "mi negocio aparece en chatgpt"
+  ],
+  "titulo_fijo": "Cómo saber si ChatGPT recomienda tu negocio",
+  "titulo_seo_fijo": "Cómo saber si ChatGPT recomienda tu negocio: prueba fácil",
+  "intencion": "informativa",
+  "etapa": "descubrimiento",
+  "cluster": "geo-ia",
+  "prioridad": 98,
+  "por_que": "Cluster educativo de GEO pedido por el dueño (10/12/2026) tras el AI Search Grader.",
+  "enfoque": "Guía práctica para que el dueño lo compruebe solo en 15-20 minutos: qué preguntas hacer (las que haría un cliente: «mejor fisio en mi barrio», comparativas, precio), en qué asistentes, cómo anotar resultados (aparece, en qué posición, datos correctos o no, a quién recomienda en su lugar), por qué repetir las preguntas varias veces y en fechas distintas, y qué hacer según el resultado. Incluye una tabla-plantilla para anotar. Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
+  "instrucciones": "Guía práctica para que el dueño lo compruebe solo en 15-20 minutos: qué preguntas hacer (las que haría un cliente: «mejor fisio en mi barrio», comparativas, precio), en qué asistentes, cómo anotar resultados (aparece, en qué posición, datos correctos o no, a quién recomienda en su lugar), por qué repetir las preguntas varias veces y en fechas distintas, y qué hacer según el resultado. Incluye una tabla-plantilla para anotar. Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
+  "manual": true,
+  "estado": "pendiente"
+ },
+ {
+  "slug": "chatgpt-da-informacion-incorrecta-de-mi-negocio",
+  "keyword": "chatgpt da informacion incorrecta de mi negocio",
+  "secundarias": [
+   "datos erroneos de mi negocio en ia",
+   "corregir informacion en chatgpt"
+  ],
+  "titulo_fijo": "ChatGPT da datos incorrectos de tu negocio: cómo corregirlo",
+  "titulo_seo_fijo": "ChatGPT da datos incorrectos de tu negocio: qué hacer",
+  "intencion": "informativa",
+  "etapa": "descubrimiento",
+  "cluster": "geo-ia",
+  "prioridad": 97,
+  "por_que": "Cluster educativo de GEO pedido por el dueño (10/12/2026) tras el AI Search Grader.",
+  "enfoque": "Por qué una IA puede dar un horario, una dirección, un teléfono o un nombre equivocado (datos contradictorios entre la web, Google Business, directorios antiguos y redes; datos estructurados mal puestos; páginas viejas) y el plan para corregirlo: inventario de dónde aparece el negocio, unificar nombre, dirección y teléfono, corregir datos estructurados, actualizar directorios, usar los canales de comentarios de cada asistente. Sin nombrar clientes reales. Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
+  "instrucciones": "Por qué una IA puede dar un horario, una dirección, un teléfono o un nombre equivocado (datos contradictorios entre la web, Google Business, directorios antiguos y redes; datos estructurados mal puestos; páginas viejas) y el plan para corregirlo: inventario de dónde aparece el negocio, unificar nombre, dirección y teléfono, corregir datos estructurados, actualizar directorios, usar los canales de comentarios de cada asistente. Sin nombrar clientes reales. Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
+  "manual": true,
+  "estado": "pendiente"
+ },
+ {
+  "slug": "robots-de-ia-gptbot-bloquear-o-permitir",
+  "keyword": "robots de ia gptbot bloquear o permitir",
+  "secundarias": [
+   "que es gptbot",
+   "bloquear robots de ia en mi web",
+   "robots.txt chatgpt"
+  ],
+  "titulo_fijo": "Robots de IA en tu web: ¿bloquearlos o dejarlos entrar?",
+  "titulo_seo_fijo": "Robots de IA en tu web: ¿bloquearlos o dejarlos entrar?",
+  "intencion": "informativa",
+  "etapa": "descubrimiento",
+  "cluster": "geo-ia",
+  "prioridad": 96,
+  "por_que": "Cluster educativo de GEO pedido por el dueño (10/12/2026) tras el AI Search Grader.",
+  "enfoque": "Qué son GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot y Google-Extended (con la documentación oficial de cada empresa), la diferencia entre robots de entrenamiento y robots de búsqueda, qué conviene a un negocio local que quiere clientes, cómo se controla en robots.txt y por qué no basta: cuenta la experiencia propia de cresco.es con la protección de bots de Cloudflare (está en los hechos de la empresa). Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
+  "instrucciones": "Qué son GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot y Google-Extended (con la documentación oficial de cada empresa), la diferencia entre robots de entrenamiento y robots de búsqueda, qué conviene a un negocio local que quiere clientes, cómo se controla en robots.txt y por qué no basta: cuenta la experiencia propia de cresco.es con la protección de bots de Cloudflare (está en los hechos de la empresa). Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
+  "manual": true,
+  "estado": "pendiente"
+ },
+ {
+  "slug": "datos-estructurados-negocio-local",
+  "keyword": "datos estructurados negocio local",
+  "secundarias": [
+   "schema localbusiness",
+   "marcado schema para negocios",
+   "json-ld negocio local"
+  ],
+  "titulo_fijo": "Datos estructurados para negocios locales: qué son y cuáles usar",
+  "titulo_seo_fijo": "Datos estructurados para negocios locales: guía sencilla",
+  "intencion": "informativa",
+  "etapa": "descubrimiento",
+  "cluster": "geo-ia",
+  "prioridad": 95,
+  "por_que": "Cluster educativo de GEO pedido por el dueño (10/12/2026) tras el AI Search Grader.",
+  "enfoque": "Qué son los datos estructurados (schema.org, JSON-LD) explicado sin jerga, para qué sirven en Google y en las IA, cuáles tiene sentido usar en un negocio local (LocalBusiness o el tipo concreto, dirección, horario, teléfono, sameAs a perfiles oficiales, FAQ con matices), errores típicos (datos que no coinciden con la web, nombre mal escrito, copiar plantillas) y cómo comprobarlos con las herramientas oficiales de Google y schema.org. Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
+  "instrucciones": "Qué son los datos estructurados (schema.org, JSON-LD) explicado sin jerga, para qué sirven en Google y en las IA, cuáles tiene sentido usar en un negocio local (LocalBusiness o el tipo concreto, dirección, horario, teléfono, sameAs a perfiles oficiales, FAQ con matices), errores típicos (datos que no coinciden con la web, nombre mal escrito, copiar plantillas) y cómo comprobarlos con las herramientas oficiales de Google y schema.org. Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
+  "manual": true,
+  "estado": "pendiente"
+ },
+ {
+  "slug": "que-es-llms-txt",
+  "keyword": "que es llms.txt",
+  "secundarias": [
+   "llms.txt para que sirve",
+   "archivo llms.txt web"
+  ],
+  "titulo_fijo": "Qué es llms.txt y si tu negocio lo necesita",
+  "titulo_seo_fijo": "Qué es llms.txt y si tu negocio local lo necesita",
+  "intencion": "informativa",
+  "etapa": "descubrimiento",
+  "cluster": "geo-ia",
+  "prioridad": 94,
+  "por_que": "Cluster educativo de GEO pedido por el dueño (10/12/2026) tras el AI Search Grader.",
+  "enfoque": "Qué es el archivo llms.txt (propuesta de llmstxt.org), qué contiene, qué asistentes dicen usarlo y cuáles no lo han confirmado (con fuentes; si no hay confirmación oficial, dilo), y una opinión clara sobre si a un negocio local le compensa: cuesta poco, pero no sustituye a tener los datos claros en la web. Incluye un ejemplo breve de llms.txt para un negocio ficticio, marcado como ejemplo. Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
+  "instrucciones": "Qué es el archivo llms.txt (propuesta de llmstxt.org), qué contiene, qué asistentes dicen usarlo y cuáles no lo han confirmado (con fuentes; si no hay confirmación oficial, dilo), y una opinión clara sobre si a un negocio local le compensa: cuesta poco, pero no sustituye a tener los datos claros en la web. Incluye un ejemplo breve de llms.txt para un negocio ficticio, marcado como ejemplo. Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
+  "manual": true,
+  "estado": "pendiente"
+ },
+ {
   "slug": "como-salir-en-chatgpt-negocio-local",
   "keyword": "como salir en chatgpt negocio local",
   "secundarias": [
@@ -49,7 +165,8 @@
   "prioridad": 88,
   "por_que": "Tema en auge: las pymes saben que ChatGPT existe pero ignoran cómo Perplexity y Gemini citan fuentes web locales; poca competencia en Google España con enfoque práctico.",
   "enfoque": "Guía práctica de optimización de datos estructurados, respuestas concisas y menciones locales para motores generativos (GEO), enlazando al servicio de agentes de IA de Cresco.",
-  "estado": "pendiente"
+  "estado": "convertido_en_encargo",
+  "motivo": "absorbido por el cluster GEO (solapaba con «cómo salir en ChatGPT»)"
  },
  {
   "slug": "cuanto-tarda-una-web-en-salir-en-google",
