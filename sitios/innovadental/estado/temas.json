@@ -46,7 +46,8 @@
     "prioridad": 85,
     "por_que": "GSC muestra 'protesis dentales coruña' (pos. 7.3, 205 imp.) y 'protesico dental coruña' (pos. 7.1 y 8.8, casi 200 imp combinadas) apuntando directamente a la home con 0 clics. Una landing/artículo transaccional específico captará a clínicas locales y odontólogos de A Coruña y Culleredo.",
     "enfoque": "Página de destino editorializada para el profesional: por qué elegir un laboratorio de proximidad técnica en O Burgo (Culleredo), recogida y entrega rápida en comarca de A Coruña, asesoramiento telefónico caso a caso con Luis y soporte en software de implantes.",
-    "estado": "pendiente"
+    "estado": "repetido",
+    "motivo": "«protesis de zirconio sobre implantes dentales» ya da 57 impresiones a https://innovadental.net/es/blog/protesis-protocolo-circona-guia"
   },
   {
     "slug": "dientes-phonares-vs-dientes-resina-convencional",
@@ -62,7 +63,7 @@
     "prioridad": 81,
     "por_que": "Innovadental utiliza Phonares de Ivoclar para barras Toronto y Blender. Las clínicas suelen dudar entre pagar el sobrecoste de dientes de composite nanohíbridos frente al acrílico tradicional en rehabilitaciones sobre implantes con antagonistas duros.",
     "enfoque": "Análisis comparativo de desgaste abrasivo, pérdida de dimensión vertical y biocompatibilidad con mucosa periimplantaria en prótesis híbridas y sobredentaduras, justificando la longevidad del caso ante el paciente.",
-    "estado": "pendiente"
+    "estado": "publicado"
   },
   {
     "slug": "disilicato-de-litio-en-molares-limites-indicaciones",

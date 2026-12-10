@@ -328,6 +328,24 @@
         "publicado": "2026-12-08",
         "url": "https://innovadental.net/es/blog/protesis-inmediata-digital-protocolo-paso-a-paso",
         "sitio": "innovadental"
+      },
+      {
+        "slug": "que-es-el-geo-como-se-mide",
+        "brazo": "A",
+        "estrato": "cresco:geo-ia",
+        "prioridad": 100,
+        "publicado": "2026-12-10",
+        "url": "https://cresco.es/blog/que-es-el-geo-como-se-mide",
+        "sitio": "cresco"
+      },
+      {
+        "slug": "dientes-phonares-vs-dientes-resina-convencional",
+        "brazo": "B",
+        "estrato": "innovadental:removible-digital",
+        "prioridad": 81,
+        "publicado": "2026-12-10",
+        "url": "https://innovadental.net/es/blog/dientes-phonares-vs-dientes-resina-convencional",
+        "sitio": "innovadental"
       }
     ]
   },
