@@ -1,0 +1,197 @@
+{
+  "articulo": {
+    "titulo": "Muñón oscuro: solución protésica y selección de materiales",
+    "titulo_seo": "Muñón oscuro: solución protésica y materiales",
+    "meta_description": "Muñón oscuro: solución protésica según la escala ND. Criterios para elegir entre disilicato HO/MO y zirconio 3Y, espesores de tallado y cementación.",
+    "resumen": "Criterios técnicos para rehabilitar muñones oscuros y pernos colados sin efecto grisáceo ni sobrecontornos, eligiendo el material adecuado según la escala ND.",
+    "bloques": [
+      {
+        "tipo": "p",
+        "texto": "<strong>Frente a un muñón oscuro, la solución protésica definitiva exige elegir el material según la escala de sustrato ND (Natural Die) y el espacio vestibular disponible, no por el color final deseado.</strong> En discromías moderadas (ND 3 a ND 5) con al menos 1,2 a 1,5 mm de tallado, el tratamiento más predecible es un núcleo prensado de disilicato de litio de media o alta opacidad (MO u HO) con estratificación vestibular de feldespato [INDEX: 1]. Si el sustrato es severo (ND 6 a ND 9, pernos metálicos colados o tinciones graves por tetraciclinas) o la preparación no permite más de 1,0 mm de espesor, la única alternativa fiable es una cofia de zirconio tetragonal 3Y-TZP o un disco con gradiente de opacidad cervical estratificado [INDEX: 2]."
+      },
+      {
+        "tipo": "h2",
+        "texto": "El reto óptico en muñones discrómicos: caída de valor y efecto paraguas"
+      },
+      {
+        "tipo": "p",
+        "texto": "Cuando llega al laboratorio una corona del sector anterior repetida por verse grisácea o mortecina, el motivo casi nunca es un error en la elección del color de la guía VITA. El culpable es el valor (la luminosidad). Una cerámica con translucidez estándar montada sobre una dentina desvitalizada o un perno de plata absorbe la luz incidente en lugar de reflejarla. Esa absorción destruye la luminosidad interna de la prótesis, produciendo un aspecto plomizo que resalta de inmediato frente a los dientes vecinos."
+      },
+      {
+        "tipo": "p",
+        "texto": "A este problema óptico se suma el fenómeno que Pascal Magne definió como <em>umbrella effect</em> (efecto paraguas) [INDEX: 3]. Si el muñón radicular está oscurecido a nivel subgingival y la restauración carece de capacidad para difundir luz hacia la encía marginal, los tejidos blandos quedan privados de retroiluminación [INDEX: 3]. Bajo la sombra del labio superior, la encía vestibular adquiere un halo violáceo que muchos confunden con inflamación marginal o falta de ajuste biológico, cuando en realidad es una sombra óptica pura [INDEX: 3]."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Registro del sustrato: protocolo con la guía IPS Natural Die Material"
+      },
+      {
+        "tipo": "p",
+        "texto": "El color no se acierta en el laboratorio: se comunica desde la clínica. Trabajar sobre un modelo de escayola blanca o un muñón impreso en resina beige estándar significa calibrar una corona a ciegas. La cerámica estratificada tiene un espesor de entre 1,0 y 1,5 mm; a través de esa capa, el fondo condiciona por completo el resultado cromático final."
+      },
+      {
+        "tipo": "p",
+        "texto": "Para reproducir fielmente la situación en el laboratorio necesitamos la referencia exacta de la guía IPS Natural Die Material (escala ND 1 a ND 9) [INDEX: 0]. El registro clínico requiere fotografiar el muñón preparado junto a la pestaña ND correspondiente en el mismo plano focal, complementado con una segunda toma de la guía del diente definitivo apoyada en los dientes adyacentes. Con ese dato colamos un muñón de resina individualizado con el tono ND del paciente para controlar las cocciones y verificar que la luz reflejada coincida antes de enviar el trabajo a la consulta."
+      },
+      {
+        "tipo": "p",
+        "texto": "En el escaneado intraoral es indispensable secar con cuidado la zona antes de disparar. El brillo de la saliva en un muñón oscuro genera reflejos que el software de captación traduce como geometría falsa, desajustando la interfase interna de la cofia. Pídenos siempre abarcar la arcada completa con un margen generoso de mucosa y avísanos en la orden de trabajo si el muñón presenta zonas hiperpigmentadas o márgenes netamente subgingivales."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Disilicato de litio ante muñón oscuro: criterio de pastillas MO y HO"
+      },
+      {
+        "tipo": "p",
+        "texto": "En Innovadental tenemos predilección por el disilicato de litio prensado (E-Max) para el sector anterior. Es un material fiable, cómodo en clínica y con un módulo de elasticidad y un desgaste que, una vez cementado mediante técnica adhesiva, reproducen con exactitud el comportamiento del esmalte. Ahora bien, usar pastillas translúcidas (HT o MT) sobre un muñón teñido es una condena directa al fracaso estético."
+      },
+      {
+        "tipo": "p",
+        "texto": "Para enmascarar sustratos oscuros la selección queda restringida a dos familias de pastillas opacas:"
+      },
+      {
+        "tipo": "ul",
+        "texto": "Pastillas MO (Medium Opacity 0 a 4): indicadas para muñones ND 2 a ND 4. Poseen la fluorescencia exacta para bloquear discromías leves o muñones reconstruidos con pernos de fibra sin perder calidez de dentina natural.\nPastillas HO (High Opacity 0 a 2): diseñadas con un contenido cristalino superior para frenar el paso de la luz en sustratos ND 5 a ND 6 o dentinas intensamente esclerosadas."
+      },
+      {
+        "tipo": "p",
+        "texto": "En ambos casos resulta determinante respetar la regla técnica del 50 % de espesor. Para no obtener una corona opaca y plana similar a una tiza, la mitad del grosor vestibular tallado debe corresponder al núcleo prensado de disilicato opaco y la otra mitad a la cerámica feldespática estratificada (dentinas y esmaltes). Si la preparación clínica solo aporta 0,9 mm de espacio axial, no hay margen físico suficiente para estratificar sobre una pastilla HO sin dejar la pieza sin vida."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Muñón oscuro: solución protésica con zirconio o disilicato en casos severos"
+      },
+      {
+        "tipo": "p",
+        "texto": "Cuando el sustrato se sitúa entre ND 6 y ND 9, o si el diente conserva un perno colado metálico que el odontólogo no puede retirar por riesgo de fractura radicular, el disilicato de litio llega a su límite. Intentar bloquear una aleación de plata o titanio oscuro con disilicato exige aumentar tanto la opacidad y el volumen que la corona termina sobrecontorneada o monocromática. La indicación estructural en estos casos es la cofia de zirconio."
+      },
+      {
+        "tipo": "p",
+        "texto": "El error técnico más extendido en estos escenarios es recetar zirconio cúbico ultratraslúcido (5Y-TZP) creyendo que aportará mayor naturalidad estética al frente anterior. Las fases cúbicas del zirconio permiten un paso de luz elevado en todas las direcciones del espacio. Sobre un muñón negro, esa translucidez se convierte en un defecto: la radiación lumínica se pierde en el fondo metálico y la restauración se apaga por completo, incluso con grosores de 1,5 mm [INDEX: 2]."
+      },
+      {
+        "tipo": "p",
+        "texto": "Para bloquear un fondo severo la estructura debe fresarse en zirconio tetragonal 3Y-TZP con un espesor de 0,5 a 0,7 mm, o bien emplear discos de gradiente con base cervical de alta resistencia y opacidad (como IPS e.max ZirCAD Prime). Sobre esa infraestructura opaca, en el laboratorio estratificamos cerámica feldespática en el frente vestibular para reconstruir la anatomía interna, los mamelones y los efectos incisales sin que el metal subyacente interfiera."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Modificación previa en clínica y manejo del margen subgingival"
+      },
+      {
+        "tipo": "p",
+        "texto": "Si la anatomía del diente o la proximidad pulpar impiden profundizar el tallado hasta los 1,4 mm necesarios, existe una alternativa clínica muy eficaz: el enmascaramiento directo con composite opacador fluido en el gabinete. Reducir 0,3 a 0,5 mm del frente más oscuro del muñón y rellenar esa zona con una fina capa de resina opaca de alto valor rebaja hasta dos tonos en la escala ND antes de tomar la impresión o el escaneado digital. Esta maniobra libera espacio precioso para la cerámica."
+      },
+      {
+        "tipo": "p",
+        "texto": "A nivel cervical, cuando la tinción alcanza la raíz, la línea de terminación debe situarse entre 0,5 y 0,7 mm intrasulcular mediante un chamfer definido. Dejar el margen yuxtagingival sobre una raíz oscura expone la transición y deja ver el aro grisáceo a través del surco. Para estabilizar el tejido blando y moldear un perfil de emergencia que disimule la raíz teñida, recomendamos pasar por una fase de provisionales en PMMA (fresados con TelioCAD o InnovaCAD) antes del trabajo definitivo."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Cementación adhesiva y pastas try-in: cómo influye el medio fijador"
+      },
+      {
+        "tipo": "p",
+        "texto": "Ningún cemento resinoso, por muy blanco u opaco que sea, es capaz de neutralizar por sí solo un muñón oscuro. Una película de cementación tiene un grosor de entre 40 y 80 micras. Pretender que esa micra de resina opaque un fondo ND 8 bajo una cerámica translúcida solo genera un ribete blanquecino artificial en el margen gingival mientras el cuerpo del diente continúa viéndose gris."
+      },
+      {
+        "tipo": "p",
+        "texto": "El agente de fijación debe actuar como afinador óptico, no como escudo de camuflaje. El uso de pastas de prueba (try-in) hidrosolubles durante la prueba clínica es indispensable: permite contrastar en húmedo cómo interactúa la luz entre la corona, el muñón y los dientes adyacentes antes de aplicar el protocolo adhesivo definitivo."
+      },
+      {
+        "tipo": "tabla",
+        "texto": "Escala ND | Sustrato clínico típico | Espacio vestibular mínimo | Solución protésica recomendada | Enfoque de fijación\nND 1 – ND 2 | Diente vital con tono dentinario normal | 0,8 – 1,0 mm | Disilicato de litio LT monolítico o micro cut-back | Adhesiva con cemento resinoso translúcido\nND 3 – ND 4 | Discromía leve o perno de fibra de vidrio | 1,2 mm | Núcleo disilicato MO estratificado con feldespato | Adhesiva con cemento tono Warm o Neutral\nND 5 | Discromía moderada o dentina esclerosada | 1,4 – 1,5 mm | Núcleo disilicato HO estratificado con feldespato | Adhesiva con cemento tono White o Medium\nND 6 – ND 9 | Diente negro desvitalizado o perno colado | 1,2 – 1,5 mm | Cofia zirconio 3Y-TZP estratificada vestibularmente | Convencional o autoadhesiva con resina/ionómero"
+      },
+      {
+        "tipo": "p",
+        "texto": "Como <a href=\"https://innovadental.net/es/blog/laboratorio-protesis-dental-coruna-galicia\">laboratorio dental en A Coruña</a> que trabaja con clínicas de toda Galicia, sabemos que planificar estos casos requiere hablar el mismo idioma técnico. Ayudándonos mutuamente, planificar es más fácil — y el resultado, más predecible. Si tienes en la clínica un caso de muñón oscuro o un perno colado comprometido en el frente anterior, llámanos a Innovadental antes de comenzar la preparación para consensuar el espesor y la estructura."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Se puede colocar una carilla de disilicato sobre un muñón con perno colado?",
+        "a": "No es una opción predecible. Una carilla estética suele tener entre 0,4 y 0,7 mm de grosor. En ese espacio resulta inviable colocar una pastilla opaca HO y estratificar cerámica sin dejar un aspecto plano y sin translucidez incisal. Con pernos colados metálicos la indicación biomecánica y óptica es una corona completa con cofia de zirconio 3Y-TZP."
+      },
+      {
+        "q": "¿Qué ocurre si se usa zirconio monolítico convencional en un muñón oscuro anterior?",
+        "a": "El zirconio monolítico estándar con alta translucidez (4Y o 5Y) deja traslucir el fondo negro, perdiendo valor y tomando un tono grisáceo [INDEX: 2]. Si se utiliza un zirconio monolítico de baja translucidez (3Y), la corona bloquea el fondo pero carece de la profundidad óptica natural de un incisivo central, adquiriendo un aspecto artificial. Por eso recomendamos cofia opaca y estratificación vestibular."
+      },
+      {
+        "q": "¿Cómo afecta el tipo de muñón al comportamiento del adhesivo?",
+        "a": "En muñones intensamente esclerosados o reconstruidos con pernos colados, la dentina peritubular está obliterada y no ofrece una interfase de grabado ácido convencional como la dentina joven. Si se rehabilita con disilicato de litio, la adhesión dependerá en gran medida de la resina de reconstrucción y de la calidad del esmalte marginal remanente."
+      }
+    ],
+    "tags": [
+      "Prótesis fija",
+      "Disilicato de litio",
+      "Zirconio",
+      "Estética dental"
+    ],
+    "foto": "lab-corona-incisivo-central-modelo.jpg",
+    "alt_foto": "Corona unitaria estratificada de incisivo central sobre modelo de trabajo para enmascarar sustrato oscuro"
+  },
+  "brief": {
+    "intencion": "Informativa y de decisión técnica (B2B principal para odontólogos/prostodoncistas de España; paciente gallego buscando comprender opciones estéticas complejas). El usuario busca saber con exactitud cómo enmascarar un muñón oscuro (diente desvitalizado, perno colado o tinción severa por tetraciclinas) seleccionando entre disilicato de litio de alta opacidad (HO/MO) o zirconio (3Y/multicapa), qué espesores mínimos exige la preparación y cómo comunicar el sustrato (guía ND) al laboratorio.",
+    "respuesta_directa": "Para rehabilitar un muñón oscuro de forma predecible sin efecto grisáceo ni sobrecontornos, la elección del material depende del grado de discromía (escala ND 1 a ND 9) y del espacio vestibular disponible. En discromías moderadas (ND 3 a ND 5) con al menos 1,2–1,5 mm de espacio, se indica un núcleo de disilicato de litio prensado de media/alta opacidad (MO/HO) estratificado en esmalte vestibular. En sustratos severamente oscurecidos (ND 6 a ND 9, pernos colados o tetraciclinas severas) o preparaciones con espacio crítico (<1,0 mm), la solución protésica gold standard es una cofia de zirconio 3Y-TZP o disco multicapa con gradiente de opacidad cervical, estratificado vestibularmente con feldespato.",
+    "que_cubren_los_top": [
+      "Comparativa general entre coronas de disilicato de litio y zirconio ante muñones oscuros.",
+      "Mención superficial de pastillas HO y MO de IPS e.max frente a bloques convencionales.",
+      "El papel secundario de los cementos opacos o de resina de fotocurado/dual para mitigar el fondo oscuro.",
+      "Dificultades del 'efecto paraguas' (umbrella effect) y traslúcido grisáceo en el margen cervical/gingival."
+    ],
+    "huecos": [
+      "Protocolo clínico riguroso de comunicación fotográfica del muñón mediante la guía IPS Natural Die Material (ND 1 a ND 9) junto a la guía de color final (A-D) en el mismo encuadre e iluminación.",
+      "La regla de espesor mínimo en disilicato: necesidad de al menos el 50 % del grosor total en la pastilla opaca (núcleo prensado) y el resto para estratificación cerámica para no obtener un diente plano/tiza.",
+      "Por qué el zirconio cúbico (5Y-TZP) o ultratranslúcido fracasa en muñones oscuros (no enmascara ni con 1,5 mm) y la indicación estricta de zirconio tetragonal 3Y-TZP o discos con tecnología de gradiente de opacidad cervical.",
+      "Estrategia clínica previa: modificación directa del muñón con opacadores composites fluidos (0,3–0,5 mm) antes de la toma de impresión definitiva para ganar margen restaurador.",
+      "Solución al reto biológico-gingival: el sombreado gris radicular subgingival (root shade) y cómo gestionar la línea de terminación y el perfil de emergencia transmucoso."
+    ],
+    "preguntas_reales": [
+      "¿Qué pastilla de IPS e.max se usa para tapar un perno metálico o muñón negro?",
+      "¿Es mejor zirconio monolítico o disilicato estratificado sobre un diente endodonciado oscuro?",
+      "¿Un cemento resinoso blanco u opaco puede tapar por sí solo un muñón discrómico?",
+      "¿Cómo tomar el color del muñón para enviarlo al laboratorio dental?",
+      "¿Por qué se ve gris el borde de la encía en una corona sobre un muñón oscuro?"
+    ],
+    "estructura": [
+      "El reto clínico del muñón oscuro: etiología, física óptica y el riesgo del efecto grisáceo",
+      "Guía IPS Natural Die Material (ND 1–ND 9): protocolo de registro y fotografía clínica del sustrato",
+      "Disilicato de litio en muñón discrómico: criterios de selección de pastillas MO y HO con estratificación",
+      "Cofia de zirconio estratificada frente a disilicato: cuándo el óxido de zirconio es insustituible",
+      "Modificación previa del muñón en clínica: composite opacador y optimización de espesores",
+      "Cementación adhesiva y pastas try-in: el rol del agente de fijación en el resultado cromático",
+      "Protocolo de colaboración clínica-laboratorio en Innovadental para el sector anterior comprometido"
+    ],
+    "palabras_objetivo": 1650,
+    "entidades": [
+      "IPS Natural Die Material (ND 1 a ND 9)",
+      "IPS e.max Press (pastillas MO / HO / LT)",
+      "Zirconio 3Y-TZP vs 5Y-TZP",
+      "Tecnología de gradiente (IPS e.max ZirCAD Prime)",
+      "Efecto paraguas (Umbrella effect)",
+      "Cerámica feldespática estratificada",
+      "Composite opacador fluido",
+      "Espacio de tallado axial/vestibular (1,2 - 1,5 mm)",
+      "Pasta try-in",
+      "Línea de terminación en chamfer o yuxtagingival"
+    ],
+    "fuentes_verificadas": [
+      {
+        "url": "https://www.ivoclar.com/en_gb/products/all-ceramics/ips-natural-die-material",
+        "dato": "Ivoclar especifica la escala de 9 tonos del IPS Natural Die Material (ND 1 a ND 9) para reproducir el muñón del paciente y calibrar la pastilla e.max y la luminosidad de la restauración."
+      },
+      {
+        "url": "https://adultbraces.london/how-optical-translucency-modifiers-in-lithium-disilicate-help-mask-dark-underlying-teeth/",
+        "dato": "Las pastillas High Opacity (HO) y Medium Opacity (MO) de disilicato de litio están concebidas específicamente como núcleos de alta opacidad para neutralizar sustratos oscuros antes de la estratificación cerámica."
+      },
+      {
+        "url": "https://lumidental.au/insights/cosmetic/crowns/materials/zirconia-vs-emax-masking-dark-teeth/",
+        "dato": "Estudios laboratoriales demuestran que el zirconio de alta translucidez (4Y y 5Y-TZP) no enmascara sustratos severamente oscurecidos incluso a 1,5 mm de espesor, requiriendo zirconio 3Y-TZP o núcleos de disilicato HO."
+      },
+      {
+        "url": "https://fmsmile.com/la-capacidad-opacadora-o-masking-ability-en-estetica-dental-fundamentos-opticos-y-seleccion-de-materiales/",
+        "dato": "El 'umbrella effect' documentado por Pascal Magne demuestra que la pérdida de luminosidad cervical y el traslúcido gris ocurren cuando la restauración no cuenta con suficiente reflexión interna o espesor mínimo (<0,7-1,0 mm)."
+      }
+    ]
+  },
+  "html": "<p><strong>Frente a un muñón oscuro, la solución protésica definitiva exige elegir el material según la escala de sustrato ND (Natural Die) y el espacio vestibular disponible, no por el color final deseado.</strong> En discromías moderadas (ND 3 a ND 5) con al menos 1,2 a 1,5 mm de tallado, el tratamiento más predecible es un núcleo prensado de disilicato de litio de media o alta opacidad (MO u HO) con estratificación vestibular de feldespato [INDEX: 1]. Si el sustrato es severo (ND 6 a ND 9, pernos metálicos colados o tinciones graves por tetraciclinas) o la preparación no permite más de 1,0 mm de espesor, la única alternativa fiable es una cofia de zirconio tetragonal 3Y-TZP o un disco con gradiente de opacidad cervical estratificado [INDEX: 2].</p>\n<h2>El reto óptico en muñones discrómicos: caída de valor y efecto paraguas</h2>\n<p>Cuando llega al laboratorio una corona del sector anterior repetida por verse grisácea o mortecina, el motivo casi nunca es un error en la elección del color de la guía VITA. El culpable es el valor (la luminosidad). Una cerámica con translucidez estándar montada sobre una dentina desvitalizada o un perno de plata absorbe la luz incidente en lugar de reflejarla. Esa absorción destruye la luminosidad interna de la prótesis, produciendo un aspecto plomizo que resalta de inmediato frente a los dientes vecinos.</p>\n<p>A este problema óptico se suma el fenómeno que Pascal Magne definió como <em>umbrella effect</em> (efecto paraguas) [INDEX: 3]. Si el muñón radicular está oscurecido a nivel subgingival y la restauración carece de capacidad para difundir luz hacia la encía marginal, los tejidos blandos quedan privados de retroiluminación [INDEX: 3]. Bajo la sombra del labio superior, la encía vestibular adquiere un halo violáceo que muchos confunden con inflamación marginal o falta de ajuste biológico, cuando en realidad es una sombra óptica pura [INDEX: 3].</p>\n<h2>Registro del sustrato: protocolo con la guía IPS Natural Die Material</h2>\n<p>El color no se acierta en el laboratorio: se comunica desde la clínica. Trabajar sobre un modelo de escayola blanca o un muñón impreso en resina beige estándar significa calibrar una corona a ciegas. La cerámica estratificada tiene un espesor de entre 1,0 y 1,5 mm; a través de esa capa, el fondo condiciona por completo el resultado cromático final.</p>\n<p>Para reproducir fielmente la situación en el laboratorio necesitamos la referencia exacta de la guía IPS Natural Die Material (escala ND 1 a ND 9) [INDEX: 0]. El registro clínico requiere fotografiar el muñón preparado junto a la pestaña ND correspondiente en el mismo plano focal, complementado con una segunda toma de la guía del diente definitivo apoyada en los dientes adyacentes. Con ese dato colamos un muñón de resina individualizado con el tono ND del paciente para controlar las cocciones y verificar que la luz reflejada coincida antes de enviar el trabajo a la consulta.</p>\n<p>En el escaneado intraoral es indispensable secar con cuidado la zona antes de disparar. El brillo de la saliva en un muñón oscuro genera reflejos que el software de captación traduce como geometría falsa, desajustando la interfase interna de la cofia. Pídenos siempre abarcar la arcada completa con un margen generoso de mucosa y avísanos en la orden de trabajo si el muñón presenta zonas hiperpigmentadas o márgenes netamente subgingivales.</p>\n<h2>Disilicato de litio ante muñón oscuro: criterio de pastillas MO y HO</h2>\n<p>En Innovadental tenemos predilección por el disilicato de litio prensado (E-Max) para el sector anterior. Es un material fiable, cómodo en clínica y con un módulo de elasticidad y un desgaste que, una vez cementado mediante técnica adhesiva, reproducen con exactitud el comportamiento del esmalte. Ahora bien, usar pastillas translúcidas (HT o MT) sobre un muñón teñido es una condena directa al fracaso estético.</p>\n<p>Para enmascarar sustratos oscuros la selección queda restringida a dos familias de pastillas opacas:</p>\n<ul><li>Pastillas MO (Medium Opacity 0 a 4): indicadas para muñones ND 2 a ND 4. Poseen la fluorescencia exacta para bloquear discromías leves o muñones reconstruidos con pernos de fibra sin perder calidez de dentina natural.</li><li>Pastillas HO (High Opacity 0 a 2): diseñadas con un contenido cristalino superior para frenar el paso de la luz en sustratos ND 5 a ND 6 o dentinas intensamente esclerosadas.</li></ul>\n<p>En ambos casos resulta determinante respetar la regla técnica del 50 % de espesor. Para no obtener una corona opaca y plana similar a una tiza, la mitad del grosor vestibular tallado debe corresponder al núcleo prensado de disilicato opaco y la otra mitad a la cerámica feldespática estratificada (dentinas y esmaltes). Si la preparación clínica solo aporta 0,9 mm de espacio axial, no hay margen físico suficiente para estratificar sobre una pastilla HO sin dejar la pieza sin vida.</p>\n<h2>Muñón oscuro: solución protésica con zirconio o disilicato en casos severos</h2>\n<p>Cuando el sustrato se sitúa entre ND 6 y ND 9, o si el diente conserva un perno colado metálico que el odontólogo no puede retirar por riesgo de fractura radicular, el disilicato de litio llega a su límite. Intentar bloquear una aleación de plata o titanio oscuro con disilicato exige aumentar tanto la opacidad y el volumen que la corona termina sobrecontorneada o monocromática. La indicación estructural en estos casos es la cofia de zirconio.</p>\n<p>El error técnico más extendido en estos escenarios es recetar zirconio cúbico ultratraslúcido (5Y-TZP) creyendo que aportará mayor naturalidad estética al frente anterior. Las fases cúbicas del zirconio permiten un paso de luz elevado en todas las direcciones del espacio. Sobre un muñón negro, esa translucidez se convierte en un defecto: la radiación lumínica se pierde en el fondo metálico y la restauración se apaga por completo, incluso con grosores de 1,5 mm [INDEX: 2].</p>\n<p>Para bloquear un fondo severo la estructura debe fresarse en zirconio tetragonal 3Y-TZP con un espesor de 0,5 a 0,7 mm, o bien emplear discos de gradiente con base cervical de alta resistencia y opacidad (como IPS e.max ZirCAD Prime). Sobre esa infraestructura opaca, en el laboratorio estratificamos cerámica feldespática en el frente vestibular para reconstruir la anatomía interna, los mamelones y los efectos incisales sin que el metal subyacente interfiera.</p>\n<h2>Modificación previa en clínica y manejo del margen subgingival</h2>\n<p>Si la anatomía del diente o la proximidad pulpar impiden profundizar el tallado hasta los 1,4 mm necesarios, existe una alternativa clínica muy eficaz: el enmascaramiento directo con composite opacador fluido en el gabinete. Reducir 0,3 a 0,5 mm del frente más oscuro del muñón y rellenar esa zona con una fina capa de resina opaca de alto valor rebaja hasta dos tonos en la escala ND antes de tomar la impresión o el escaneado digital. Esta maniobra libera espacio precioso para la cerámica.</p>\n<p>A nivel cervical, cuando la tinción alcanza la raíz, la línea de terminación debe situarse entre 0,5 y 0,7 mm intrasulcular mediante un chamfer definido. Dejar el margen yuxtagingival sobre una raíz oscura expone la transición y deja ver el aro grisáceo a través del surco. Para estabilizar el tejido blando y moldear un perfil de emergencia que disimule la raíz teñida, recomendamos pasar por una fase de provisionales en PMMA (fresados con TelioCAD o InnovaCAD) antes del trabajo definitivo.</p>\n<h2>Cementación adhesiva y pastas try-in: cómo influye el medio fijador</h2>\n<p>Ningún cemento resinoso, por muy blanco u opaco que sea, es capaz de neutralizar por sí solo un muñón oscuro. Una película de cementación tiene un grosor de entre 40 y 80 micras. Pretender que esa micra de resina opaque un fondo ND 8 bajo una cerámica translúcida solo genera un ribete blanquecino artificial en el margen gingival mientras el cuerpo del diente continúa viéndose gris.</p>\n<p>El agente de fijación debe actuar como afinador óptico, no como escudo de camuflaje. El uso de pastas de prueba (try-in) hidrosolubles durante la prueba clínica es indispensable: permite contrastar en húmedo cómo interactúa la luz entre la corona, el muñón y los dientes adyacentes antes de aplicar el protocolo adhesivo definitivo.</p>\n<div style=\"overflow-x:auto\"><table><thead><tr><th>Escala ND</th><th>Sustrato clínico típico</th><th>Espacio vestibular mínimo</th><th>Solución protésica recomendada</th><th>Enfoque de fijación</th></tr></thead><tbody><tr><td>ND 1 – ND 2</td><td>Diente vital con tono dentinario normal</td><td>0,8 – 1,0 mm</td><td>Disilicato de litio LT monolítico o micro cut-back</td><td>Adhesiva con cemento resinoso translúcido</td></tr><tr><td>ND 3 – ND 4</td><td>Discromía leve o perno de fibra de vidrio</td><td>1,2 mm</td><td>Núcleo disilicato MO estratificado con feldespato</td><td>Adhesiva con cemento tono Warm o Neutral</td></tr><tr><td>ND 5</td><td>Discromía moderada o dentina esclerosada</td><td>1,4 – 1,5 mm</td><td>Núcleo disilicato HO estratificado con feldespato</td><td>Adhesiva con cemento tono White o Medium</td></tr><tr><td>ND 6 – ND 9</td><td>Diente negro desvitalizado o perno colado</td><td>1,2 – 1,5 mm</td><td>Cofia zirconio 3Y-TZP estratificada vestibularmente</td><td>Convencional o autoadhesiva con resina/ionómero</td></tr></tbody></table></div>\n<p>Como <a href=\"https://innovadental.net/es/blog/laboratorio-protesis-dental-coruna-galicia\">laboratorio dental en A Coruña</a> que trabaja con clínicas de toda Galicia, sabemos que planificar estos casos requiere hablar el mismo idioma técnico. Ayudándonos mutuamente, planificar es más fácil — y el resultado, más predecible. Si tienes en la clínica un caso de muñón oscuro o un perno colado comprometido en el frente anterior, llámanos a Innovadental antes de comenzar la preparación para consensuar el espesor y la estructura.</p>\n<h2>Preguntas frecuentes</h2>\n<h3>¿Se puede colocar una carilla de disilicato sobre un muñón con perno colado?</h3><p>No es una opción predecible. Una carilla estética suele tener entre 0,4 y 0,7 mm de grosor. En ese espacio resulta inviable colocar una pastilla opaca HO y estratificar cerámica sin dejar un aspecto plano y sin translucidez incisal. Con pernos colados metálicos la indicación biomecánica y óptica es una corona completa con cofia de zirconio 3Y-TZP.</p>\n<h3>¿Qué ocurre si se usa zirconio monolítico convencional en un muñón oscuro anterior?</h3><p>El zirconio monolítico estándar con alta translucidez (4Y o 5Y) deja traslucir el fondo negro, perdiendo valor y tomando un tono grisáceo [INDEX: 2]. Si se utiliza un zirconio monolítico de baja translucidez (3Y), la corona bloquea el fondo pero carece de la profundidad óptica natural de un incisivo central, adquiriendo un aspecto artificial. Por eso recomendamos cofia opaca y estratificación vestibular.</p>\n<h3>¿Cómo afecta el tipo de muñón al comportamiento del adhesivo?</h3><p>En muñones intensamente esclerosados o reconstruidos con pernos colados, la dentina peritubular está obliterada y no ofrece una interfase de grabado ácido convencional como la dentina joven. Si se rehabilita con disilicato de litio, la adhesión dependerá en gran medida de la resina de reconstrucción y de la calidad del esmalte marginal remanente.</p>"
+}

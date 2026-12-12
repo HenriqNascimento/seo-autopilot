@@ -79,7 +79,8 @@
     "prioridad": 80,
     "por_que": "GSC tiene cientos de impresiones en 'corona de disilicato de litio' y 'protesis molares'. Los dentistas dudan constantemente si colocar E-Max en un primer o segundo molar por miedo a la fractura por flexión o si recurrir directamente al zirconio.",
     "enfoque": "Criterio de laboratorio sobre cuándo sí funciona el disilicato en sector posterior (adhesión a esmalte, espesor mínimo de 1-1.5 mm, tallado anatómico no lesivo) y cuándo Luis recomienda desviar el caso a zirconio monocasco translúcido.",
-    "estado": "pendiente"
+    "estado": "repetido",
+    "motivo": "«coronas de disilicato de litio» ya da 269 impresiones a https://innovadental.net/es/blog/disilicato-de-litio-para-coronas-dentales"
   },
   {
     "slug": "barra-toronto-vs-blender-fresada-sobredentaduras",
@@ -96,7 +97,8 @@
     "prioridad": 79,
     "por_que": "Continuación natural al post de 'sobredentadura locator vs barra'; clínicos con casos atróficos necesitan saber qué diseño específico de barra (Toronto, Blender fresada o barras fresadas con ataches axiales) optimiza la disipación de cargas parafuncionales.",
     "enfoque": "Análisis protésico directo: cómo partiendo de un encerado probado y aceptado, la barra fresada (tipo Toronto o Blender de Zim) neutraliza fuerzas transversales y alarga exponencialmente la vida útil de los ataches tipo O-ring frente a pilares individuales.",
-    "estado": "pendiente"
+    "estado": "repetido",
+    "motivo": "https://innovadental.net/es/blog/sobredentadura-locator-vs-barra-fresada: Existe canibalización de intención de búsqueda. El artículo publicado ya aborda exhaustivamente la biomecánica de la barra fresada frente a anclajes individuales/directos en sobredentaduras sobre implantes, cubriendo la neutra"
   },
   {
     "slug": "ferula-quirurgica-para-implante-unitario-flujo-clinica",
@@ -112,7 +114,8 @@
     "prioridad": 79,
     "por_que": "Mientras que las cirugías guiadas complejas ya tienen cobertura, las clínicas buscan si realmente compensa diseñar y encargar una guía 3D para una sola pieza en sector estético o molar adyacente a raíces complejas.",
     "enfoque": "Flujo simplificado de 1 implante dentosoportado: fusión de CBCT + STL de escaneo intraoral, colocación con ventana de inspección, control de angulación protésica y ahorro de tiempo de sillón para la clínica.",
-    "estado": "pendiente"
+    "estado": "repetido",
+    "motivo": "https://innovadental.net/es/blog/planificacion-guias-quirurgicas-cbct-stl: El artículo existente ya aborda el flujo digital de guías quirúrgicas mediante la fusión de CBCT y STL, su diseño 3D y el ajuste clínico para implantes, canibalizando la misma intención de búsqueda técnica."
   },
   {
     "slug": "dureza-resistencia-cromo-cobalto-fresado-sinterizado",
@@ -128,7 +131,8 @@
     "prioridad": 78,
     "por_que": "Aunque el zirconio es popular, en sectores posteriores con mínimo espacio interoclusal o pacientes con fuerte bruxismo el CrCo con recubrimiento cerámico Stile sigue siendo la alternativa de mayor resistencia a la flexión y coste controlado.",
     "enfoque": "Guía para clínicos sobre cuándo descartar cerámicas libres de metal en favor del cromo-cobalto sinterizado o fresado de precisión (BTI, Createch, Avinent), detallando espesores mínimos y compatibilidad térmica de la cerámica.",
-    "estado": "pendiente"
+    "estado": "repetido",
+    "motivo": "https://innovadental.net/es/blog/zircónia-vs-metal-cerámica-cuándo-usar-laboratorio-dental: El artículo existente ya aborda la decisión clínica entre metal-cerámica (cuyo núcleo estándar es cromo-cobalto) y zirconio/cerámica libre de metal, respondiendo a la misma intención de búsqueda sobre cuándo "
   },
   {
     "slug": "disilicato-de-litio-fresado-vs-inyectado",
@@ -160,7 +164,8 @@
     "prioridad": 77,
     "por_que": "Las férulas de descarga tradicionales requieren mucho tiempo de ajuste en clínica por sobremordidas o porosidades en la polimerización. Las férulas mecanizadas o impresas en resina biocompatible digital resuelven ese cuello de botella con articuladores virtuales.",
     "enfoque": "Cómo el flujo 100% digital con resinas de alta densidad reduce el tiempo de sillón a menos de 5 minutos de equilibrado, destacando la precisión del guiado canino y desoclusión posterior programada digitalmente.",
-    "estado": "pendiente"
+    "estado": "repetido",
+    "motivo": "https://innovadental.net/es/blog/ferula-de-descarga-digital-impresion-3d-vs-fresada: Canibaliza la intención de búsqueda sobre confección digital de férulas de descarga tipo Michigan. El artículo existente aborda las técnicas digitales (fresado PMMA vs resina 3D), materiales de resina y ajuste oclus"
   },
   {
     "slug": "diseno-de-sonrisa-dsd-del-mockup-al-encerado-definitivo",
@@ -208,7 +213,7 @@
     "prioridad": 76,
     "por_que": "Uno de los principales requisitos de Innovadental al recibir escaneos es 'avisar de muñones oscuros o márgenes subgingivales'. En clínica, una corona estética transparente montada sobre un muñón gris arruina el tratamiento estético.",
     "enfoque": "Protocolo para dientes discrómicos: selección de pastillas de disilicato de media/alta opacidad (MO/HO) vs casquetes de zirconio translúcido con estratificación vestibular, y guía de toma fotográfica del muñón (sustrato ND).",
-    "estado": "pendiente"
+    "estado": "publicado"
   },
   {
     "slug": "laboratorio-protesis-dental-galicia-envios-soporte-cadcam",

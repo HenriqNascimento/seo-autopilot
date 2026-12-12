@@ -712,5 +712,39 @@
     "publicado": "2026-12-10",
     "simulado": false,
     "borrador": false
+  },
+  {
+    "slug": "munon-oscuro-soluciones-ceramica-disilicato-zirconio",
+    "post_id": "537589578939",
+    "url": "https://innovadental.net/es/blog/munon-oscuro-soluciones-ceramica-disilicato-zirconio",
+    "titulo": "Muñón oscuro: solución protésica y selección de materiales",
+    "titulo_seo": "Muñón oscuro: solución protésica y materiales",
+    "meta_description": "Muñón oscuro: solución protésica según la escala ND. Criterios para elegir entre disilicato HO/MO y zirconio 3Y, espesores de tallado y cementación.",
+    "keyword": "munon oscuro solucion protesica",
+    "cluster": "protesis-fija",
+    "intencion": "procedimiento",
+    "etapa": "consideracion",
+    "prioridad": 76,
+    "palabras": 1523,
+    "h2": 6,
+    "tablas": 1,
+    "faq": 3,
+    "variante": {
+      "experimento": "longitud",
+      "brazo": "A",
+      "descripcion": "Extensión 1000-1300 palabras, directo al grano.",
+      "estrato": "innovadental:protesis-fija"
+    },
+    "foto": "lab-corona-incisivo-central-modelo.jpg",
+    "nota_editor": {
+      "utilidad": 10,
+      "rigor": 10,
+      "naturalidad": 10,
+      "seo": 10,
+      "experiencia": 10
+    },
+    "publicado": "2026-12-12",
+    "simulado": false,
+    "borrador": false
   }
 ]
