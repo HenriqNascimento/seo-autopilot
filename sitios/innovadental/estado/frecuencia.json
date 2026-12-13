@@ -1,7 +1,7 @@
 {
   "recomendacion": {
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-13",
     "valor": 3,
-    "motivo": "Se registran únicamente 7 semanas de histórico (menos del umbral de 8 semanas para alterar cadencia de forma justificada). El ritmo de indexación e impresiones es positivo y constante, pero al no existir aún conversiones B2B, cambiar la frecuencia carece de justificación causal demostrable."
+    "motivo": "Se mantiene en 3 artículos/semana al alcanzar exactamente 8 semanas de datos con un crecimiento constante en impresiones (3.127 semanales) e indexación estable de nuevos artículos. Sin embargo, no se incrementa el ritmo porque la tasa de conversión B2B sigue en cero y más del 50% del catálogo no ha cumplido el periodo mínimo de maduración de 30-60 días. Nota metodológica: esta recomendación se bas"
   }
 }

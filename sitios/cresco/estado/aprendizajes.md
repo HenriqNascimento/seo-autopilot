@@ -1,13 +1,13 @@
-### Aprendizajes de Contenido y Rendimiento SEO
+### Aprendizajes de Rendimiento y Contenido
 
-* **Catálogo en fase de maduración inicial (11 de 14 artículos con <30 días):** La totalidad de artículos publicados (edad máx. 34 días) registra 0 impresiones, 0 clics y 0 contactos. No es posible inferir causalidad sobre factores de contenido, longitud o intención de búsqueda.
-  * *Evidencia:* GSC marca 0 clics y 0 impresiones en todas las URLs evaluadas.
-  * *Confianza:* Alta en la ausencia de tracción actual; baja para extraer correlaciones editoriales.
+* **Primeras señales de indexación y visibilidad en Search Console:** Varios artículos entre 10 y 38 días comienzan a acumular impresiones (destacan `mantenimiento-web-que-incluye-cuanto-cuesta` con 190 impr y `por-que-mi-negocio-no-aparece-en-google-maps` con 74 impr), aunque aún en posiciones profundas (>40) y sin clics.
+  * *Evidencia:* 419 impresiones totales en la última semana analizada (2026-12-10) frente a 0 en semanas previas.
+  * *Confianza:* Media (indicio claro de indexación inicial, pero insuficiente para medir tráfico real o correlación de factores).
 
-* **Experimento de longitud (Brazo A vs. Brazo B) no concluyente:** La comparación entre extensión corta (1000-1300 palabras) y exhaustiva (1900-2400 palabras) carece de datos de comportamiento en SERP o conversión.
-  * *Evidencia:* Brazo A (8 URLs) y Brazo B (6 URLs) registran métricas idénticas a cero; p no calculable.
-  * *Confianza:* Baja (sin significancia estadística).
+* **Embudo de conversión sin tráfico operativo:** Con 0 clics orgánicos totales y 0 clics en CTA, no hay datos para evaluar la tasa de captación hacia el diagnóstico o la portada gratuita.
+  * *Evidencia:* 0 clics en CTA y 0 contactos cualificados generados en los 17 artículos.
+  * *Confianza:* Alta en la ausencia de muestra; nula para inferir efectividad de CTAs o formatos de conversión.
 
-* **Rendimiento de conversión bloqueado por top-of-funnel:** No existe volumen suficiente para medir efectividad de llamadas a la acción a portada gratuita o diagnóstico web.
-  * *Evidencia:* 0 clics en CTA y 0 contactos en 28 días desde el blog.
-  * *Confianza:* Baja en el rendimiento de conversión; se recomienda mantener CTAs vigentes hasta registrar tráfico orgánico medible.
+* **Experimento de longitud no concluyente:** La comparativa entre Brazo A (1000-1300 palabras) y Brazo B (1900-2400 palabras) no muestra diferencias estadísticamente significativas en rankings o impresiones dada la juventud del dominio y la alta dispersión de posiciones.
+  * *Evidencia:* No hay clics en ninguno de los brazos; p no calculable para tráfico o leads.
+  * *Confianza:* Baja.

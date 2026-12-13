@@ -143,3 +143,6 @@
 {"t": "2026-12-12T21:49:29", "sitio": "innovadental", "evento": "edicion", "slug": "munon-oscuro-soluciones-ceramica-disilicato-zirconio", "intento": 2, "nota_min": 10, "problemas": 0}
 {"t": "2026-12-12T21:49:32", "sitio": "innovadental", "evento": "publicado", "slug": "munon-oscuro-soluciones-ceramica-disilicato-zirconio", "url": "https://innovadental.net/es/blog/munon-oscuro-soluciones-ceramica-disilicato-zirconio", "palabras": 1523}
 {"t": "2026-12-12T21:49:32", "sitio": "innovadental", "evento": "coste", "usd": 0.1574, "modelo": "gemini-3.8-flash", "entrada": 44621, "salida": 33040, "busquedas": 8}
+{"t": "2026-12-13T21:02:19", "sitio": "innovadental", "evento": "aprendizaje", "clusters": 15, "hipotesis": 1, "frecuencia_recomendada": 3}
+{"t": "2026-12-13T21:02:55", "sitio": "innovadental", "evento": "investigacion", "nuevos": 15, "en_cola": 23}
+{"t": "2026-12-13T21:02:55", "sitio": "innovadental", "evento": "coste", "usd": 0.0391, "modelo": "gemini-3.8-flash", "entrada": 27371, "salida": 4959, "busquedas": 4}

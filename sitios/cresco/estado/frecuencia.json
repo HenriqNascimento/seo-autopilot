@@ -1,7 +1,7 @@
 {
   "recomendacion": {
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-13",
     "valor": 3,
-    "motivo": "Se registran solo 6 semanas de seguimiento (menos del umbral prudencial de 8 semanas) y los artículos tienen entre 3 y 34 días de vida sin impresiones registradas en Search Console. Mantener 3 artículos por semana permite continuar nutriendo los clusters temáticos dentro del presupuesto sin saturar el dominio mientras Google procesa la indexación; esta decisión es de carácter operativo y no repres"
+    "motivo": "Mantenemos 3 artículos por semana porque solo disponemos de 7 semanas de histórico y el blog está en fase de indexación incipiente (las impresiones acaban de emerger y aún no hay clics ni contactos). Esta recomendación es puramente observacional y no surge de un experimento causal."
   }
 }

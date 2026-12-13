@@ -1,25 +1,5 @@
 [
   {
-    "slug": "que-es-el-geo-como-se-mide",
-    "keyword": "que es el geo y como se mide",
-    "secundarias": [
-      "que es geo posicionamiento",
-      "geo vs seo",
-      "como medir visibilidad en chatgpt"
-    ],
-    "titulo_fijo": "Qué es el GEO y cómo se mide",
-    "titulo_seo_fijo": "Qué es el GEO y cómo se mide: guía para negocios locales",
-    "intencion": "informativa",
-    "etapa": "descubrimiento",
-    "cluster": "geo-ia",
-    "prioridad": 100,
-    "por_que": "El AI Search Grader (09/12) pide explicar qué incluye el GEO y cómo se mide; no hay artículo de definición en el blog.",
-    "enfoque": "Explica a un dueño de negocio local qué es el GEO (optimización para motores generativos), en qué se diferencia del SEO y en qué se parece, qué incluye en la práctica un servicio de GEO (solo lo que Cresco hace según sus hechos) y, sobre todo, cómo se mide: menciones del negocio en respuestas de ChatGPT, Gemini y Perplexity a preguntas de compra, visitas que llegan desde asistentes de IA en la analítica, rastreo de los robots de IA y datos coherentes del negocio en la web y en fuentes externas (reseñas, directorios, Google Business). Sé honesto: nadie puede garantizar aparecer, las mediciones son aproximadas y las respuestas de las IA varían. Toda afirmación sobre cómo funcionan las IA con fuente de autoridad o redactada como opinión. No repitas el artículo ya publicado «cómo salir en ChatGPT»: enlázalo y céntrate en la definición y la medición.",
-    "instrucciones": "Explica a un dueño de negocio local qué es el GEO (optimización para motores generativos), en qué se diferencia del SEO y en qué se parece, qué incluye en la práctica un servicio de GEO (solo lo que Cresco hace según sus hechos) y, sobre todo, cómo se mide: menciones del negocio en respuestas de ChatGPT, Gemini y Perplexity a preguntas de compra, visitas que llegan desde asistentes de IA en la analítica, rastreo de los robots de IA y datos coherentes del negocio en la web y en fuentes externas (reseñas, directorios, Google Business). Sé honesto: nadie puede garantizar aparecer, las mediciones son aproximadas y las respuestas de las IA varían. Toda afirmación sobre cómo funcionan las IA con fuente de autoridad o redactada como opinión. No repitas el artículo ya publicado «cómo salir en ChatGPT»: enlázalo y céntrate en la definición y la medición.",
-    "manual": true,
-    "estado": "publicado"
-  },
-  {
     "slug": "como-decide-chatgpt-que-negocio-recomendar",
     "keyword": "como decide chatgpt que negocio recomendar",
     "secundarias": [
@@ -97,6 +77,22 @@
     "estado": "pendiente"
   },
   {
+    "slug": "cuanto-tarda-una-web-en-salir-en-google",
+    "keyword": "cuanto tarda una web en salir en google",
+    "secundarias": [
+      "tiempo indexacion web nueva google",
+      "cuanto tarda en posicionar una web local",
+      "por que mi pagina web no aparece en google maps"
+    ],
+    "intencion": "informativa",
+    "etapa": "descubrimiento",
+    "cluster": "seo-local",
+    "prioridad": 96,
+    "por_que": "Una de las frustraciones más buscadas por autónomos que acaban de lanzar una web o que llevan meses sin recibir ni una llamada. Resultados actuales hablan de 6-12 meses de forma genérica.",
+    "enfoque": "Diferenciar con claridad entre indexación técnica (días) y posicionamiento en el Local Pack de Google Maps (semanas/meses). Enseñar qué factores aceleran el proceso (ficha GBP vinculada, arquitectura por servicios y supervisión continua) e invitar a hacer el diagnóstico gratuito.",
+    "estado": "pendiente"
+  },
+  {
     "slug": "datos-estructurados-negocio-local",
     "keyword": "datos estructurados negocio local",
     "secundarias": [
@@ -117,6 +113,22 @@
     "estado": "pendiente"
   },
   {
+    "slug": "como-vincular-google-business-profile-con-web",
+    "keyword": "vincular google business con pagina web",
+    "secundarias": [
+      "conectar google maps con web",
+      "enlazar perfil de empresa en google a mi web",
+      "schema localbusiness google business"
+    ],
+    "intencion": "procedimiento",
+    "etapa": "consideracion",
+    "cluster": "seo-local",
+    "prioridad": 95,
+    "por_que": "Muchos negocios locales tienen la ficha de Maps desconectada de la web o con datos NAP discrepantes, lo que arruina su visibilidad en el Local Pack.",
+    "enfoque": "Tutorial paso a paso para sincronizar URL, NAP y datos estructurados LocalBusiness, destacando cómo Cresco incluye la optimización integral de la ficha y la web de forma automática.",
+    "estado": "pendiente"
+  },
+  {
     "slug": "que-es-llms-txt",
     "keyword": "que es llms.txt",
     "secundarias": [
@@ -133,55 +145,6 @@
     "enfoque": "Qué es el archivo llms.txt (propuesta de llmstxt.org), qué contiene, qué asistentes dicen usarlo y cuáles no lo han confirmado (con fuentes; si no hay confirmación oficial, dilo), y una opinión clara sobre si a un negocio local le compensa: cuesta poco, pero no sustituye a tener los datos claros en la web. Incluye un ejemplo breve de llms.txt para un negocio ficticio, marcado como ejemplo. Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
     "instrucciones": "Qué es el archivo llms.txt (propuesta de llmstxt.org), qué contiene, qué asistentes dicen usarlo y cuáles no lo han confirmado (con fuentes; si no hay confirmación oficial, dilo), y una opinión clara sobre si a un negocio local le compensa: cuesta poco, pero no sustituye a tener los datos claros en la web. Incluye un ejemplo breve de llms.txt para un negocio ficticio, marcado como ejemplo. Público: dueño de un negocio local sin conocimientos técnicos; explica cada término la primera vez. Honestidad: nadie puede garantizar que una IA recomiende un negocio; las afirmaciones sobre cómo funcionan ChatGPT, Gemini o Perplexity van con fuente de autoridad (documentación oficial de OpenAI, Google, Perplexity, schema.org) o redactadas como opinión. Enlaza al artículo «Qué es el GEO y cómo se mide» si está en la lista de enlaces internos, y a «cómo salir en ChatGPT» cuando encaje. No repitas lo que ya cuentan esos artículos.",
     "manual": true,
-    "estado": "pendiente"
-  },
-  {
-    "slug": "como-salir-en-chatgpt-negocio-local",
-    "keyword": "como salir en chatgpt negocio local",
-    "secundarias": [
-      "posicionamiento geo inteligencia artificial",
-      "aparecer en perplexity y gemini",
-      "optimizacion de motores generativos negocios"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "descubrimiento",
-    "cluster": "geo-ia",
-    "prioridad": 88,
-    "por_que": "Interés en alza vertical en 2026. Los negocios locales ven que sus clientes ya preguntan a ChatGPT o Gemini por fontaneros o clínicas cercanas, pero los artículos existentes son excesivamente técnicos sobre llm.txt y LLMs genéricos.",
-    "enfoque": "Guía práctica de GEO (Generative Engine Optimization) para autónomos: consistencia NAP, Schema LocalBusiness y lenguaje claro. Explicar cómo el agente GEO de Cresco automatiza estas señales para que las IAs citen la web.",
-    "estado": "publicado"
-  },
-  {
-    "slug": "como-aparecer-en-buscadores-ia-perplexity-gemini",
-    "keyword": "como aparecer en buscadores de ia",
-    "secundarias": [
-      "posicionamiento geo para pymes",
-      "salir en respuestas de perplexity",
-      "aparecer en busquedas de gemini local"
-    ],
-    "intencion": "informativa",
-    "etapa": "descubrimiento",
-    "cluster": "geo-inteligencia-artificial",
-    "prioridad": 88,
-    "por_que": "Tema en auge: las pymes saben que ChatGPT existe pero ignoran cómo Perplexity y Gemini citan fuentes web locales; poca competencia en Google España con enfoque práctico.",
-    "enfoque": "Guía práctica de optimización de datos estructurados, respuestas concisas y menciones locales para motores generativos (GEO), enlazando al servicio de agentes de IA de Cresco.",
-    "estado": "convertido_en_encargo",
-    "motivo": "absorbido por el cluster GEO (solapaba con «cómo salir en ChatGPT»)"
-  },
-  {
-    "slug": "cuanto-tarda-una-web-en-salir-en-google",
-    "keyword": "cuanto tarda una web en salir en google",
-    "secundarias": [
-      "tiempo indexacion web nueva google",
-      "cuanto tarda en posicionar una web local",
-      "por que mi pagina web no aparece en google maps"
-    ],
-    "intencion": "informativa",
-    "etapa": "descubrimiento",
-    "cluster": "seo-local",
-    "prioridad": 87,
-    "por_que": "Una de las frustraciones más buscadas por autónomos que acaban de lanzar una web o que llevan meses sin recibir ni una llamada. Resultados actuales hablan de 6-12 meses de forma genérica.",
-    "enfoque": "Diferenciar con claridad entre indexación técnica (días) y posicionamiento en el Local Pack de Google Maps (semanas/meses). Enseñar qué factores aceleran el proceso (ficha GBP vinculada, arquitectura por servicios y supervisión continua) e invitar a hacer el diagnóstico gratuito.",
     "estado": "pendiente"
   },
   {
@@ -217,22 +180,6 @@
     "estado": "pendiente"
   },
   {
-    "slug": "como-vincular-google-business-profile-con-web",
-    "keyword": "vincular google business con pagina web",
-    "secundarias": [
-      "conectar google maps con web",
-      "enlazar perfil de empresa en google a mi web",
-      "schema localbusiness google business"
-    ],
-    "intencion": "procedimiento",
-    "etapa": "consideracion",
-    "cluster": "seo-local",
-    "prioridad": 86,
-    "por_que": "Muchos negocios locales tienen la ficha de Maps desconectada de la web o con datos NAP discrepantes, lo que arruina su visibilidad en el Local Pack.",
-    "enfoque": "Tutorial paso a paso para sincronizar URL, NAP y datos estructurados LocalBusiness, destacando cómo Cresco incluye la optimización integral de la ficha y la web de forma automática.",
-    "estado": "pendiente"
-  },
-  {
     "slug": "pagina-web-para-talleres-mecanicos",
     "keyword": "pagina web para taller mecanico",
     "secundarias": [
@@ -263,22 +210,6 @@
     "por_que": "Sector reformas con ticket medio alto donde una web cuidada con galería antes/después y presupuesto por WhatsApp genera alto retorno.",
     "enfoque": "Estrategia para empresas de reformas: cómo destacar frente a los directorios como Habitissimo con una web propia y SEO local optimizado continuamente.",
     "estado": "pendiente"
-  },
-  {
-    "slug": "pagina-web-para-veterinarios",
-    "keyword": "pagina web para clinica veterinaria",
-    "secundarias": [
-      "diseno web veterinarias",
-      "como captar clientes para clinica veterinaria",
-      "web para veterinarios local"
-    ],
-    "intencion": "comercial",
-    "etapa": "decision",
-    "cluster": "verticales-locales",
-    "prioridad": 84,
-    "por_que": "Sector veterinario con fuerte competencia en barrios y clínicas de urgencias 24h que necesitan botones de llamada/urgencias claros y SEO de proximidad.",
-    "enfoque": "Estructura perfecta de una web veterinaria (servicios, cita rápida, urgencias, mapa) y propuesta de probar la portada gratis en 72 h adaptada a su clínica.",
-    "estado": "publicado"
   },
   {
     "slug": "pagina-web-para-gestorias-y-asesorias",
@@ -375,6 +306,26 @@
     "por_que": "WordPress sobrecargados de plugins e imágenes sin comprimir hacen perder el 50% de las visitas locales antes del renderizado.",
     "enfoque": "Explicación sin tecnicismos del impacto del tiempo de carga en la paciencia del cliente y en Google; contraste con arquitecturas limpias y optimización continua.",
     "estado": "pendiente"
+  },
+  {
+    "slug": "que-es-el-geo-como-se-mide",
+    "keyword": "que es el geo y como se mide",
+    "secundarias": [
+      "que es geo posicionamiento",
+      "geo vs seo",
+      "como medir visibilidad en chatgpt"
+    ],
+    "titulo_fijo": "Qué es el GEO y cómo se mide",
+    "titulo_seo_fijo": "Qué es el GEO y cómo se mide: guía para negocios locales",
+    "intencion": "informativa",
+    "etapa": "descubrimiento",
+    "cluster": "geo-ia",
+    "prioridad": 100,
+    "por_que": "El AI Search Grader (09/12) pide explicar qué incluye el GEO y cómo se mide; no hay artículo de definición en el blog.",
+    "enfoque": "Explica a un dueño de negocio local qué es el GEO (optimización para motores generativos), en qué se diferencia del SEO y en qué se parece, qué incluye en la práctica un servicio de GEO (solo lo que Cresco hace según sus hechos) y, sobre todo, cómo se mide: menciones del negocio en respuestas de ChatGPT, Gemini y Perplexity a preguntas de compra, visitas que llegan desde asistentes de IA en la analítica, rastreo de los robots de IA y datos coherentes del negocio en la web y en fuentes externas (reseñas, directorios, Google Business). Sé honesto: nadie puede garantizar aparecer, las mediciones son aproximadas y las respuestas de las IA varían. Toda afirmación sobre cómo funcionan las IA con fuente de autoridad o redactada como opinión. No repitas el artículo ya publicado «cómo salir en ChatGPT»: enlázalo y céntrate en la definición y la medición.",
+    "instrucciones": "Explica a un dueño de negocio local qué es el GEO (optimización para motores generativos), en qué se diferencia del SEO y en qué se parece, qué incluye en la práctica un servicio de GEO (solo lo que Cresco hace según sus hechos) y, sobre todo, cómo se mide: menciones del negocio en respuestas de ChatGPT, Gemini y Perplexity a preguntas de compra, visitas que llegan desde asistentes de IA en la analítica, rastreo de los robots de IA y datos coherentes del negocio en la web y en fuentes externas (reseñas, directorios, Google Business). Sé honesto: nadie puede garantizar aparecer, las mediciones son aproximadas y las respuestas de las IA varían. Toda afirmación sobre cómo funcionan las IA con fuente de autoridad o redactada como opinión. No repitas el artículo ya publicado «cómo salir en ChatGPT»: enlázalo y céntrate en la definición y la medición.",
+    "manual": true,
+    "estado": "publicado"
   },
   {
     "slug": "cuanto-cuesta-pagina-web-negocio-local",
@@ -615,6 +566,55 @@
     "prioridad": 89,
     "por_que": "Los pequeños negocios saben que las reseñas definen el clic de compra en Google Maps, pero les da vergüenza pedir opiniones o no saben crear el enlace directo.",
     "enfoque": "Guía táctica con plantillas de WhatsApp listas para copiar y pegar tras prestar un servicio, cómo generar el link corto y cómo integrarlas dinámicamente en la web profesional para generar confianza inmediata.",
+    "estado": "publicado"
+  },
+  {
+    "slug": "como-salir-en-chatgpt-negocio-local",
+    "keyword": "como salir en chatgpt negocio local",
+    "secundarias": [
+      "posicionamiento geo inteligencia artificial",
+      "aparecer en perplexity y gemini",
+      "optimizacion de motores generativos negocios"
+    ],
+    "intencion": "procedimiento",
+    "etapa": "descubrimiento",
+    "cluster": "geo-ia",
+    "prioridad": 88,
+    "por_que": "Interés en alza vertical en 2026. Los negocios locales ven que sus clientes ya preguntan a ChatGPT o Gemini por fontaneros o clínicas cercanas, pero los artículos existentes son excesivamente técnicos sobre llm.txt y LLMs genéricos.",
+    "enfoque": "Guía práctica de GEO (Generative Engine Optimization) para autónomos: consistencia NAP, Schema LocalBusiness y lenguaje claro. Explicar cómo el agente GEO de Cresco automatiza estas señales para que las IAs citen la web.",
+    "estado": "publicado"
+  },
+  {
+    "slug": "como-aparecer-en-buscadores-ia-perplexity-gemini",
+    "keyword": "como aparecer en buscadores de ia",
+    "secundarias": [
+      "posicionamiento geo para pymes",
+      "salir en respuestas de perplexity",
+      "aparecer en busquedas de gemini local"
+    ],
+    "intencion": "informativa",
+    "etapa": "descubrimiento",
+    "cluster": "geo-inteligencia-artificial",
+    "prioridad": 88,
+    "por_que": "Tema en auge: las pymes saben que ChatGPT existe pero ignoran cómo Perplexity y Gemini citan fuentes web locales; poca competencia en Google España con enfoque práctico.",
+    "enfoque": "Guía práctica de optimización de datos estructurados, respuestas concisas y menciones locales para motores generativos (GEO), enlazando al servicio de agentes de IA de Cresco.",
+    "estado": "convertido_en_encargo",
+    "motivo": "absorbido por el cluster GEO (solapaba con «cómo salir en ChatGPT»)"
+  },
+  {
+    "slug": "pagina-web-para-veterinarios",
+    "keyword": "pagina web para clinica veterinaria",
+    "secundarias": [
+      "diseno web veterinarias",
+      "como captar clientes para clinica veterinaria",
+      "web para veterinarios local"
+    ],
+    "intencion": "comercial",
+    "etapa": "decision",
+    "cluster": "verticales-locales",
+    "prioridad": 84,
+    "por_que": "Sector veterinario con fuerte competencia en barrios y clínicas de urgencias 24h que necesitan botones de llamada/urgencias claros y SEO de proximidad.",
+    "enfoque": "Estructura perfecta de una web veterinaria (servicios, cita rápida, urgencias, mapa) y propuesta de probar la portada gratis en 72 h adaptada a su clínica.",
     "estado": "publicado"
   }
 ]

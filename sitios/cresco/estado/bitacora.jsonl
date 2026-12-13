@@ -120,3 +120,6 @@
 {"t": "2026-12-10T22:11:14", "sitio": "cresco", "evento": "publicado", "slug": "que-es-el-geo-como-se-mide", "url": "https://cresco.es/blog/que-es-el-geo-como-se-mide", "palabras": 1251}
 {"t": "2026-12-10T22:11:14", "sitio": "cresco", "evento": "coste", "usd": 0.1171, "modelo": "gemini-3.8-flash", "entrada": 22773, "salida": 26665, "busquedas": 6}
 {"t": "2026-12-10T22:11:15", "sitio": "cresco", "evento": "sitemap_enviado", "url": "https://cresco.es/sitemap.xml"}
+{"t": "2026-12-13T21:02:05", "sitio": "cresco", "evento": "aprendizaje", "clusters": 11, "hipotesis": 0, "frecuencia_recomendada": 3}
+{"t": "2026-12-13T21:02:06", "sitio": "cresco", "evento": "sitemap_estado", "url": "https://cresco.es/sitemap.xml", "leido": "2026-12-13T00:42:29.726Z", "dias": 0, "errores": 0, "avisos": 0}
+{"t": "2026-12-13T21:02:06", "sitio": "cresco", "evento": "coste", "usd": 0.0073, "modelo": "gemini-3.8-flash", "entrada": 6331, "salida": 675, "busquedas": 0}

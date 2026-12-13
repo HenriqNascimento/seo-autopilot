@@ -373,6 +373,11 @@
       "nombre": "enfoque_cta_b2b",
       "A": "Llamada a la acción estándar de blog al final del artículo orientada a consulta general.",
       "B": "Bloque CTA específico con propuesta de valor B2B (protocolo de envío de archivos STL/prueba clínica para clínicas dentales de Galicia)."
+    },
+    {
+      "nombre": "anclaje_local_en_intro",
+      "A": "Introducción estrictamente técnica y teórica sobre el protocolo clínico.",
+      "B": "Introducción contextualizada en la logística y recepción de trabajos protésicos para clínicas de Galicia."
     }
   ],
   "historial": []
