@@ -124,6 +124,12 @@ def semanal():
     aprendizaje.ciclo()
     if _cola() < 2 * MIN_COLA:
         investigacion.investigar()
+    from . import gsc
+    if gsc.disponible():
+        try:
+            inventario()  # foto semanal de Search Console para la revisión editorial
+        except Exception as e:
+            registrar("aviso", motivo=f"inventario GSC: {e}")
     comprobar_sitemap()  # al final: si salta la alarma, el run falla y GitHub avisa por email
 
 

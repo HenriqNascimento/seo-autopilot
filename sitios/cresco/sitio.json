@@ -66,5 +66,8 @@
     "cuenta_env": "CF_ACCOUNT_ID",
     "ns_env": "CF_KV_LEADS_ID",
     "token_env": "CLOUDFLARE_API_TOKEN"
-  }
+  },
+  "dias_publicacion": [
+    1
+  ]
 }
