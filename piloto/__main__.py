@@ -213,6 +213,12 @@ def diario():
             continue
         if encargos.pendientes():
             ok &= _en_sitio(sid, encargos.ejecutar)
+        pausa = leer("pausa.json", None)  # publicación parada a propósito (p. ej. auditoría editorial)
+        if pausa:
+            registrar("omitido", motivo=f"publicación en pausa: {pausa.get('motivo', '')}")
+            if hoy == 6:
+                ok &= _en_sitio(sid, semanal)
+            continue
         dias = s.get("dias_publicacion")  # p. ej. [1, 3, 5] = martes, jueves, sábado
         n = (1 if hoy in dias else 0) if dias else cuantos_hoy(aprendizaje.frecuencia_actual(), hoy)
         if dias and not n and _publicacion_perdida(dias):
