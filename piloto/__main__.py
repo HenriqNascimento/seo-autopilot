@@ -102,6 +102,19 @@ def comprobar_sitemap():
     return f"leído hace {dias} día(s), {e['errores']} errores, {e['avisos']} avisos"
 
 
+def inventario():
+    """Vuelca a estado/gsc_inventario.json las consultas por página (90 días) y las páginas (28 y 90 días) para auditorías."""
+    from . import gsc
+    from .base import guardar
+    hoy = dt.date.today().isoformat()
+    datos = {"fecha": hoy, "paginas_90": gsc.consulta(["page"], dias=90, limite=1000),
+             "paginas_28": gsc.consulta(["page"], dias=28, limite=1000),
+             "consultas_pagina_90": gsc.consulta(["query", "page"], dias=90, limite=5000),
+             "consultas_90": gsc.consulta(["query"], dias=90, limite=2000)}
+    guardar("gsc_inventario.json", datos)
+    print({k: len(v) for k, v in datos.items() if isinstance(v, list)})
+
+
 def sitemap():
     enviar_sitemap()
     print(comprobar_sitemap() or "Este sitio no tiene sitemap_gsc configurado.")
@@ -253,9 +266,9 @@ def main():
         if f:
             print(f"\nExperimento de formato (todos los sitios): {f['nombre']} · {len(f['asignados'])} artículos")
         print(f"\nGasto total del mes: {ia.gasto_mes():.2f} / {ia.PRESUPUESTO} USD (crédito Google AI Pro: 10 USD)")
-    elif cmd in ("verificar", "configurar", "investigar", "publicar", "borrador", "exportar", "semanal", "sitemap", "encargos") and sid:
+    elif cmd in ("verificar", "configurar", "investigar", "publicar", "borrador", "exportar", "semanal", "sitemap", "encargos", "inventario") and sid:
         fn = {"exportar": exportar, "borrador": borrador, "verificar": verificar, "configurar": publicacion.configurar, "investigar": investigacion.investigar,
-              "publicar": publicar, "semanal": semanal, "sitemap": sitemap, "encargos": encargos.ejecutar}[cmd]
+              "publicar": publicar, "semanal": semanal, "sitemap": sitemap, "encargos": encargos.ejecutar, "inventario": inventario}[cmd]
         if not _en_sitio(sid, fn):
             sys.exit(1)
     else:
