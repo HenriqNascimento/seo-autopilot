@@ -167,7 +167,7 @@ Devuelve el artículo final completo, puntuación honesta 0-10 por criterio y lo
     return ia.tarea(_system(), prompt, EDICION, web=True, pensar="high")
 
 
-def control_calidad(a, tema, palabras_min=700, brief=None):
+def control_calidad(a, tema, palabras_min=700, brief=None, existentes=None):
     """Comprobaciones deterministas. Devuelve lista de fallos (vacía = apto)."""
     texto = " ".join(re.sub(r"<[^>]+>", " ", b["texto"]) for b in a["bloques"])
     faq = " ".join(f"{f['q']} {f['a']}" for f in a.get("faq", []))
@@ -188,6 +188,18 @@ def control_calidad(a, tema, palabras_min=700, brief=None):
     ob = sitio().get("enlace_obligatorio")
     if ob and ob["url"].rstrip("/") not in " ".join(b["texto"] for b in a["bloques"]):
         fallos.append(f"falta el enlace interno obligatorio a {ob['url']} (anchor: «{ob['anchor']}»)")
+    if existentes is not None:  # enlaces internos a URLs que no existen (la IA a veces acorta o inventa la ruta)
+        dom = sitio()["url"].rstrip("/")
+
+        def ruta(u):
+            u = re.split(r"[?#]", u.replace(dom, ""))[0].rstrip("/")
+            return u[:-5] if u.endswith(".html") else u
+        validas = {ruta(e["url"]) for e in existentes} | {"", "/blog", "/diagnostico", ruta(sitio().get("contacto_url", ""))}
+        if ob:
+            validas.add(ruta(ob["url"]))
+        for h in re.findall(r'href="([^"]+)"', " ".join(b["texto"] for b in a["bloques"])):
+            if (h.startswith("/") or h.startswith(dom)) and ruta(h) not in validas:
+                fallos.append(f"enlace interno a una URL que no existe: {h} (usa solo las de la lista)")
     kw = [w for w in _norm(tema["keyword"]).split() if w not in VACIAS]
     primer_p = _norm(next((re.sub(r"<[^>]+>", " ", b["texto"]) for b in a["bloques"] if b["tipo"] == "p"), ""))
     if sum(bool(re.search(rf"\b{re.escape(w)}", primer_p)) for w in kw) < math.ceil(len(kw) * 0.6):
@@ -261,7 +273,7 @@ def escribir(tema, existentes, variante=None):
             if tema.get("titulo_seo_fijo"):
                 a["titulo_seo"] = tema["titulo_seo_fijo"]
         nota = ed["puntuacion"]
-        fallos = control_calidad(a, tema, brief=brief)
+        fallos = control_calidad(a, tema, brief=brief, existentes=existentes)
         problemas = fallos + ed["problemas"]
         minima = min(nota.values())
         registrar("edicion", slug=tema["slug"], intento=intento + 1, nota_min=minima, problemas=len(problemas))
