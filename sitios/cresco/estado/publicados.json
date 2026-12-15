@@ -576,5 +576,39 @@
     "publicado": "2026-12-10",
     "simulado": false,
     "borrador": false
+  },
+  {
+    "slug": "mi-web-tiene-visitas-pero-no-genera-clientes",
+    "post_id": "mi-web-tiene-visitas-pero-no-genera-clientes",
+    "url": "https://cresco.es/blog/mi-web-tiene-visitas-pero-no-genera-clientes",
+    "titulo": "Mi web tiene visitas pero no genera clientes: dónde se pierden",
+    "titulo_seo": "Mi web tiene visitas pero no genera clientes: qué revisar",
+    "meta_description": "Tu web tiene visitas pero no genera clientes: descubre dónde se pierden. Analiza el embudo de 5 pasos en GA4 y resuelve las fugas técnicas de contacto.",
+    "keyword": "mi web tiene visitas pero no genera clientes",
+    "cluster": "captacion",
+    "intencion": "comercial",
+    "etapa": "consideracion",
+    "prioridad": 74,
+    "palabras": 1951,
+    "h2": 7,
+    "tablas": 1,
+    "faq": 2,
+    "variante": {
+      "experimento": "longitud",
+      "brazo": "B",
+      "descripcion": "Extensión 1900-2400 palabras, cobertura exhaustiva del tema.",
+      "estrato": "cresco:captacion"
+    },
+    "foto": "lapacar.jpg",
+    "nota_editor": {
+      "utilidad": 10,
+      "rigor": 10,
+      "naturalidad": 9,
+      "seo": 10,
+      "experiencia": 10
+    },
+    "publicado": "2026-12-15",
+    "simulado": false,
+    "borrador": false
   }
 ]

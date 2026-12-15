@@ -1,0 +1,179 @@
+{
+  "articulo": {
+    "titulo": "Chimeneas anguladas en implantes: protocolo CAD/CAM y ajuste clínico",
+    "titulo_seo": "Chimeneas anguladas en implantes: protocolo y ajuste",
+    "meta_description": "Aprende a planificar chimeneas anguladas en implantes: límites de 15° a 30°, fresado en 5 ejes, tornillos de bola y cómo evitar fracturas en zirconio.",
+    "resumen": "Guía técnica sobre chimeneas anguladas en prótesis sobre implantes: rango de angulación, cinemática de fresado en 5 ejes, apriete con tornillo esférico y prevención de fracturas en zirconio.",
+    "bloques": [
+      {
+        "tipo": "p",
+        "texto": "<strong>Las chimeneas anguladas en implantes (Angulated Screw Channel o ASC) permiten redirigir el canal protésico entre 15° y 30° respecto al eje longitudinal del implante mediante diseño CAD/CAM y bases de titanio mecanizadas.</strong> Esta técnica traslada la salida del tornillo desde la cara vestibular o el borde incisal hacia el cíngulo palatino o la fosa oclusal, eliminando la necesidad de coronas cementadas. Para fijar la prótesis con seguridad en clínica se emplean tornillos de cabeza esférica y destornilladores específicos que transmiten el torque sin deformar la conexión ni perder precarga."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Qué resuelve la chimenea angulada frente a la corona cementada"
+      },
+      {
+        "tipo": "p",
+        "texto": "Durante años, una emergencia desfavorable hacia vestibular en el sector anterior planteaba un dilema incómodo: recurrir a una corona cementada y asumir el peligro del cemento subgingival residual, o atornillar y tolerar una chimenea antiestética en pleno borde incisal. Las chimeneas anguladas resuelven ese compromiso desde el diseño digital."
+      },
+      {
+        "tipo": "p",
+        "texto": "El sistema combina el vaciado del canal oblicuo en la estructura de zirconio con una base de titanio mecanizada (Ti-Base) que aloja un tornillo de cabeza semiesférica. Al variar la trayectoria del canal dentro del volumen cerámico, conservamos la reversibilidad del trabajo atornillado y dejamos la cara vestibular completamente limpia y protegida."
+      },
+      {
+        "tipo": "p",
+        "texto": "Sin cemento en el surco periimplantario y sin perforar el frente estético."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Límites biomecánicos de las chimeneas anguladas en implantes"
+      },
+      {
+        "tipo": "p",
+        "texto": "El rango angular habitual de corrección se sitúa entre 15° y 25°, con sistemas específicos como Dynamic Abutment o BHS30 que alcanzan hasta los 30°. Más allá de esa cifra, la física impone sus límites. Cuanto mayor es la inclinación del canal respecto al eje largo del implante, mayor fricción se produce entre la punta del destornillador, la cabeza del tornillo y las paredes internas de la base."
+      },
+      {
+        "tipo": "p",
+        "texto": "Esa resistencia parásita disipa parte del esfuerzo aplicado con la carraca dinamométrica antes de que se convierta en tensión axial sobre la rosca (la llamada clamping force o precarga). Si la precarga cae por debajo del umbral de seguridad, el tornillo se aflojará con los ciclos masticatorios. Por este motivo, estos tornillos incorporan recubrimientos antifricción como nitruro de titanio o carbono tipo diamante (DLC) y exigen respetar el torque específico pautado por el fabricante de la base (habitualmente entre 20 y 30 N·cm según la métrica), en lugar de aplicar a ciegas el valor del implante original."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Tornillos de bola y destornilladores: por qué no sirven las puntas estándar"
+      },
+      {
+        "tipo": "p",
+        "texto": "En el laboratorio vemos con frecuencia incidentes derivados de mezclar componentes. El tornillo de una chimenea angulada no tiene una cabeza ranurada convencional: su geometría exterior es esférica y su cajetín interno presenta un perfil lobular específico (tipo Torx modificado u Omnigrip) pensado para mantener el contacto continuo con el vástago inclinado."
+      },
+      {
+        "tipo": "p",
+        "texto": "Intentar apretar este tornillo con la punta hexagonal estándar de la marca del implante es el camino más rápido para redondear la conexión. El hexágono solo muerde en dos aristas dentro de un alojamiento curvo y, al alcanzar los 20 N·cm, salta y destruye las muescas de apoyo. Retirar después ese tornillo atrapado en boca es una intervención larga y compleja. Cada interfaz exige sin excepción su destornillador de bola homologado."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Diseño CAD/CAM: espesores críticos y fresado en 5 ejes"
+      },
+      {
+        "tipo": "p",
+        "texto": "Cuando inclinamos la chimenea 20° o 25° hacia palatino en software como Exocad o 3Shape, la salida lingual deja de ser circular y se convierte en una elipse alargada. En ese punto, el grosor de zirconio circundante se reduce de forma drástica. Si el espesor de pared residual en esa arista baja de 0,8 mm en anteriores o de 1,0 mm en molares, la pieza queda expuesta a fracturas durante el mecanizado o por fatiga tras la carga en boca."
+      },
+      {
+        "tipo": "p",
+        "texto": "En el laboratorio verificamos estos espesores en el software CAD antes de enviar el trabajo al mecanizado. La fabricación de una chimenea angulada requiere obligatoriamente fresadoras CNC de 5 ejes continuos. Las máquinas de 4 ejes no pueden posicionar la herramienta en socavado para vaciar el túnel oblicuo. Asimismo, el software CAM debe calcular trayectorias de colisión y utilizar fresas de vástago largo para que el cabezal no golpee el disco cerámico al penetrar en ángulo."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Criterio según la posición: sector anterior frente a posteriores"
+      },
+      {
+        "tipo": "p",
+        "texto": "En incisivos y caninos, el objetivo principal es desviar el canal hacia el cíngulo para conservar intacto el frente estético de zirconio, impidiendo sombras oscuras o reconstrucciones de composite visibles en vestibular."
+      },
+      {
+        "tipo": "p",
+        "texto": "En molares y premolares, la angulación persigue otro propósito: sacar la chimenea de las cúspides de apoyo (palatinas superiores o vestibulares inferiores) para situarla en la fosa central o en vertientes no funcionales. Así se protege la anatomía oclusal, se eliminan interferencias en céntrica y se reduce el desgaste prematuro del sellado restaurador."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Ti-Base angulada frente a pilar Multi-Unit"
+      },
+      {
+        "tipo": "tabla",
+        "texto": "Criterio | Ti-Base con chimenea angulada | Pilar Multi-Unit angulado\nIndicación habitual | Coronas unitarias y puentes cortos | Arcadas completas y rehabilitaciones múltiples\nCompensación angular | De 15° a 30° dentro de la corona | 17° y 30° en el aditamento transmucoso\nNivel de conexión protésica | Antirrotatoria o rotatoria directa a implante | Conexión cónica estandarizada supragingival\nPerfil de emergencia | Personalizable en zirconio desde la plataforma | Fijo según la altura de cuello del pilar comercial\nEspacio vertical requerido | Menor altura oclusal | Mayor altura interoclusal por el pilar intermedio"
+      },
+      {
+        "tipo": "h2",
+        "texto": "Paso a paso en clínica para la colocación y el sellado"
+      },
+      {
+        "tipo": "p",
+        "texto": "Para colocar una restauración con chimenea angulada con total seguridad, recomendamos una secuencia ordenada en el sillón:"
+      },
+      {
+        "tipo": "ol",
+        "texto": "Comprobación del asiento: posicionar la corona sobre el implante y verificar radiográficamente el ajuste pasivo de la base de titanio con la plataforma antes de dar torque.\nInserción del tornillo: guiar el tornillo limpio con el destornillador esférico correspondiente, asegurando que entre suave y asiente al fondo sin restos de saliva ni sangre en la rosca.\nAjuste dinamométrico: aplicar el valor de torque prescrito por el fabricante de la Ti-Base (generalmente entre 20 y 30 N·cm según métrica), esperar dos minutos para compensar el asentamiento microscópico del metal y reapretar al mismo valor.\nAislamiento interno: condensar de 2 a 3 mm de cinta de teflón estéril en el fondo de la chimenea sobre la cabeza del tornillo para proteger la ranura sin invadir el tercio oclusal.\nSellado definitivo: acondicionar la cerámica con silano, aplicar adhesivo y obturar el acceso con composite directo, modelando la anatomía y puliendo a fondo la superficie."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Planificación digital en Innovadental"
+      },
+      {
+        "tipo": "p",
+        "texto": "En Innovadental trabajamos prótesis fija sobre <a href=\"https://innovadental.net/es/blog/base-titanio-vs-aditamento-mecanizado-implantes\">bases de titanio mecanizadas</a> con librerías CAD homologadas para chimeneas anguladas. Como <a href=\"https://innovadental.net/es/blog/laboratorio-protesis-dental-coruna-galicia\">laboratorio dental en A Coruña</a> que da servicio a clínicas de toda Galicia, revisamos cada archivo digital antes de fresar. Si tras el <a href=\"https://innovadental.net/es/blog/scan-body-digital-problemas-ajuste-implantes\">escaneado intraoral con scan body</a> tienes dudas sobre la viabilidad de la angulación o el grosor de cerámica disponible, llámanos antes de cerrar la prescripción. Revisamos juntos el eje en el software para garantizar una salida pasiva y resistente."
+      },
+      {
+        "tipo": "p",
+        "texto": "Ayudándonos mutuamente, planificar es más fácil — y el resultado, más predecible. Si quieres valorar un caso, llámanos al +34 981 65 20 66 o escríbenos a través de <a href=\"https://innovadental.net/es/contacte-innovadental\">nuestro formulario de contacto</a>."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Qué se debe hacer si se daña la ranura del tornillo angulado durante el apriete?",
+        "a": "Al tratarse de una cabeza esférica con alojamiento lobular, los extractores convencionales no suelen morder bien. Conviene recurrir al kit de rescate específico del fabricante de la base o utilizar con precaución una fresa de tungsteno fina para labrar una ranura plana en la cabeza sin tocar el cuello del implante."
+      },
+      {
+        "q": "¿Se pueden combinar chimeneas anguladas con pilares Multi-Unit en una misma prótesis?",
+        "a": "Sí. Cuando la divergencia entre implantes supera la corrección angular máxima del Multi-Unit estándar, se pueden diseñar chimeneas anguladas sobre las cofias intermedias para sumar corrección geométrica y conseguir un eje de inserción completamente pasivo en arcadas complejas."
+      }
+    ],
+    "tags": [
+      "Prótesis sobre implantes",
+      "CAD/CAM",
+      "Zirconio",
+      "Implantología digital"
+    ],
+    "foto": "cat-zim-ti-1.jpg",
+    "alt_foto": "Corona de zirconio fresada con chimenea angulada sobre base de titanio mecanizada"
+  },
+  "brief": {
+    "intencion": "Informativa y comercial B2B. Los odontólogos buscan comprender cómo solventar emergencias desfavorables del canal de atornillado (evitando que emerja por vestibular en sector estético o cúspides de apoyo en posteriores) mediante canales de acceso angulados (ASC / chimeneas anguladas de 15° a 25°-30°), qué aditamentos/tornillos específicos (Ball Head, destornilladores esféricos/hexalobulares) se precisan y cómo se gestiona el fresado CAD/CAM para mantener el torque pasivo sin fracturas.",
+    "respuesta_directa": "Las chimeneas anguladas (o Angulated Screw Channel, ASC) permiten desviar el canal de acceso del tornillo protésico entre 15° y hasta 25°-30° respecto al eje longitudinal del implante mediante diseño CAD/CAM y bases de titanio compatibles. Esto traslada la salida del tornillo de la cara vestibular o bordes incisales hacia la cara palatina, lingual o fosa oclusal sin recurrir a coronas cementadas. Para su fijación clínica segura se emplean tornillos con cabeza semiesférica o curva y destornilladores específicos que transmiten el torque axial completo sin redondear la conexión.",
+    "que_cubren_los_top": [
+      "Definición básica del canal de acceso angulado frente a prótesis cementadas.",
+      "Rango angular comercial habitual (desviaciones de hasta 20°, 25° y 30° según fabricante).",
+      "Compatibilidad con bibliotecas de software CAD (Exocad, 3Shape) y pilares mecanizados/interfases Ti-Base.",
+      "Uso de destornilladores especiales (punta de bola o torx modificado/ball head) para apretar con angulación.",
+      "Evitar el cementado subgingival residual y preservar la reversibilidad de la restauración atornillada."
+    ],
+    "huecos": [
+      "Falta de detalle sobre el grosor mínimo de pared residual de zirconio requerido alrededor de la chimenea inclinada para evitar fracturas durante el fresado o la carga cíclica.",
+      "Aclaración metrológica y cinemática: cómo afecta la angulación a la pérdida de precarga (torque clamping force) y la necesidad de usar valores exactos de N·cm prescritos por el fabricante de la base.",
+      "Protocolo de fresado de 5 ejes: limitaciones físicas de las fresas de laboratorio al penetrar chimeneas anguladas con diámetros reducidos (fresas de vástago largo y calibración de colisión en CAM).",
+      "Diferenciación clara entre angulación sobre implante directo (Ti-Base rotatoria/antirrotatoria) versus sobre pilares intermedios cónicos Multi-Unit.",
+      "Errores frecuentes en clínica: intentar apretar tornillos de cabeza esférica con destornilladores hexagonales estándar del sistema del implante."
+    ],
+    "preguntas_reales": [
+      "¿Hasta cuántos grados reales se puede angular la chimenea de una corona sobre implantes sin comprometer la resistencia?",
+      "¿Qué destornillador se necesita para apretar un tornillo angulado en clínica?",
+      "¿Se puede aplicar el mismo torque del implante original a un tornillo angulado (ej. 25-30 N·cm)?",
+      "¿En qué casos es preferible pilar multi-unit angulado frente a chimenea angulada sobre ti-base?",
+      "¿Por qué se astilla o fractura el zirconio en la zona del orificio lingual angulado?"
+    ],
+    "estructura": [
+      "H2: ¿Qué son las chimeneas anguladas y cómo transforman la prótesis atornillada?",
+      "H2: Límites biomecánicos: angulación entre 15° y 30° sin pérdida de precarga ni fractura",
+      "H2: Mecánica de fijación: bases mecanizadas, tornillos de cabeza esférica y destornilladores dedicados",
+      "H2: Diseño y fresado CAD/CAM: espesores críticos de pared y cinemática en 5 ejes",
+      "H2: Sector anterior vs. sector posterior: indicaciones clínicas prioritarias",
+      "H2: Protocolo clínico en box: inserción, apriete controlado y sellado de la chimenea lingualizada",
+      "H2: Soluciones digitales de angulación en Innovadental: precisión y ajuste para clínicas de Galicia"
+    ],
+    "palabras_objetivo": 1500,
+    "entidades": [
+      "Angulated Screw Channel (ASC)",
+      "Ti-Base (Bases de titanio mecanizadas)",
+      "Dynamic Abutment / Ball Head System (BHS30)",
+      "Exocad DentalCAD",
+      "3Shape Dental System",
+      "Zirconio translúcido multicapa 3Y-TZP / 4Y-PSZ",
+      "Tornillos de titanio Grado 5 / recubrimiento DLC",
+      "Destornillador esférico hexalobular (Omnigrip / Torx modificado)",
+      "Precarga y par de apriete (Torque N·cm)",
+      "Fresado CNC en 5 ejes",
+      "Eje de inserción protésico",
+      "Multi-Unit Abutment"
+    ],
+    "fuentes_verificadas": []
+  },
+  "html": "<p><strong>Las chimeneas anguladas en implantes (Angulated Screw Channel o ASC) permiten redirigir el canal protésico entre 15° y 30° respecto al eje longitudinal del implante mediante diseño CAD/CAM y bases de titanio mecanizadas.</strong> Esta técnica traslada la salida del tornillo desde la cara vestibular o el borde incisal hacia el cíngulo palatino o la fosa oclusal, eliminando la necesidad de coronas cementadas. Para fijar la prótesis con seguridad en clínica se emplean tornillos de cabeza esférica y destornilladores específicos que transmiten el torque sin deformar la conexión ni perder precarga.</p>\n<h2>Qué resuelve la chimenea angulada frente a la corona cementada</h2>\n<p>Durante años, una emergencia desfavorable hacia vestibular en el sector anterior planteaba un dilema incómodo: recurrir a una corona cementada y asumir el peligro del cemento subgingival residual, o atornillar y tolerar una chimenea antiestética en pleno borde incisal. Las chimeneas anguladas resuelven ese compromiso desde el diseño digital.</p>\n<p>El sistema combina el vaciado del canal oblicuo en la estructura de zirconio con una base de titanio mecanizada (Ti-Base) que aloja un tornillo de cabeza semiesférica. Al variar la trayectoria del canal dentro del volumen cerámico, conservamos la reversibilidad del trabajo atornillado y dejamos la cara vestibular completamente limpia y protegida.</p>\n<p>Sin cemento en el surco periimplantario y sin perforar el frente estético.</p>\n<h2>Límites biomecánicos de las chimeneas anguladas en implantes</h2>\n<p>El rango angular habitual de corrección se sitúa entre 15° y 25°, con sistemas específicos como Dynamic Abutment o BHS30 que alcanzan hasta los 30°. Más allá de esa cifra, la física impone sus límites. Cuanto mayor es la inclinación del canal respecto al eje largo del implante, mayor fricción se produce entre la punta del destornillador, la cabeza del tornillo y las paredes internas de la base.</p>\n<p>Esa resistencia parásita disipa parte del esfuerzo aplicado con la carraca dinamométrica antes de que se convierta en tensión axial sobre la rosca (la llamada clamping force o precarga). Si la precarga cae por debajo del umbral de seguridad, el tornillo se aflojará con los ciclos masticatorios. Por este motivo, estos tornillos incorporan recubrimientos antifricción como nitruro de titanio o carbono tipo diamante (DLC) y exigen respetar el torque específico pautado por el fabricante de la base (habitualmente entre 20 y 30 N·cm según la métrica), en lugar de aplicar a ciegas el valor del implante original.</p>\n<h2>Tornillos de bola y destornilladores: por qué no sirven las puntas estándar</h2>\n<p>En el laboratorio vemos con frecuencia incidentes derivados de mezclar componentes. El tornillo de una chimenea angulada no tiene una cabeza ranurada convencional: su geometría exterior es esférica y su cajetín interno presenta un perfil lobular específico (tipo Torx modificado u Omnigrip) pensado para mantener el contacto continuo con el vástago inclinado.</p>\n<p>Intentar apretar este tornillo con la punta hexagonal estándar de la marca del implante es el camino más rápido para redondear la conexión. El hexágono solo muerde en dos aristas dentro de un alojamiento curvo y, al alcanzar los 20 N·cm, salta y destruye las muescas de apoyo. Retirar después ese tornillo atrapado en boca es una intervención larga y compleja. Cada interfaz exige sin excepción su destornillador de bola homologado.</p>\n<h2>Diseño CAD/CAM: espesores críticos y fresado en 5 ejes</h2>\n<p>Cuando inclinamos la chimenea 20° o 25° hacia palatino en software como Exocad o 3Shape, la salida lingual deja de ser circular y se convierte en una elipse alargada. En ese punto, el grosor de zirconio circundante se reduce de forma drástica. Si el espesor de pared residual en esa arista baja de 0,8 mm en anteriores o de 1,0 mm en molares, la pieza queda expuesta a fracturas durante el mecanizado o por fatiga tras la carga en boca.</p>\n<p>En el laboratorio verificamos estos espesores en el software CAD antes de enviar el trabajo al mecanizado. La fabricación de una chimenea angulada requiere obligatoriamente fresadoras CNC de 5 ejes continuos. Las máquinas de 4 ejes no pueden posicionar la herramienta en socavado para vaciar el túnel oblicuo. Asimismo, el software CAM debe calcular trayectorias de colisión y utilizar fresas de vástago largo para que el cabezal no golpee el disco cerámico al penetrar en ángulo.</p>\n<h2>Criterio según la posición: sector anterior frente a posteriores</h2>\n<p>En incisivos y caninos, el objetivo principal es desviar el canal hacia el cíngulo para conservar intacto el frente estético de zirconio, impidiendo sombras oscuras o reconstrucciones de composite visibles en vestibular.</p>\n<p>En molares y premolares, la angulación persigue otro propósito: sacar la chimenea de las cúspides de apoyo (palatinas superiores o vestibulares inferiores) para situarla en la fosa central o en vertientes no funcionales. Así se protege la anatomía oclusal, se eliminan interferencias en céntrica y se reduce el desgaste prematuro del sellado restaurador.</p>\n<h2>Ti-Base angulada frente a pilar Multi-Unit</h2>\n<div style=\"overflow-x:auto\"><table><thead><tr><th>Criterio</th><th>Ti-Base con chimenea angulada</th><th>Pilar Multi-Unit angulado</th></tr></thead><tbody><tr><td>Indicación habitual</td><td>Coronas unitarias y puentes cortos</td><td>Arcadas completas y rehabilitaciones múltiples</td></tr><tr><td>Compensación angular</td><td>De 15° a 30° dentro de la corona</td><td>17° y 30° en el aditamento transmucoso</td></tr><tr><td>Nivel de conexión protésica</td><td>Antirrotatoria o rotatoria directa a implante</td><td>Conexión cónica estandarizada supragingival</td></tr><tr><td>Perfil de emergencia</td><td>Personalizable en zirconio desde la plataforma</td><td>Fijo según la altura de cuello del pilar comercial</td></tr><tr><td>Espacio vertical requerido</td><td>Menor altura oclusal</td><td>Mayor altura interoclusal por el pilar intermedio</td></tr></tbody></table></div>\n<h2>Paso a paso en clínica para la colocación y el sellado</h2>\n<p>Para colocar una restauración con chimenea angulada con total seguridad, recomendamos una secuencia ordenada en el sillón:</p>\n<ol><li>Comprobación del asiento: posicionar la corona sobre el implante y verificar radiográficamente el ajuste pasivo de la base de titanio con la plataforma antes de dar torque.</li><li>Inserción del tornillo: guiar el tornillo limpio con el destornillador esférico correspondiente, asegurando que entre suave y asiente al fondo sin restos de saliva ni sangre en la rosca.</li><li>Ajuste dinamométrico: aplicar el valor de torque prescrito por el fabricante de la Ti-Base (generalmente entre 20 y 30 N·cm según métrica), esperar dos minutos para compensar el asentamiento microscópico del metal y reapretar al mismo valor.</li><li>Aislamiento interno: condensar de 2 a 3 mm de cinta de teflón estéril en el fondo de la chimenea sobre la cabeza del tornillo para proteger la ranura sin invadir el tercio oclusal.</li><li>Sellado definitivo: acondicionar la cerámica con silano, aplicar adhesivo y obturar el acceso con composite directo, modelando la anatomía y puliendo a fondo la superficie.</li></ol>\n<h2>Planificación digital en Innovadental</h2>\n<p>En Innovadental trabajamos prótesis fija sobre <a href=\"https://innovadental.net/es/blog/base-titanio-vs-aditamento-mecanizado-implantes\">bases de titanio mecanizadas</a> con librerías CAD homologadas para chimeneas anguladas. Como <a href=\"https://innovadental.net/es/blog/laboratorio-protesis-dental-coruna-galicia\">laboratorio dental en A Coruña</a> que da servicio a clínicas de toda Galicia, revisamos cada archivo digital antes de fresar. Si tras el <a href=\"https://innovadental.net/es/blog/scan-body-digital-problemas-ajuste-implantes\">escaneado intraoral con scan body</a> tienes dudas sobre la viabilidad de la angulación o el grosor de cerámica disponible, llámanos antes de cerrar la prescripción. Revisamos juntos el eje en el software para garantizar una salida pasiva y resistente.</p>\n<p>Ayudándonos mutuamente, planificar es más fácil — y el resultado, más predecible. Si quieres valorar un caso, llámanos al +34 981 65 20 66 o escríbenos a través de <a href=\"https://innovadental.net/es/contacte-innovadental\">nuestro formulario de contacto</a>.</p>\n<h2>Preguntas frecuentes</h2>\n<h3>¿Qué se debe hacer si se daña la ranura del tornillo angulado durante el apriete?</h3><p>Al tratarse de una cabeza esférica con alojamiento lobular, los extractores convencionales no suelen morder bien. Conviene recurrir al kit de rescate específico del fabricante de la base o utilizar con precaución una fresa de tungsteno fina para labrar una ranura plana en la cabeza sin tocar el cuello del implante.</p>\n<h3>¿Se pueden combinar chimeneas anguladas con pilares Multi-Unit en una misma prótesis?</h3><p>Sí. Cuando la divergencia entre implantes supera la corrección angular máxima del Multi-Unit estándar, se pueden diseñar chimeneas anguladas sobre las cofias intermedias para sumar corrección geométrica y conseguir un eje de inserción completamente pasivo en arcadas complejas.</p>"
+}

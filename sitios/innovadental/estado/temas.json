@@ -13,7 +13,8 @@
     "prioridad": 95,
     "por_que": "GSC evidencia consultas locales de valor transaccional ('protesico dental coruña', 'laboratorio dental digital', 'flujo de trabajo digital'). Falta un contenido de decisión que exponga ventajas logísticas, cercanía y soporte directo en Galicia.",
     "enfoque": "Artículo comercial y de servicio local: cómo una clínica de A Coruña, Santiago, Ferrol o Lugo agiliza sus tiempos de entrega, reduce repeticiones de pruebas y recibe asistencia técnica directa conectando su escáner con Innovadental en Culleredo.",
-    "estado": "pendiente"
+    "estado": "repetido",
+    "motivo": "«flujo de trabajo digital laboratorio dental» ya da 69 impresiones a https://innovadental.net/es/blog/flujo-trabajo-digital-clinica-laboratorio-protesis"
   },
   {
     "slug": "aflojamiento-tornillo-protesis-implantes",
@@ -45,7 +46,7 @@
     "prioridad": 91,
     "por_que": "La alternativa entre cementar o atornillar en sector anterior depende críticamente de corregir la emergencia. Los dentistas buscan soluciones protésicas para no recurrir a cementado subgingival de riesgo.",
     "enfoque": "Demostración de planificación digital y fresado CAD con canales de acceso angulados (hasta 25°-30°), manteniendo estética vestibular intacta y torque axial seguro con bases específicas.",
-    "estado": "pendiente"
+    "estado": "publicado"
   },
   {
     "slug": "protesis-hibrida-rotura-dientes-composite",

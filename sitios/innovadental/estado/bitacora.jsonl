@@ -146,3 +146,8 @@
 {"t": "2026-12-13T21:02:19", "sitio": "innovadental", "evento": "aprendizaje", "clusters": 15, "hipotesis": 1, "frecuencia_recomendada": 3}
 {"t": "2026-12-13T21:02:55", "sitio": "innovadental", "evento": "investigacion", "nuevos": 15, "en_cola": 23}
 {"t": "2026-12-13T21:02:55", "sitio": "innovadental", "evento": "coste", "usd": 0.0391, "modelo": "gemini-3.8-flash", "entrada": 27371, "salida": 4959, "busquedas": 4}
+{"t": "2026-12-15T01:08:16", "sitio": "innovadental", "evento": "tema_repetido", "slug": "impresion-analogica-vs-digital-implantes-galicia", "motivo": "«flujo de trabajo digital laboratorio dental» ya da 69 impresiones a https://innovadental.net/es/blog/flujo-trabajo-digital-clinica-laboratorio-protesis"}
+{"t": "2026-12-15T01:11:30", "sitio": "innovadental", "evento": "edicion", "slug": "chimeneas-anguladas-implantes-estetica", "intento": 1, "nota_min": 10, "problemas": 1}
+{"t": "2026-12-15T01:12:27", "sitio": "innovadental", "evento": "edicion", "slug": "chimeneas-anguladas-implantes-estetica", "intento": 2, "nota_min": 10, "problemas": 0}
+{"t": "2026-12-15T01:12:30", "sitio": "innovadental", "evento": "publicado", "slug": "chimeneas-anguladas-implantes-estetica", "url": "https://innovadental.net/es/blog/chimeneas-anguladas-implantes-estetica", "palabras": 1177}
+{"t": "2026-12-15T01:12:30", "sitio": "innovadental", "evento": "coste", "usd": 0.1631, "modelo": "gemini-3.8-flash", "entrada": 42071, "salida": 35087, "busquedas": 10}
