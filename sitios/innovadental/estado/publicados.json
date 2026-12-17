@@ -780,5 +780,39 @@
     "publicado": "2026-12-15",
     "simulado": false,
     "borrador": false
+  },
+  {
+    "slug": "disilicato-de-litio-en-bruxistas",
+    "post_id": "541214866659",
+    "url": "https://innovadental.net/es/blog/disilicato-de-litio-en-bruxistas",
+    "titulo": "Disilicato de litio en pacientes bruxistas: límites y diseño",
+    "titulo_seo": "Disilicato de litio en pacientes bruxistas: guía clínica",
+    "meta_description": "Disilicato de litio en pacientes bruxistas: espesor mínimo en sector posterior, protocolo de cementado adhesivo y cuándo elegir zirconio monolítico.",
+    "keyword": "disilicato de litio en pacientes bruxistas",
+    "cluster": "ceramica-y-estetica",
+    "intencion": "comparativa",
+    "etapa": "consideracion",
+    "prioridad": 83,
+    "palabras": 1965,
+    "h2": 6,
+    "tablas": 1,
+    "faq": 0,
+    "variante": {
+      "experimento": "longitud",
+      "brazo": "B",
+      "descripcion": "Extensión 1900-2400 palabras, cobertura exhaustiva del tema.",
+      "estrato": "innovadental:ceramica-y-estetica"
+    },
+    "foto": "lab-corona-molar-ceramica.jpg",
+    "nota_editor": {
+      "utilidad": 10,
+      "rigor": 10,
+      "naturalidad": 10,
+      "seo": 10,
+      "experiencia": 10
+    },
+    "publicado": "2026-12-17",
+    "simulado": false,
+    "borrador": false
   }
 ]

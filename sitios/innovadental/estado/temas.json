@@ -30,7 +30,8 @@
     "prioridad": 92,
     "por_que": "Consulta recurrente y crítica para odontólogos según SERP y literatura clínica (problemas de torque, micromovimientos y falta de ajuste pasivo). Las clínicas buscan respuestas de laboratorio sobre cómo evitarlo desde el fresado y diseño CAD.",
     "enfoque": "Análisis técnico de laboratorio sobre biomecánica del torque, pérdida de precarga y discrepancias pasivas microscópicas, explicando cómo el mecanizado de alta precisión y bases de titanio calibradas resuelven la recidiva en clínica.",
-    "estado": "pendiente"
+    "estado": "descartado",
+    "motivo": "Calidad insuficiente tras 3 ediciones: ['expresión prohibida: «revolucion»']"
   },
   {
     "slug": "chimeneas-anguladas-implantes-estetica",
@@ -94,7 +95,8 @@
     "prioridad": 87,
     "por_que": "El blog de Innovadental tracciona casi 1.000 impresiones con el artículo de protocolo de Maryland. Complementar atacando el problema clínico número uno (el fracaso adhesivo) atrae tráfico de dentistas frustrados con sus laboratorios actuales.",
     "enfoque": "Diagnóstico de fallos mecánicos y químicos: contaminación salivar, grosor de aleta inferior a 0.7 mm, diseño en extensión vs retenedor doble y preparación superficial del zirconio en laboratorio (MDP y óxido de alúmina).",
-    "estado": "pendiente"
+    "estado": "repetido",
+    "motivo": "«puente maryland de zirconio» ya da 26 impresiones a https://innovadental.net/es/blog/puente-maryland-zirconio-protocolo-adhesion"
   },
   {
     "slug": "ferula-michigan-ajuste-oclusal-laboratorio",
@@ -158,7 +160,7 @@
     "prioridad": 83,
     "por_que": "GSC muestra cientos de impresiones en 'corona de disilicato de litio'. El dilema constante del dentista es si arriesgarse a usarlo en sectores posteriores de pacientes parafuncionales o forzar zirconio monolítico menos estético.",
     "enfoque": "Límites biomecánicos reales: espesores mínimos oclusales (>1.5 mm), importancia del cementado adhesivo estricto para ganar resistencia compresiva y cuándo el laboratorio recomienda pivotar hacia híbridos o zirconio Prime.",
-    "estado": "pendiente"
+    "estado": "publicado"
   },
   {
     "slug": "ataches-sobredentaduras-comparativa",

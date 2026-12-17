@@ -151,3 +151,12 @@
 {"t": "2026-12-15T01:12:27", "sitio": "innovadental", "evento": "edicion", "slug": "chimeneas-anguladas-implantes-estetica", "intento": 2, "nota_min": 10, "problemas": 0}
 {"t": "2026-12-15T01:12:30", "sitio": "innovadental", "evento": "publicado", "slug": "chimeneas-anguladas-implantes-estetica", "url": "https://innovadental.net/es/blog/chimeneas-anguladas-implantes-estetica", "palabras": 1177}
 {"t": "2026-12-15T01:12:30", "sitio": "innovadental", "evento": "coste", "usd": 0.1631, "modelo": "gemini-3.8-flash", "entrada": 42071, "salida": 35087, "busquedas": 10}
+{"t": "2026-12-17T12:39:00", "sitio": "innovadental", "evento": "edicion", "slug": "aflojamiento-tornillo-protesis-implantes", "intento": 1, "nota_min": 9, "problemas": 3}
+{"t": "2026-12-17T12:40:09", "sitio": "innovadental", "evento": "edicion", "slug": "aflojamiento-tornillo-protesis-implantes", "intento": 2, "nota_min": 9, "problemas": 1}
+{"t": "2026-12-17T12:40:56", "sitio": "innovadental", "evento": "edicion", "slug": "aflojamiento-tornillo-protesis-implantes", "intento": 3, "nota_min": 10, "problemas": 1}
+{"t": "2026-12-17T12:40:56", "sitio": "innovadental", "evento": "descartado", "slug": "aflojamiento-tornillo-protesis-implantes", "motivo": "Calidad insuficiente tras 3 ediciones: ['expresión prohibida: «revolucion»']"}
+{"t": "2026-12-17T12:40:57", "sitio": "innovadental", "evento": "tema_repetido", "slug": "descementado-puente-maryland-causas", "motivo": "«puente maryland de zirconio» ya da 26 impresiones a https://innovadental.net/es/blog/puente-maryland-zirconio-protocolo-adhesion"}
+{"t": "2026-12-17T12:43:58", "sitio": "innovadental", "evento": "edicion", "slug": "disilicato-de-litio-en-bruxistas", "intento": 1, "nota_min": 10, "problemas": 1}
+{"t": "2026-12-17T12:45:14", "sitio": "innovadental", "evento": "edicion", "slug": "disilicato-de-litio-en-bruxistas", "intento": 2, "nota_min": 10, "problemas": 0}
+{"t": "2026-12-17T12:45:16", "sitio": "innovadental", "evento": "publicado", "slug": "disilicato-de-litio-en-bruxistas", "url": "https://innovadental.net/es/blog/disilicato-de-litio-en-bruxistas", "palabras": 1965}
+{"t": "2026-12-17T12:45:16", "sitio": "innovadental", "evento": "coste", "usd": 0.4216, "modelo": "gemini-3.8-flash", "entrada": 108395, "salida": 90737, "busquedas": 18}

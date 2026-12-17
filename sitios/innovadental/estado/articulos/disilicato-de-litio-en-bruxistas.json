@@ -1,0 +1,215 @@
+{
+  "articulo": {
+    "titulo": "Disilicato de litio en pacientes bruxistas: límites y diseño",
+    "titulo_seo": "Disilicato de litio en pacientes bruxistas: guía clínica",
+    "meta_description": "Disilicato de litio en pacientes bruxistas: espesor mínimo en sector posterior, protocolo de cementado adhesivo y cuándo elegir zirconio monolítico.",
+    "resumen": "Criterios biomecánicos y de laboratorio para restaurar piezas posteriores con disilicato de litio en bruxistas: espesores mínimos, protocolo de adhesión y cuándo elegir zirconio monolítico.",
+    "bloques": [
+      {
+        "tipo": "p",
+        "texto": "<strong>El disilicato de litio en pacientes bruxistas no está formalmente contraindicado si el hábito es leve o moderado, se respetan espesores oclusales mínimos de 1,5 mm (1,8 a 2,0 mm en molares) y se garantiza un cementado estrictamente adhesivo.</strong> Con bruxismo excéntrico severo, espacio interoclusal menor de 1,2 mm o coronas unitarias sobre implantes en molares, el riesgo de fractura por fatiga desaconseja este material y obliga a derivar el caso hacia zirconio monolítico."
+      },
+      {
+        "tipo": "p",
+        "texto": "En el laboratorio recibimos con frecuencia impresiones y archivos intraorales donde se solicitan <a href=\"https://innovadental.net/es/blog/disilicato-de-litio-para-coronas-dentales\">coronas de disilicato de litio</a> para pacientes que presentan facetas de desgaste evidentes en piezas contiguas. Al disilicato (sea prensado o maquinado con IPS e.max) le tenemos una gran predilección técnica por su fiabilidad en clínica y su estética. Una vez cementado, su desgaste y su módulo de flexión se comportan de forma muy similar al esmalte natural. Pero someter una vitrocerámica a fuerzas parafuncionales exige entender con precisión cómo viajan las cargas desde la cúspide funcional hasta el muñón."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Disilicato de litio en pacientes bruxistas: mito frente a riesgo real"
+      },
+      {
+        "tipo": "p",
+        "texto": "Durante años existió el dogma de que cualquier manifestación de bruxismo anulaba las cerámicas libres de metal en sectores posteriores. Con la consolidación del disilicato de litio (resistencia a la flexión biaxial de 360 a 500 MPa y tenacidad a la fractura en torno a 2,2-2,5 MPa·m½), ese criterio cambió de forma notable."
+      },
+      {
+        "tipo": "p",
+        "texto": "El ensayo clínico de Wolfgang Bömicke y su equipo en la Universidad de Heidelberg, publicado en el <em>Journal of Dentistry</em>, evaluó durante tres años coronas monolíticas en molares de pacientes con bruxismo del sueño confirmado mediante registros de electromiografía portátil. La supervivencia se situó entre el 95,2 % y el 100 %, sin que el bruxismo provocara un aumento estadísticamente significativo de fallos mecánicos frente a los pacientes sin parafunción. El material aguanta, pero no bajo cualquier circunstancia."
+      },
+      {
+        "tipo": "p",
+        "texto": "Conviene diferenciar el tipo de esfuerzo parafuncional. En el apretamiento céntrico puro predominan las fuerzas axiales y de compresión. Las vitrocerámicas soportan compresiones muy elevadas (por encima de 2000 MPa) si el lecho de cemento y el muñón son rígidos; en este escenario, el disilicato tolera bien la sobrecarga vertical. En cambio, en la fricción excéntrica entran en juego vectores horizontales y fuerzas de cizallamiento continuadas que inducen tensiones de tracción en la base de las cúspides. Las cerámicas vítreas no toleran tracciones repetidas: si la anatomía presenta pendientes empinadas o guías con interferencias, cualquier microfisura superficial puede evolucionar hacia una fractura catastrófica."
+      },
+      {
+        "tipo": "p",
+        "texto": "El peligro rara vez es el impacto axial aislado. Surge cuando la corona tropieza en lateralidades o propulsión con desoclusiones planas o deficientes, generando un brazo de palanca que la cerámica no puede compensar mediante deformación plástica."
+      },
+      {
+        "tipo": "h2",
+        "texto": "El espesor en sector posterior y el límite de los 1,5 mm"
+      },
+      {
+        "tipo": "p",
+        "texto": "Ivoclar fija en sus especificaciones técnicas que una corona total posterior en disilicato requiere un espesor oclusal mínimo de 1,5 mm en fosa y vertientes cuspídeas, aconsejando llevarlo a 1,8 o 2,0 mm en cúspides de apoyo si hay sobrecarga parafuncional."
+      },
+      {
+        "tipo": "p",
+        "texto": "La relación entre espesor y resistencia a la rotura no es proporcional, sino exponencial. En ensayos de fatiga cíclica recogidos en <em>RSC Advances</em>, las muestras con espesores entre 1,2 y 1,5 mm duplican con creces la resistencia a la fractura respecto a preparaciones de 0,6 a 0,8 mm, superando los 1800 N de carga cuando están unidas a un sustrato rígido. Un paciente apretador llega a generar entre 600 y 900 N durante episodios nocturnos involuntarios. Trabajar con espesores submilimétricos en disilicato sitúa la restauración en una zona de riesgo constante."
+      },
+      {
+        "tipo": "p",
+        "texto": "Cuando calibramos el diseño en Exocad o 3Shape, el software marca en rojo cualquier punto por debajo del parámetro de seguridad. Si en el muñón solo quedan 0,9 mm de espacio interoclusal en fosa central, solo caben dos opciones: engrosar la anatomía virtual (lo que obligará a desgastar la cara oclusal en clínica al colocarla) o fresar con espesor insuficiente, asumiendo que romperá pronto."
+      },
+      {
+        "tipo": "p",
+        "texto": "Para que el disilicato responda en un paciente que aprieta, la preparación debe cumplir tres pautas geométricas concretas. Primero, un hombro redondeado o chamfer profundo de al menos 1,0 mm, bien definido y pulido, evitando biseles finos o filos de cuchillo que concentren estrés en el cuello. Segundo, una reducción oclusal anatómica que reproduzca las vertientes de las cúspides en lugar de crear un muñón plano, lo que evitará espesores dispares. Y tercero, ángulos axio-oclusales y cúspides del muñón redondeados; una arista viva dejada por una fresa cilíndrica actúa como una cuña interna que parte la cerámica ante la primera sobrecarga oclusal."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Cementado adhesivo y resistencia del monobloque"
+      },
+      {
+        "tipo": "p",
+        "texto": "Una corona de disilicato apoyada de forma pasiva sobre el muñón sin adhesión real es solo un vidrio reforzado relativamente vulnerable. La resistencia mecánica del conjunto depende de la formación del monobloque estructural diente-cemento-restauración, más que de la dureza aislada del material vítreo."
+      },
+      {
+        "tipo": "p",
+        "texto": "El módulo de elasticidad del disilicato de litio (~95 GPa) es muy cercano al del esmalte dental natural (~84 GPa), a diferencia del zirconio, que supera los 210 GPa. Cuando la corona se adhiere con resina a una dentina que ronda los 15-18 GPa, la deformación elástica ante la carga se transmite de manera progresiva. Fijar e.max con fosfato de zinc, ionómero de vidrio o cementos autoadhesivos en muñones sin retención mecánica provoca flexión diferencial sobre un lecho quebradizo, generando grietas radiales en el intradós."
+      },
+      {
+        "tipo": "p",
+        "texto": "El protocolo químico de adhesión en el gabinete dental debe ser exacto:"
+      },
+      {
+        "tipo": "ol",
+        "texto": "Grabado del intradós cerámico: ácido fluorhídrico (HF) al 4,5-9 % durante 20 segundos exactos. Prolongar el grabado no aporta más adhesión: destruye la matriz vítrea en exceso, debilita la estructura cristalina y genera sales insolubles.\nLavado y limpieza: lavado con agua abundante durante 30 segundos y posterior limpieza en baño de ultrasonidos con alcohol isopropílico para retirar fluorosilicatos precipitados.\nSilanización: agente de acoplamiento de silano durante 60 segundos, evaporando el solvente con aire templado para consolidar los enlaces siloxano estables.\nFijación con resina compuesta: en piezas posteriores con espesores de 1,5 mm o más, la fotopolimerización se atenúa. Emplea un cemento de polimerización dual (como Variolink Esthetic DC) con su adhesivo compatible, asegurando el fraguado en fondos de caja y márgenes subgingivales."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Causas habituales de rotura en el laboratorio"
+      },
+      {
+        "tipo": "p",
+        "texto": "Al revisar piezas que vuelven al laboratorio para repetir, casi nunca encontramos un defecto intrínseco del lingote de prensado o del bloque de fresado. La causa responde casi siempre a una combinación desafortunada entre diseño geométrico, tallado y ajuste oclusal."
+      },
+      {
+        "tipo": "p",
+        "texto": "El primer error recurrente es recurrir a coronas estratificadas en sectores posteriores de pacientes apretadores. La cerámica feldespática de recubrimiento tiene una resistencia a la flexión de 80 a 120 MPa. En un molar bruxista, estratificar una cúspide funcional provocará chipping o desprendimiento cerámico laminar con total seguridad. En pacientes con parafunción, el disilicato posterior debe diseñarse y procesarse siempre a <strong>volumen total anatómico (monolítico)</strong>, reduciendo la caracterización a maquillaje de superficie y glaseado."
+      },
+      {
+        "tipo": "p",
+        "texto": "El segundo motivo son los ángulos internos vivos en la preparación. Las fresas de mecanizado CAD/CAM tienen un radio de curvatura determinado (habitualmente entre 0,6 y 1,0 mm en las herramientas de acabado). Si la fresa de tallado en clínica ha dejado un ángulo axiopulpar en punta o un escalón agudo, el software compensa mediante un sobremecanizado (overmilling) interior. Ese hueco queda ocupado por un espesor excesivo de cemento, privando a la cerámica del soporte uniforme del muñón y creando un punto crítico de concentración de tensiones."
+      },
+      {
+        "tipo": "p",
+        "texto": "El tercer motivo es el ajuste oclusal en clínica con instrumental inadecuado. Retocar un contacto prematuro con fresa de diamante de grano medio sin abundante refrigeración de agua induce microfisuras térmicas y tensiones residuales. Si tras repasar la oclusión no se realiza un pulido secuencial minucioso con gomas diamantadas para vitrocerámica (hasta recuperar el brillo mecánico previo al glaseado), esa aspereza actuará como una lija contra el antagonista y servirá de inicio para grietas por fatiga."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Criterio protésico según el tipo de desgaste"
+      },
+      {
+        "tipo": "p",
+        "texto": "No todos los pacientes con signos de parafunción necesitan la misma solución protésica. En el laboratorio analizamos cada caso digital junto con el odontólogo para valorar qué material ofrece la mejor tasa de supervivencia en función del espacio interoclusal, la vitalidad del diente y el tipo de preparación requerida."
+      },
+      {
+        "tipo": "tabla",
+        "texto": "Criterio clínico | Disilicato de litio monolítico (IPS e.max) | Zirconio monolítico multicapa (IPS e.max ZirCAD Prime) | Cerámica híbrida (Enamic / Cera Smart)\nEspesor oclusal mínimo | 1,5 mm (1,8 a 2,0 mm en molares) | 0,8 a 1,0 mm | 1,5 a 2,0 mm en incrustaciones\nResistencia a la flexión | 360 – 500 MPa | 650 a 1200 MPa según capa | 130 – 240 MPa\nMódulo de elasticidad | ~95 GPa (cercano al esmalte) | >210 GPa (alta rigidez) | ~15 – 30 GPa (similar a dentina)\nMecanismo de fijación | Adhesión química estricta (HF + Silano + Resina) | Adhesión con MDP o cementado convencional | Adhesión micromecánica con silano y resina\nIndicación en bruxistas | Bruxismo leve-moderado con espacio suficiente y esmalte | Bruxismo severo, espacios reducidos (<1,2 mm) y sobre implantes | Inlays/onlays en vitales para amortiguar impacto"
+      },
+      {
+        "tipo": "p",
+        "texto": "En Innovadental aplicamos unas pautas de selección claras ante estos casos."
+      },
+      {
+        "tipo": "p",
+        "texto": "Mantenemos el disilicato de litio monolítico en pacientes con bruxismo leve a moderado que conservan suficiente esmalte periférico en la preparación, donde disponemos de al menos 1,5 mm de espacio oclusal libre en estática y dinámica, y donde el cementado con dique de goma es viable. Al desgastarse a un ritmo cercano al esmalte natural, ofrece una integración excelente sin agredir el diente opuesto."
+      },
+      {
+        "tipo": "p",
+        "texto": "Pivotamos hacia zirconio monolítico multicapa (como IPS e.max ZirCAD Prime o 3Y-TZP) ante bruxismo severo no controlado, desgastes con pérdida de dimensión vertical donde no se puede tallar más de 1,0 mm, coronas unitarias posteriores sobre implantes (donde la ausencia de ligamento periodontal traslada el impacto directo a la interfase) o situaciones con márgenes subgingivales donde aislar con dique de goma resulte imposible. Para un bruxista en posterior con compromiso de espacio, zirconio monolítico pulido a espejo; no lo dudaríamos."
+      },
+      {
+        "tipo": "p",
+        "texto": "Consideramos <a href=\"https://innovadental.net/es/blog/materiales-hibridos-cad-cam-enamic-lava-cera-smart\">bloques híbridos de resina y cerámica</a> (Vita Enamic, Cera Smart) en restauraciones parciales indirectas sobre molares o premolares vitales con sobrecarga. Su red polimérica interpenetrada amortigua el choque masticatorio antes de transmitirlo al muñón, disminuyendo la sensibilidad posoperatoria en preparaciones no retentivas."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Protección oclusal y comunicación con la clínica"
+      },
+      {
+        "tipo": "p",
+        "texto": "Rehabilitar un paciente con signos de parafunción sin gestionar el hábito de base traslada las fuerzas a la articulación temporomandibular o a los márgenes cervicales. Tras cementar restauraciones de disilicato en estos perfiles, la indicación de una <a href=\"https://innovadental.net/es/blog/ferula-de-descarga-digital-impresion-3d-vs-fresada\">férula de descarga tipo Michigan</a> es una medida de protección elemental. Diseñamos estas férulas mediante flujo digital CAD/CAM para lograr un asentamiento pasivo exacto, con contactos céntricos simultáneos y rampas caninas que desconectan la musculatura elevadora en movimientos excursivos."
+      },
+      {
+        "tipo": "p",
+        "texto": "Para que la planificación digital en nuestro <a href=\"https://innovadental.net/es/blog/laboratorio-protesis-dental-coruna-galicia\">laboratorio dental en A Coruña</a> (trabajamos desde O Burgo con clínicas de toda Galicia) sea predecible y evitemos repeticiones, este es el protocolo de información que necesitamos recibir en cada caso con sospecha de bruxismo:"
+      },
+      {
+        "tipo": "ul",
+        "texto": "Aviso explícito en la ficha de trabajo digital sobre la condición de paciente bruxista o apretador.\nEscaneado intraoral de arcada completa con margen generoso de mucosa, libre de saliva y reflejos, ya que el brillo el escáner lo interpreta como relieve falseado.\nRegistro de mordida estable en relación céntrica o máxima intercuspidación, evitando registros forzados que alteren el espacio real en el articulador virtual.\nComprobación en clínica del mapa de distancias del escáner antes de enviar el archivo; si detectas zonas con menos de 1,5 mm en fosa, es el momento de retocar el tallado antes de dar por cerrado el escaneado."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si dudas con algún software o con los espesores de una preparación, llámanos. Ayudándonos mutuamente, planificar es más fácil — y el resultado, más predecible."
+      }
+    ],
+    "faq": [],
+    "tags": [
+      "Prótesis fija",
+      "Disilicato de litio",
+      "Bruxismo",
+      "Flujo digital"
+    ],
+    "foto": "lab-corona-molar-ceramica.jpg",
+    "alt_foto": "Corona de molar en disilicato de litio monolítico mecanizada en laboratorio"
+  },
+  "brief": {
+    "intencion": "Informativa transaccional B2B (orientada a odontólogos y prostodoncistas que buscan criterios clínicos y biomecánicos claros sobre si es seguro colocar IPS e.max / disilicato en bruxistas, requerimientos de tallado, cementado y cuándo derivar al laboratorio hacia zirconio o híbridos).",
+    "respuesta_directa": "El disilicato de litio monolítico no está formalmente contraindicado en bruxismo leve a moderado si se respetan espesores oclusales mínimos de 1.5 mm (idealmente 1.8-2.0 mm en molares) y se garantiza un cementado estrictamente adhesivo (ácido fluorhídrico al 4.5-9% durante 20 segundos, silanización y composite resinoso dual). No obstante, ante bruxismo severo no controlado, espesores reducidos (<1.2 mm) o rehabilitaciones posteriores de alta carga, el laboratorio recomienda pivotar hacia zirconio monolítico multicapa (tipo Prime o 3Y-TZP) para evitar fracturas catastróficas.",
+    "que_cubren_los_top": [
+      "Definición y propiedades mecánicas estándar del disilicato de litio (resistencia flexural de 360 a 500 MPa).",
+      "Contraindicaciones generales del material (falta de esmalte, pilares cortos, prótesis fija de tramo largo en posteriores).",
+      "Comparativa básica y simplista entre coronas de disilicato de litio e.max y zirconio.",
+      "Recomendación genérica de colocar siempre férula de descarga nocturna tras finalizar el tratamiento."
+    ],
+    "huecos": [
+      "Análisis biomecánico del monobloque adhesivo: cómo el cementado adhesivo estricto triplica la resistencia a la fatiga compresiva frente al cementado convencional autoadhesivo o de ionómero.",
+      "Diferenciación entre bruxismo céntrico (apretamiento, fuerzas axiales) y excéntrico (fricción y cargas transversales/cizallamiento que inducen grietas por tensión).",
+      "Estrategia de diseño CAD/CAM desde el laboratorio: supresión de ángulos internos agudos, disminución de cúspides empinadas y diseño anatómico monolítico estricto (prohibida la estratificación en cúspides funcionales).",
+      "Criterios de transición de material: cuándo el laboratorio dental recomienda cambiar a bloques híbridos cerámicos (para absorber impacto en dientes vitales) o zirconio multicapa de alta resistencia (Ivoclar Prime / Katana HTML) cuando el espacio interoclusal es menor de 1.2 mm."
+    ],
+    "preguntas_reales": [
+      "¿Se puede poner una corona de e.max en un primer molar a un paciente que aprieta los dientes?",
+      "¿Qué espesor mínimo real de preparación necesita el disilicato de litio en molares bruxistas?",
+      "¿Por qué se fractura una corona de disilicato de litio a los pocos meses de colocada?",
+      "¿Qué protocolo de cementado es obligatorio en disilicato para que no rompa por fatiga?",
+      "¿Cuándo es preferible indicar zirconio monolítico antes que disilicato en sector posterior?"
+    ],
+    "estructura": [
+      "Disilicato de litio y bruxismo: ¿mito de contraindicación o riesgo biomecánico real?",
+      "Límites de espesor en sector posterior: por qué menos de 1.5 mm compromete la restauración",
+      "El papel crítico del cementado adhesivo: cómo se genera la resistencia compresiva del sistema",
+      "Causas habituales de fractura en e.max: errores de tallado, diseño CAD y oclusión",
+      "Árbol de decisión protésica: cuándo mantener disilicato y cuándo pivotar hacia zirconio Prime o híbridos",
+      "Protección oclusal y protocolo de laboratorio para clínicas dentales en Galicia"
+    ],
+    "palabras_objetivo": 1550,
+    "entidades": [
+      "IPS e.max Press",
+      "IPS e.max CAD",
+      "Ácido fluorhídrico (HF)",
+      "Silano (3-MPS)",
+      "Variolink Esthetic",
+      "Zirconio 3Y-TZP",
+      "IPS e.max ZirCAD Prime",
+      "Resistencia a la flexión biaxial (MPa)",
+      "Tenacidad a la fractura (KIC)",
+      "Cerámicas híbridas de matriz resinosa",
+      "Férula de descarga Michigan CAD/CAM"
+    ],
+    "fuentes_verificadas": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38311244/",
+        "dato": "Estudio clínico prospectivo aleatorizado de Bömicke et al. (Journal of Dentistry, 2024/2026) que constata tasas de supervivencia acumulada del 95.2% al 100% en coronas monolíticas de disilicato de litio y zirconio en molares a 3 años, demostrando que el bruxismo de sueño controlado no incrementa significativamente las fallas técnicas si se respetan los parámetros anatómicos y de adhesión."
+      },
+      {
+        "url": "https://www.ivoclar.com/es_es/products/all-ceramics/ips-e.max-press",
+        "dato": "Recomendaciones técnicas oficiales de Ivoclar para IPS e.max Press en sector posterior: espesor oclusal mínimo de 1.5 mm para coronas completas monolíticas e indicación estricta de cementación adhesiva en preparaciones no retentivas o con sobrecarga oclusal."
+      },
+      {
+        "url": "https://pubs.rsc.org/en/content/articlelanding/2017/ra/c7ra02542a",
+        "dato": "Investigación sobre resistencia a la fractura en función del espesor (RSC Advances): coronas de disilicato de litio con espesores entre 1.2 mm y 1.5 mm duplican los valores de carga de fractura frente a coronas de 0.5-0.8 mm, alcanzando umbrales superiores a los 1800 N cuando están debidamente unidas a un sustrato rígido."
+      }
+    ]
+  },
+  "html": "<p><strong>El disilicato de litio en pacientes bruxistas no está formalmente contraindicado si el hábito es leve o moderado, se respetan espesores oclusales mínimos de 1,5 mm (1,8 a 2,0 mm en molares) y se garantiza un cementado estrictamente adhesivo.</strong> Con bruxismo excéntrico severo, espacio interoclusal menor de 1,2 mm o coronas unitarias sobre implantes en molares, el riesgo de fractura por fatiga desaconseja este material y obliga a derivar el caso hacia zirconio monolítico.</p>\n<p>En el laboratorio recibimos con frecuencia impresiones y archivos intraorales donde se solicitan <a href=\"https://innovadental.net/es/blog/disilicato-de-litio-para-coronas-dentales\">coronas de disilicato de litio</a> para pacientes que presentan facetas de desgaste evidentes en piezas contiguas. Al disilicato (sea prensado o maquinado con IPS e.max) le tenemos una gran predilección técnica por su fiabilidad en clínica y su estética. Una vez cementado, su desgaste y su módulo de flexión se comportan de forma muy similar al esmalte natural. Pero someter una vitrocerámica a fuerzas parafuncionales exige entender con precisión cómo viajan las cargas desde la cúspide funcional hasta el muñón.</p>\n<h2>Disilicato de litio en pacientes bruxistas: mito frente a riesgo real</h2>\n<p>Durante años existió el dogma de que cualquier manifestación de bruxismo anulaba las cerámicas libres de metal en sectores posteriores. Con la consolidación del disilicato de litio (resistencia a la flexión biaxial de 360 a 500 MPa y tenacidad a la fractura en torno a 2,2-2,5 MPa·m½), ese criterio cambió de forma notable.</p>\n<p>El ensayo clínico de Wolfgang Bömicke y su equipo en la Universidad de Heidelberg, publicado en el <em>Journal of Dentistry</em>, evaluó durante tres años coronas monolíticas en molares de pacientes con bruxismo del sueño confirmado mediante registros de electromiografía portátil. La supervivencia se situó entre el 95,2 % y el 100 %, sin que el bruxismo provocara un aumento estadísticamente significativo de fallos mecánicos frente a los pacientes sin parafunción. El material aguanta, pero no bajo cualquier circunstancia.</p>\n<p>Conviene diferenciar el tipo de esfuerzo parafuncional. En el apretamiento céntrico puro predominan las fuerzas axiales y de compresión. Las vitrocerámicas soportan compresiones muy elevadas (por encima de 2000 MPa) si el lecho de cemento y el muñón son rígidos; en este escenario, el disilicato tolera bien la sobrecarga vertical. En cambio, en la fricción excéntrica entran en juego vectores horizontales y fuerzas de cizallamiento continuadas que inducen tensiones de tracción en la base de las cúspides. Las cerámicas vítreas no toleran tracciones repetidas: si la anatomía presenta pendientes empinadas o guías con interferencias, cualquier microfisura superficial puede evolucionar hacia una fractura catastrófica.</p>\n<p>El peligro rara vez es el impacto axial aislado. Surge cuando la corona tropieza en lateralidades o propulsión con desoclusiones planas o deficientes, generando un brazo de palanca que la cerámica no puede compensar mediante deformación plástica.</p>\n<h2>El espesor en sector posterior y el límite de los 1,5 mm</h2>\n<p>Ivoclar fija en sus especificaciones técnicas que una corona total posterior en disilicato requiere un espesor oclusal mínimo de 1,5 mm en fosa y vertientes cuspídeas, aconsejando llevarlo a 1,8 o 2,0 mm en cúspides de apoyo si hay sobrecarga parafuncional.</p>\n<p>La relación entre espesor y resistencia a la rotura no es proporcional, sino exponencial. En ensayos de fatiga cíclica recogidos en <em>RSC Advances</em>, las muestras con espesores entre 1,2 y 1,5 mm duplican con creces la resistencia a la fractura respecto a preparaciones de 0,6 a 0,8 mm, superando los 1800 N de carga cuando están unidas a un sustrato rígido. Un paciente apretador llega a generar entre 600 y 900 N durante episodios nocturnos involuntarios. Trabajar con espesores submilimétricos en disilicato sitúa la restauración en una zona de riesgo constante.</p>\n<p>Cuando calibramos el diseño en Exocad o 3Shape, el software marca en rojo cualquier punto por debajo del parámetro de seguridad. Si en el muñón solo quedan 0,9 mm de espacio interoclusal en fosa central, solo caben dos opciones: engrosar la anatomía virtual (lo que obligará a desgastar la cara oclusal en clínica al colocarla) o fresar con espesor insuficiente, asumiendo que romperá pronto.</p>\n<p>Para que el disilicato responda en un paciente que aprieta, la preparación debe cumplir tres pautas geométricas concretas. Primero, un hombro redondeado o chamfer profundo de al menos 1,0 mm, bien definido y pulido, evitando biseles finos o filos de cuchillo que concentren estrés en el cuello. Segundo, una reducción oclusal anatómica que reproduzca las vertientes de las cúspides en lugar de crear un muñón plano, lo que evitará espesores dispares. Y tercero, ángulos axio-oclusales y cúspides del muñón redondeados; una arista viva dejada por una fresa cilíndrica actúa como una cuña interna que parte la cerámica ante la primera sobrecarga oclusal.</p>\n<h2>Cementado adhesivo y resistencia del monobloque</h2>\n<p>Una corona de disilicato apoyada de forma pasiva sobre el muñón sin adhesión real es solo un vidrio reforzado relativamente vulnerable. La resistencia mecánica del conjunto depende de la formación del monobloque estructural diente-cemento-restauración, más que de la dureza aislada del material vítreo.</p>\n<p>El módulo de elasticidad del disilicato de litio (~95 GPa) es muy cercano al del esmalte dental natural (~84 GPa), a diferencia del zirconio, que supera los 210 GPa. Cuando la corona se adhiere con resina a una dentina que ronda los 15-18 GPa, la deformación elástica ante la carga se transmite de manera progresiva. Fijar e.max con fosfato de zinc, ionómero de vidrio o cementos autoadhesivos en muñones sin retención mecánica provoca flexión diferencial sobre un lecho quebradizo, generando grietas radiales en el intradós.</p>\n<p>El protocolo químico de adhesión en el gabinete dental debe ser exacto:</p>\n<ol><li>Grabado del intradós cerámico: ácido fluorhídrico (HF) al 4,5-9 % durante 20 segundos exactos. Prolongar el grabado no aporta más adhesión: destruye la matriz vítrea en exceso, debilita la estructura cristalina y genera sales insolubles.</li><li>Lavado y limpieza: lavado con agua abundante durante 30 segundos y posterior limpieza en baño de ultrasonidos con alcohol isopropílico para retirar fluorosilicatos precipitados.</li><li>Silanización: agente de acoplamiento de silano durante 60 segundos, evaporando el solvente con aire templado para consolidar los enlaces siloxano estables.</li><li>Fijación con resina compuesta: en piezas posteriores con espesores de 1,5 mm o más, la fotopolimerización se atenúa. Emplea un cemento de polimerización dual (como Variolink Esthetic DC) con su adhesivo compatible, asegurando el fraguado en fondos de caja y márgenes subgingivales.</li></ol>\n<h2>Causas habituales de rotura en el laboratorio</h2>\n<p>Al revisar piezas que vuelven al laboratorio para repetir, casi nunca encontramos un defecto intrínseco del lingote de prensado o del bloque de fresado. La causa responde casi siempre a una combinación desafortunada entre diseño geométrico, tallado y ajuste oclusal.</p>\n<p>El primer error recurrente es recurrir a coronas estratificadas en sectores posteriores de pacientes apretadores. La cerámica feldespática de recubrimiento tiene una resistencia a la flexión de 80 a 120 MPa. En un molar bruxista, estratificar una cúspide funcional provocará chipping o desprendimiento cerámico laminar con total seguridad. En pacientes con parafunción, el disilicato posterior debe diseñarse y procesarse siempre a <strong>volumen total anatómico (monolítico)</strong>, reduciendo la caracterización a maquillaje de superficie y glaseado.</p>\n<p>El segundo motivo son los ángulos internos vivos en la preparación. Las fresas de mecanizado CAD/CAM tienen un radio de curvatura determinado (habitualmente entre 0,6 y 1,0 mm en las herramientas de acabado). Si la fresa de tallado en clínica ha dejado un ángulo axiopulpar en punta o un escalón agudo, el software compensa mediante un sobremecanizado (overmilling) interior. Ese hueco queda ocupado por un espesor excesivo de cemento, privando a la cerámica del soporte uniforme del muñón y creando un punto crítico de concentración de tensiones.</p>\n<p>El tercer motivo es el ajuste oclusal en clínica con instrumental inadecuado. Retocar un contacto prematuro con fresa de diamante de grano medio sin abundante refrigeración de agua induce microfisuras térmicas y tensiones residuales. Si tras repasar la oclusión no se realiza un pulido secuencial minucioso con gomas diamantadas para vitrocerámica (hasta recuperar el brillo mecánico previo al glaseado), esa aspereza actuará como una lija contra el antagonista y servirá de inicio para grietas por fatiga.</p>\n<h2>Criterio protésico según el tipo de desgaste</h2>\n<p>No todos los pacientes con signos de parafunción necesitan la misma solución protésica. En el laboratorio analizamos cada caso digital junto con el odontólogo para valorar qué material ofrece la mejor tasa de supervivencia en función del espacio interoclusal, la vitalidad del diente y el tipo de preparación requerida.</p>\n<div style=\"overflow-x:auto\"><table><thead><tr><th>Criterio clínico</th><th>Disilicato de litio monolítico (IPS e.max)</th><th>Zirconio monolítico multicapa (IPS e.max ZirCAD Prime)</th><th>Cerámica híbrida (Enamic / Cera Smart)</th></tr></thead><tbody><tr><td>Espesor oclusal mínimo</td><td>1,5 mm (1,8 a 2,0 mm en molares)</td><td>0,8 a 1,0 mm</td><td>1,5 a 2,0 mm en incrustaciones</td></tr><tr><td>Resistencia a la flexión</td><td>360 – 500 MPa</td><td>650 a 1200 MPa según capa</td><td>130 – 240 MPa</td></tr><tr><td>Módulo de elasticidad</td><td>~95 GPa (cercano al esmalte)</td><td>&gt;210 GPa (alta rigidez)</td><td>~15 – 30 GPa (similar a dentina)</td></tr><tr><td>Mecanismo de fijación</td><td>Adhesión química estricta (HF + Silano + Resina)</td><td>Adhesión con MDP o cementado convencional</td><td>Adhesión micromecánica con silano y resina</td></tr><tr><td>Indicación en bruxistas</td><td>Bruxismo leve-moderado con espacio suficiente y esmalte</td><td>Bruxismo severo, espacios reducidos (&lt;1,2 mm) y sobre implantes</td><td>Inlays/onlays en vitales para amortiguar impacto</td></tr></tbody></table></div>\n<p>En Innovadental aplicamos unas pautas de selección claras ante estos casos.</p>\n<p>Mantenemos el disilicato de litio monolítico en pacientes con bruxismo leve a moderado que conservan suficiente esmalte periférico en la preparación, donde disponemos de al menos 1,5 mm de espacio oclusal libre en estática y dinámica, y donde el cementado con dique de goma es viable. Al desgastarse a un ritmo cercano al esmalte natural, ofrece una integración excelente sin agredir el diente opuesto.</p>\n<p>Pivotamos hacia zirconio monolítico multicapa (como IPS e.max ZirCAD Prime o 3Y-TZP) ante bruxismo severo no controlado, desgastes con pérdida de dimensión vertical donde no se puede tallar más de 1,0 mm, coronas unitarias posteriores sobre implantes (donde la ausencia de ligamento periodontal traslada el impacto directo a la interfase) o situaciones con márgenes subgingivales donde aislar con dique de goma resulte imposible. Para un bruxista en posterior con compromiso de espacio, zirconio monolítico pulido a espejo; no lo dudaríamos.</p>\n<p>Consideramos <a href=\"https://innovadental.net/es/blog/materiales-hibridos-cad-cam-enamic-lava-cera-smart\">bloques híbridos de resina y cerámica</a> (Vita Enamic, Cera Smart) en restauraciones parciales indirectas sobre molares o premolares vitales con sobrecarga. Su red polimérica interpenetrada amortigua el choque masticatorio antes de transmitirlo al muñón, disminuyendo la sensibilidad posoperatoria en preparaciones no retentivas.</p>\n<h2>Protección oclusal y comunicación con la clínica</h2>\n<p>Rehabilitar un paciente con signos de parafunción sin gestionar el hábito de base traslada las fuerzas a la articulación temporomandibular o a los márgenes cervicales. Tras cementar restauraciones de disilicato en estos perfiles, la indicación de una <a href=\"https://innovadental.net/es/blog/ferula-de-descarga-digital-impresion-3d-vs-fresada\">férula de descarga tipo Michigan</a> es una medida de protección elemental. Diseñamos estas férulas mediante flujo digital CAD/CAM para lograr un asentamiento pasivo exacto, con contactos céntricos simultáneos y rampas caninas que desconectan la musculatura elevadora en movimientos excursivos.</p>\n<p>Para que la planificación digital en nuestro <a href=\"https://innovadental.net/es/blog/laboratorio-protesis-dental-coruna-galicia\">laboratorio dental en A Coruña</a> (trabajamos desde O Burgo con clínicas de toda Galicia) sea predecible y evitemos repeticiones, este es el protocolo de información que necesitamos recibir en cada caso con sospecha de bruxismo:</p>\n<ul><li>Aviso explícito en la ficha de trabajo digital sobre la condición de paciente bruxista o apretador.</li><li>Escaneado intraoral de arcada completa con margen generoso de mucosa, libre de saliva y reflejos, ya que el brillo el escáner lo interpreta como relieve falseado.</li><li>Registro de mordida estable en relación céntrica o máxima intercuspidación, evitando registros forzados que alteren el espacio real en el articulador virtual.</li><li>Comprobación en clínica del mapa de distancias del escáner antes de enviar el archivo; si detectas zonas con menos de 1,5 mm en fosa, es el momento de retocar el tallado antes de dar por cerrado el escaneado.</li></ul>\n<p>Si dudas con algún software o con los espesores de una preparación, llámanos. Ayudándonos mutuamente, planificar es más fácil — y el resultado, más predecible.</p>"
+}
