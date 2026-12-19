@@ -814,5 +814,39 @@
     "publicado": "2026-12-17",
     "simulado": false,
     "borrador": false
+  },
+  {
+    "slug": "protesis-hibrida-rotura-dientes-composite",
+    "post_id": "542760858812",
+    "url": "https://innovadental.net/es/blog/protesis-hibrida-rotura-dientes-composite",
+    "titulo": "Rotura de dientes en prótesis híbrida: causas técnicas y prevención",
+    "titulo_seo": "Rotura de dientes en prótesis híbrida: causas y solución",
+    "meta_description": "Descubre por qué ocurre la rotura de dientes en prótesis híbrida, cómo acondicionar la interfase resina-barra y el diseño CAD para evitar desprendimientos.",
+    "keyword": "rotura dientes protesis hibrida",
+    "cluster": "protesis-sobre-implantes",
+    "intencion": "procedimiento",
+    "etapa": "consideracion",
+    "prioridad": 89,
+    "palabras": 1582,
+    "h2": 6,
+    "tablas": 1,
+    "faq": 2,
+    "variante": {
+      "experimento": "longitud",
+      "brazo": "A",
+      "descripcion": "Extensión 1000-1300 palabras, directo al grano.",
+      "estrato": "innovadental:protesis-sobre-implantes"
+    },
+    "foto": "lab-protesis-hibrida-vista-lateral.jpg",
+    "nota_editor": {
+      "utilidad": 10,
+      "rigor": 10,
+      "naturalidad": 10,
+      "seo": 10,
+      "experiencia": 10
+    },
+    "publicado": "2026-12-19",
+    "simulado": false,
+    "borrador": false
   }
 ]

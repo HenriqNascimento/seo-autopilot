@@ -160,3 +160,7 @@
 {"t": "2026-12-17T12:45:14", "sitio": "innovadental", "evento": "edicion", "slug": "disilicato-de-litio-en-bruxistas", "intento": 2, "nota_min": 10, "problemas": 0}
 {"t": "2026-12-17T12:45:16", "sitio": "innovadental", "evento": "publicado", "slug": "disilicato-de-litio-en-bruxistas", "url": "https://innovadental.net/es/blog/disilicato-de-litio-en-bruxistas", "palabras": 1965}
 {"t": "2026-12-17T12:45:16", "sitio": "innovadental", "evento": "coste", "usd": 0.4216, "modelo": "gemini-3.8-flash", "entrada": 108395, "salida": 90737, "busquedas": 18}
+{"t": "2026-12-19T11:41:10", "sitio": "innovadental", "evento": "edicion", "slug": "protesis-hibrida-rotura-dientes-composite", "intento": 1, "nota_min": 9, "problemas": 2}
+{"t": "2026-12-19T11:42:49", "sitio": "innovadental", "evento": "edicion", "slug": "protesis-hibrida-rotura-dientes-composite", "intento": 2, "nota_min": 10, "problemas": 0}
+{"t": "2026-12-19T11:42:54", "sitio": "innovadental", "evento": "publicado", "slug": "protesis-hibrida-rotura-dientes-composite", "url": "https://innovadental.net/es/blog/protesis-hibrida-rotura-dientes-composite", "palabras": 1582}
+{"t": "2026-12-19T11:42:54", "sitio": "innovadental", "evento": "coste", "usd": 0.1928, "modelo": "gemini-3.8-flash", "entrada": 44042, "salida": 42616, "busquedas": 17}

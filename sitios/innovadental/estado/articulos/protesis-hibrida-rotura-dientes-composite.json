@@ -1,0 +1,214 @@
+{
+  "articulo": {
+    "titulo": "Rotura de dientes en prótesis híbrida: causas técnicas y prevención",
+    "titulo_seo": "Rotura de dientes en prótesis híbrida: causas y solución",
+    "meta_description": "Descubre por qué ocurre la rotura de dientes en prótesis híbrida, cómo acondicionar la interfase resina-barra y el diseño CAD para evitar desprendimientos.",
+    "resumen": "Análisis técnico y biomecánico de la rotura de dientes en prótesis híbridas sobre implantes. Protocolos de laboratorio para la interfase y pautas de reparación en clínica.",
+    "bloques": [
+      {
+        "tipo": "p",
+        "texto": "<strong>La rotura de dientes en prótesis híbrida suele deberse a la sobrecarga mecánica por ausencia de propiocepción periodontal, combinada con un fallo en la interfase adhesiva entre el diente, la resina y la barra metálica.</strong> Para prevenirla de forma predecible, el laboratorio debe aplicar retenciones mecánicas y muñones de soporte en el diseño CAD de la barra, acondicionar el metal con arenado de óxido de aluminio y monómero 10-MDP, y emplear dientes de composite nanohíbrido o doble reticulado en lugar de acrílicos convencionales."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Biomecánica del fracaso: causas de la rotura de dientes en prótesis híbrida"
+      },
+      {
+        "tipo": "p",
+        "texto": "Cuando una prótesis atornillada llega rota al taller, lo primero que evaluamos es el tipo de fractura. Conocer la diferencia entre un fallo adhesivo y uno cohesivo determina si el problema se gestó en el procesado químico del laboratorio o en las cargas funcionales del paciente."
+      },
+      {
+        "tipo": "p",
+        "texto": "El desprendimiento adhesivo deja un lecho limpio. El diente salta intacto de la resina rosa o se desprende arrastrando una lámina delgada de acrílico y dejando el metal expuesto. Este patrón delata una unión química defectuosa: falta de microarenado en el talón de la pieza, omisión del silano o del promotor de adhesión, o contaminación por restos de cera y separador de escayola durante el enmuflado."
+      },
+      {
+        "tipo": "p",
+        "texto": "La fractura cohesiva presenta otra dinámica. El diente se parte por la mitad, pierde una cúspide o se astilla el borde incisal, pero la base continúa firmemente soldada a la resina."
+      },
+      {
+        "tipo": "p",
+        "texto": "Este segundo escenario responde a sobrecarga oclusal pura. Los implantes osteointegrados carecen de ligamento periodontal; no amortiguan el impacto masticatorio ni transmiten la propiocepción táctil del diente natural. Toda la fuerza se descarga de golpe sobre los materiales de recubrimiento. En revisiones clínicas de prótesis sobre implantes (como los trabajos de Goodacre o Jemt), la fractura o desprendimiento de dientes de resina presenta una incidencia de entre el 3 % y el 24 %, lo que la sitúa como la complicación mecánica más habitual tras el aflojamiento de tornillos."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Interfase adhesiva: dónde y por qué se produce el despegamiento"
+      },
+      {
+        "tipo": "p",
+        "texto": "En una prótesis híbrida conviven tres materiales con módulos de elasticidad y coeficientes de expansión térmica dispares: el armazón rígido de titanio o cromo-cobalto, la resina rosa de base (PMMA) y el diente protésico. La interfase entre ellos es el punto débil ante las fuerzas de cizallamiento."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si el metal no recibe un tratamiento superficial que active enlaces químicos con la resina, la unión depende solo de la fricción mecánica. Con la flexión continua de la barra bajo la masticación, se generan microtensiones en los extremos distales que despegan la resina del metal. En cuanto penetra saliva en esa microbrecha, la degradación hidrolítica acelera el desprendimiento del bloque completo."
+      },
+      {
+        "tipo": "p",
+        "texto": "El segundo punto crítico es la interfase entre la base del diente y la resina rosa. Muchos dientes prefabricados de acrílico lineal presentan superficies hiperdensas que impiden la penetración del monómero si no se realiza un desgaste previo y un acondicionamiento químico enérgico antes del empaquetado."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Selección de materiales: acrílico convencional frente a composite nanohíbrido"
+      },
+      {
+        "tipo": "p",
+        "texto": "El polimetilmetacrilato (PMMA) convencional de curado térmico funciona bien en prótesis completas mucosoportadas, donde la resiliencia de la mucosa disipa parte de la energía. En rehabilitaciones fijas sobre implantes tipo <a href=\"https://innovadental.net/es/blog/all-on-4-vs-all-on-6-guia\">All-on-4 o All-on-6</a>, ese material se desgasta con rapidez, pierde la anatomía oclusal en meses y sufre fracturas por fatiga ante fuerzas transversales."
+      },
+      {
+        "tipo": "p",
+        "texto": "El mínimo exigible en prótesis implantosoportada es el PMMA de doble reticulado (DCL). Sin embargo, cuando buscamos resistencia al desgaste y estabilidad dimensional a largo plazo, en el laboratorio montamos dientes de composite nanohíbrido, como los <a href=\"https://www.ivoclar.com/es_es/products/teeth/sr-phonares-ii\">SR Phonares II de Ivoclar</a>."
+      },
+      {
+        "tipo": "p",
+        "texto": "La estructura de estos dientes combina microrrellenos inorgánicos silanizados con una matriz de uretano dimetacrilato altamente reticulada. Frente a los dientes acrílicos estándar, este material tolera mejor las fuerzas transversales en pacientes apretadores, conserva los topes de céntrica sin que las cúspides se aplanen a los pocos meses y permite un enlace micromecánico y químico más tenaz con las resinas de terminación."
+      },
+      {
+        "tipo": "p",
+        "texto": "Puedes revisar una comparativa detallada de estos composites frente a las resinas clásicas en nuestro artículo sobre <a href=\"https://innovadental.net/es/blog/dientes-phonares-vs-dientes-resina-convencional\">dientes Phonares frente a resinas convencionales</a>."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Diseño CAD de la barra y protocolo químico en el laboratorio"
+      },
+      {
+        "tipo": "p",
+        "texto": "La resistencia frente a la fractura se decide en la fase de diseño digital. Una barra cilíndrica o con sección plana uniforme obliga a la resina rosa a soportar toda la flexión de la carga masticatoria. La resina termina rompiendo por fatiga elástica."
+      },
+      {
+        "tipo": "p",
+        "texto": "En nuestro <a href=\"https://innovadental.net/es/blog/laboratorio-protesis-dental-coruna-galicia\">laboratorio dental en A Coruña</a> trabajamos prótesis híbridas sobre 4 a 6 implantes con estructuras fresadas de titanio o cromo-cobalto (InnovaCAD, Straumann Createch, BTI, Straumann Cares). En trabajos de más de 4 implantes, enviamos el caso a un escáner industrial táctil para garantizar un ajuste pasivo absoluto antes de avanzar con el montaje."
+      },
+      {
+        "tipo": "p",
+        "texto": "A nivel de diseño CAD, aplicamos tres criterios indispensables: soportes anatómicos lingualizados o palatinos que abrazan las caras axiales de los dientes posteriores para transferir la carga directamente al metal, retenciones mecánicas distribuidas (microcavidades o perlas) para frenar el cizallamiento horizontal de la base acrílica, y chimeneas de acceso orientadas hacia zonas de no contacto, evitando que coincidan con crestas marginales o cúspides de soporte."
+      },
+      {
+        "tipo": "p",
+        "texto": "Respecto al espacio interoclusal restaurador, la referencia de trabajo habitual se sitúa entre 12 y 15 mm desde la plataforma del implante hasta el plano oclusal. Con menos de 12 mm, el espesor de la resina bajo el diente queda por debajo de los 2 mm y el material colapsa por compresión. No obstante, esta medida y la extensión máxima admisible del cantiléver varían ligeramente según el diámetro y la distribución de los implantes, así como del tipo de antagonista (diente natural, cerámica o prótesis removible). Por eso verificamos individualmente cada caso mediante la superposición del CBCT y el montaje en articulador antes del mecanizado definitivo."
+      },
+      {
+        "tipo": "p",
+        "texto": "El protocolo de acondicionamiento químico que ejecutamos en el taller comprende pasos secuenciales rigurosos:"
+      },
+      {
+        "tipo": "ol",
+        "texto": "Arenado de la barra metálica con óxido de aluminio (Al2O3) de 110 µm a 2 bar de presión para desengrasar y crear rugosidad superficial.\nLimpieza exhaustiva con vapor a presión y baño de ultrasonidos en alcohol isopropílico.\nAplicación de un primer para metal con monómero 10-MDP, que establece enlaces covalentes con los óxidos de titanio o cromo, seguido de un opacador adhesivo fotopolimerizable.\nMicroarenado del talón del diente de composite con Al2O3 de 50 µm a baja presión (1,5 bar).\nAplicación de silano para activar las partículas inorgánicas de relleno y posterior pincelado con un agente promotor a base de metilmetacrilato (MMA).\nPolimerización de la resina rosa bajo presión constante para evitar porosidades y microburbujas internas."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Protocolo de reparación: urgencia en clínica frente a remontaje en laboratorio"
+      },
+      {
+        "tipo": "p",
+        "texto": "Cuando el paciente acude con un diente desprendido, la intervención varía según se trate de una solución provisional para salvar el compromiso estético inmediato o de una reparación definitiva con resistencia de taller."
+      },
+      {
+        "tipo": "tabla",
+        "texto": "Parámetro | Reparación directa en sillón | Remontaje en laboratorio\nObjetivo clínico | Contención estética y funcional inmediata | Reconstrucción estructural definitiva de la interfase\nPreparación mecánica | Caja retentiva con fresa en resina rosa | Desmontaje con llave de silicona y arenado técnico\nAcondicionamiento químico | Silano y adhesivo universal en clínica | Al2O3, primer 10-MDP, opacador y monómero MMA\nPolimerización | Fotopolimerización manual por estratos | Polimerización en mufla bajo presión y calor\nComportamiento a medio plazo | Provisional; sensible a contactos prematuros | Definitivo, con enlace químico homogéneo"
+      },
+      {
+        "tipo": "p",
+        "texto": "Si debes resolver la urgencia en el sillón dental, protege primero la chimenea del implante con cinta de teflón si el lecho ha quedado abierto. Con una fresa de tungsteno, labra una caja retentiva con socavados en la resina circundante. Deslustra el talón del diente con una fresa diamantada fina o arenador intraoral, aplica silano, adhesivo universal y reconstruye con composite fluido y nanohíbrido. El paso crítico en clínica es el control oclusal: descarga por completo los contactos en lateralidad y protrusión sobre la pieza reparada."
+      },
+      {
+        "tipo": "p",
+        "texto": "Para una reparación definitiva, envíanos la prótesis al laboratorio junto con una llave de mordida o registro antagonista. Reposicionamos la pieza mediante una llave de silicona obtenida del modelo o encerado previo, reacondicionamos químicamente todas las interfases y polimerizamos resina bajo presión controlada para eliminar tensiones residuales."
+      },
+      {
+        "tipo": "h2",
+        "texto": "Cuándo reparar la prótesis y cuándo pasar a zirconio"
+      },
+      {
+        "tipo": "p",
+        "texto": "Reparar una pieza desprendida en una prótesis híbrida es una opción razonable si el episodio responde a un traumatismo fortuito o a un alimento excepcionalmente duro."
+      },
+      {
+        "tipo": "p",
+        "texto": "La situación cambia cuando entramos en una cadena de roturas recurrentes: acude el paciente a los cuatro meses con un premolar partido, se repara, y a los dos meses se desprende el lateral opuesto. Esas fracturas seriadas indican un defecto biomecánico de base. Los motivos habituales son un paciente apretador severo, un cantiléver excesivamente largo que flecta bajo carga o una dimensión vertical insuficiente que obligó a adelgazar el espesor de la resina por debajo del umbral de resistencia."
+      },
+      {
+        "tipo": "p",
+        "texto": "En ese punto, insistir en reparaciones con resina solo genera frustración en la clínica y desconfianza en el paciente. La solución con mayor predictibilidad es migrar hacia una <a href=\"https://innovadental.net/es/blog/protesis-protocolo-circona-guia\">prótesis protocolo en zirconio</a> monolítico fresado sobre bases de titanio. Al eliminar por completo la resina rosa y las uniones adhesivas diente a diente, el problema del desprendimiento desaparece."
+      },
+      {
+        "tipo": "p",
+        "texto": "Si tienes en la consulta un caso complejo con fracturas continuadas o dudas con el diseño de una nueva estructura sobre implantes, llámanos al 981 65 20 66 o escríbenos a través de nuestro <a href=\"https://innovadental.net/es/contacte-innovadental\">formulario de contacto</a>. Ayudándonos mutuamente, planificar es más fácil — y el resultado, más predecible."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Se puede usar pegamento instantáneo o cianocrilato para pegar un diente caído en casa?",
+        "a": "No. El cianocrilato es citotóxico para los tejidos orales, se degrada con la humedad salival y deposita una película impermeable que neutraliza la adhesión química profesional cuando la prótesis se procesa en la clínica o en el laboratorio."
+      },
+      {
+        "q": "¿Es recomendable colocar una férula de descarga nocturna sobre una prótesis híbrida?",
+        "a": "Sí, especialmente en pacientes apretadores o con antagonista natural o cerámico. Al no existir propiocepción periodontal, la férula distribuye las cargas paraaxiales y resguarda los cantiléveres y las uniones diente-resina de microfracturas por fatiga."
+      }
+    ],
+    "tags": [
+      "Prótesis sobre implantes",
+      "Prótesis híbrida",
+      "Materiales dentales"
+    ],
+    "foto": "lab-protesis-hibrida-vista-lateral.jpg",
+    "alt_foto": "Prótesis híbrida sobre implantes con barra metálica y dientes de composite montada en articulador"
+  },
+  "brief": {
+    "intencion": "Transaccional / Informativa técnica especializada. Por un lado, odontólogos y prostodoncistas buscan comprender por qué fallan mecánicamente las prótesis híbridas sobre implantes (desprendimiento o fractura de dientes de acrílico/composite) y cómo el laboratorio puede prevenirlo mediante acondicionamiento químico y diseño de la barra. Por otro lado, clínicos y pacientes buscan protocolos de urgencia para la reparación en clínica y laboratorio.",
+    "respuesta_directa": "La rotura o desprendimiento de dientes en una prótesis híbrida se produce por la combinación de fatiga por sobrecarga oclusal (ausencia de propiocepción ligamentosa) y un fallo en la interfase adhesiva entre el diente y la resina o la barra metálica. Para evitarlo de forma predecible, el laboratorio debe aplicar retenciones mecánicas en el diseño CAD de la barra (perlas o pilares de soporte), realizar arenado con óxido de aluminio de 110 µm a 2 bar, silanizar o aplicar un primer de unión químico (tipo monómero MDP/MMA) y emplear dientes de composite nanohíbrido (como SR Phonares II) o estratificación de composite de microrrelleno en lugar de acrílicos convencionales.",
+    "que_cubren_los_top": [
+      "Definición general de prótesis híbrida atornillada sobre 4 o 6 implantes y sus componentes (barra, resina rosa, dientes).",
+      "Causas comunes a nivel paciente: masticar alimentos duros, bruxismo no protegido con férula y caídas accidentales.",
+      "Avisos genéricos de 'no usar pegamentos comerciales o cianocrilato en casa' y acudir de inmediato a la clínica.",
+      "Mención superficial de que las reparaciones se hacen en clínica con resina autopolimerizable o enviando la prótesis al laboratorio.",
+      "Presentación de la prótesis de zirconio monolítico como la única alternativa definitiva para erradicar las fracturas de resina."
+    ],
+    "huecos": [
+      "Diferencia crítica entre fractura cohesiva del diente y desprendimiento adhesivo en la interfase diente-resina o resina-barra.",
+      "Protocolo químico y mecánico exacto de laboratorio para asegurar la unión: acondicionamiento con Al2O3, monómeros funcionales (10-MDP, MMA), opacadores adhesivos y adhesión silano-composite.",
+      "Análisis técnico de materiales: por qué los dientes de composite nanohíbrido (SR Phonares II NHC de Ivoclar) o PMMA reticulado DCL superan radicalmente al acrílico convencional no reticulado frente al cizallamiento.",
+      "Criterios de diseño CAD/CAM en la barra de titanio o Cr-Co: chimeneas de descarga, espacio interoclusal mínimo requerido (12-15 mm) y muñones de soporte lingual/palatino para evitar el cizallamiento en cantiléver.",
+      "Protocolo paso a paso de reparación clínica/laboratorio: reparación directa en sillón para urgencias vs. reempaquetado y polimerización en laboratorio con enmuflado o llave de silicona."
+    ],
+    "preguntas_reales": [
+      "¿Por qué se caen o rompen con tanta frecuencia los dientes de resina en prótesis híbridas sobre implantes?",
+      "¿Cómo se repara un diente caído de una híbrida en clínica sin levantar toda la estructura?",
+      "¿Qué diferencia técnica hay entre usar dientes de acrílico estándar y dientes de composite como Phonares?",
+      "¿Cómo acondicionar la barra de titanio o cromo-cobalto en el laboratorio para que no se despegue el acrílico?",
+      "¿Cuándo está indicado reparar una híbrida rota y cuándo es necesario pasar a una estructura de zirconio?"
+    ],
+    "estructura": [
+      "H2: Biomecánica del fracaso en prótesis híbridas: ¿por qué se desprenden o fracturan los dientes?",
+      "H2: Interfase adhesiva: causas técnicas de despegamiento entre metal, resina y diente protésico",
+      "H2: Selección de materiales: dientes de acrílico convencional vs. composite nanohíbrido (Phonares II) vs. estratificación directa",
+      "H2: Protocolo de laboratorio para evitar desprendimientos: diseño de barra CAD/CAM y acondicionamiento químico",
+      "H2: Protocolo de reparación en clínica y laboratorio: urgencia en sillón vs. rebase/remontaje técnico",
+      "H2: Criterio clínico: cuándo reparar la híbrida y cuándo migrar a una prótesis protocolo en zirconio"
+    ],
+    "palabras_objetivo": 1850,
+    "entidades": [
+      "SR Phonares II (Ivoclar)",
+      "Nano Hybrid Composite (NHC)",
+      "Polimetilmetacrilato (PMMA DCL / doble reticulado)",
+      "Monómero 10-MDP",
+      "Metilmetacrilato (MMA)",
+      "Silano / Silanización",
+      "Arenado con óxido de aluminio (Al2O3)",
+      "Barra fresada de titanio grado 5 / Cromo-Cobalto SLM",
+      "Cantiléver biomecánico",
+      "Estrés de cizallamiento oclusal",
+      "Espacio interoclusal restaurador",
+      "Opacador fotopolimerizable / termo"
+    ],
+    "fuentes_verificadas": [
+      {
+        "url": "https://www.ivoclar.com/es_es/products/teeth/sr-phonares-ii",
+        "dato": "Ivoclar especifica que la línea SR Phonares II está fabricada con composite nanohíbrido (NHC) con micro y microrrellenos inorgánicos silanizados, ofreciendo alta resistencia al desgaste, cizallamiento y compresión en prótesis sobre implantes."
+      },
+      {
+        "url": "https://docta.ucm.es/entities/publication/5c6ee16f-f230-4e3f-a189-d9d10eefd565",
+        "dato": "Estudios clínicos longitudinales y revisiones retrospectivas (como Goodacre y Jemt) sitúan la incidencia de fractura y desprendimiento de dientes de resina en prótesis híbridas implantosoportadas entre el 3% y el 24%, siendo la complicación mecánica más frecuente tras el aflojamiento de tornillos."
+      }
+    ]
+  },
+  "html": "<p><strong>La rotura de dientes en prótesis híbrida suele deberse a la sobrecarga mecánica por ausencia de propiocepción periodontal, combinada con un fallo en la interfase adhesiva entre el diente, la resina y la barra metálica.</strong> Para prevenirla de forma predecible, el laboratorio debe aplicar retenciones mecánicas y muñones de soporte en el diseño CAD de la barra, acondicionar el metal con arenado de óxido de aluminio y monómero 10-MDP, y emplear dientes de composite nanohíbrido o doble reticulado en lugar de acrílicos convencionales.</p>\n<h2>Biomecánica del fracaso: causas de la rotura de dientes en prótesis híbrida</h2>\n<p>Cuando una prótesis atornillada llega rota al taller, lo primero que evaluamos es el tipo de fractura. Conocer la diferencia entre un fallo adhesivo y uno cohesivo determina si el problema se gestó en el procesado químico del laboratorio o en las cargas funcionales del paciente.</p>\n<p>El desprendimiento adhesivo deja un lecho limpio. El diente salta intacto de la resina rosa o se desprende arrastrando una lámina delgada de acrílico y dejando el metal expuesto. Este patrón delata una unión química defectuosa: falta de microarenado en el talón de la pieza, omisión del silano o del promotor de adhesión, o contaminación por restos de cera y separador de escayola durante el enmuflado.</p>\n<p>La fractura cohesiva presenta otra dinámica. El diente se parte por la mitad, pierde una cúspide o se astilla el borde incisal, pero la base continúa firmemente soldada a la resina.</p>\n<p>Este segundo escenario responde a sobrecarga oclusal pura. Los implantes osteointegrados carecen de ligamento periodontal; no amortiguan el impacto masticatorio ni transmiten la propiocepción táctil del diente natural. Toda la fuerza se descarga de golpe sobre los materiales de recubrimiento. En revisiones clínicas de prótesis sobre implantes (como los trabajos de Goodacre o Jemt), la fractura o desprendimiento de dientes de resina presenta una incidencia de entre el 3 % y el 24 %, lo que la sitúa como la complicación mecánica más habitual tras el aflojamiento de tornillos.</p>\n<h2>Interfase adhesiva: dónde y por qué se produce el despegamiento</h2>\n<p>En una prótesis híbrida conviven tres materiales con módulos de elasticidad y coeficientes de expansión térmica dispares: el armazón rígido de titanio o cromo-cobalto, la resina rosa de base (PMMA) y el diente protésico. La interfase entre ellos es el punto débil ante las fuerzas de cizallamiento.</p>\n<p>Si el metal no recibe un tratamiento superficial que active enlaces químicos con la resina, la unión depende solo de la fricción mecánica. Con la flexión continua de la barra bajo la masticación, se generan microtensiones en los extremos distales que despegan la resina del metal. En cuanto penetra saliva en esa microbrecha, la degradación hidrolítica acelera el desprendimiento del bloque completo.</p>\n<p>El segundo punto crítico es la interfase entre la base del diente y la resina rosa. Muchos dientes prefabricados de acrílico lineal presentan superficies hiperdensas que impiden la penetración del monómero si no se realiza un desgaste previo y un acondicionamiento químico enérgico antes del empaquetado.</p>\n<h2>Selección de materiales: acrílico convencional frente a composite nanohíbrido</h2>\n<p>El polimetilmetacrilato (PMMA) convencional de curado térmico funciona bien en prótesis completas mucosoportadas, donde la resiliencia de la mucosa disipa parte de la energía. En rehabilitaciones fijas sobre implantes tipo <a href=\"https://innovadental.net/es/blog/all-on-4-vs-all-on-6-guia\">All-on-4 o All-on-6</a>, ese material se desgasta con rapidez, pierde la anatomía oclusal en meses y sufre fracturas por fatiga ante fuerzas transversales.</p>\n<p>El mínimo exigible en prótesis implantosoportada es el PMMA de doble reticulado (DCL). Sin embargo, cuando buscamos resistencia al desgaste y estabilidad dimensional a largo plazo, en el laboratorio montamos dientes de composite nanohíbrido, como los <a href=\"https://www.ivoclar.com/es_es/products/teeth/sr-phonares-ii\" target=\"_blank\" rel=\"noopener\">SR Phonares II de Ivoclar</a>.</p>\n<p>La estructura de estos dientes combina microrrellenos inorgánicos silanizados con una matriz de uretano dimetacrilato altamente reticulada. Frente a los dientes acrílicos estándar, este material tolera mejor las fuerzas transversales en pacientes apretadores, conserva los topes de céntrica sin que las cúspides se aplanen a los pocos meses y permite un enlace micromecánico y químico más tenaz con las resinas de terminación.</p>\n<p>Puedes revisar una comparativa detallada de estos composites frente a las resinas clásicas en nuestro artículo sobre <a href=\"https://innovadental.net/es/blog/dientes-phonares-vs-dientes-resina-convencional\">dientes Phonares frente a resinas convencionales</a>.</p>\n<h2>Diseño CAD de la barra y protocolo químico en el laboratorio</h2>\n<p>La resistencia frente a la fractura se decide en la fase de diseño digital. Una barra cilíndrica o con sección plana uniforme obliga a la resina rosa a soportar toda la flexión de la carga masticatoria. La resina termina rompiendo por fatiga elástica.</p>\n<p>En nuestro <a href=\"https://innovadental.net/es/blog/laboratorio-protesis-dental-coruna-galicia\">laboratorio dental en A Coruña</a> trabajamos prótesis híbridas sobre 4 a 6 implantes con estructuras fresadas de titanio o cromo-cobalto (InnovaCAD, Straumann Createch, BTI, Straumann Cares). En trabajos de más de 4 implantes, enviamos el caso a un escáner industrial táctil para garantizar un ajuste pasivo absoluto antes de avanzar con el montaje.</p>\n<p>A nivel de diseño CAD, aplicamos tres criterios indispensables: soportes anatómicos lingualizados o palatinos que abrazan las caras axiales de los dientes posteriores para transferir la carga directamente al metal, retenciones mecánicas distribuidas (microcavidades o perlas) para frenar el cizallamiento horizontal de la base acrílica, y chimeneas de acceso orientadas hacia zonas de no contacto, evitando que coincidan con crestas marginales o cúspides de soporte.</p>\n<p>Respecto al espacio interoclusal restaurador, la referencia de trabajo habitual se sitúa entre 12 y 15 mm desde la plataforma del implante hasta el plano oclusal. Con menos de 12 mm, el espesor de la resina bajo el diente queda por debajo de los 2 mm y el material colapsa por compresión. No obstante, esta medida y la extensión máxima admisible del cantiléver varían ligeramente según el diámetro y la distribución de los implantes, así como del tipo de antagonista (diente natural, cerámica o prótesis removible). Por eso verificamos individualmente cada caso mediante la superposición del CBCT y el montaje en articulador antes del mecanizado definitivo.</p>\n<p>El protocolo de acondicionamiento químico que ejecutamos en el taller comprende pasos secuenciales rigurosos:</p>\n<ol><li>Arenado de la barra metálica con óxido de aluminio (Al2O3) de 110 µm a 2 bar de presión para desengrasar y crear rugosidad superficial.</li><li>Limpieza exhaustiva con vapor a presión y baño de ultrasonidos en alcohol isopropílico.</li><li>Aplicación de un primer para metal con monómero 10-MDP, que establece enlaces covalentes con los óxidos de titanio o cromo, seguido de un opacador adhesivo fotopolimerizable.</li><li>Microarenado del talón del diente de composite con Al2O3 de 50 µm a baja presión (1,5 bar).</li><li>Aplicación de silano para activar las partículas inorgánicas de relleno y posterior pincelado con un agente promotor a base de metilmetacrilato (MMA).</li><li>Polimerización de la resina rosa bajo presión constante para evitar porosidades y microburbujas internas.</li></ol>\n<h2>Protocolo de reparación: urgencia en clínica frente a remontaje en laboratorio</h2>\n<p>Cuando el paciente acude con un diente desprendido, la intervención varía según se trate de una solución provisional para salvar el compromiso estético inmediato o de una reparación definitiva con resistencia de taller.</p>\n<div style=\"overflow-x:auto\"><table><thead><tr><th>Parámetro</th><th>Reparación directa en sillón</th><th>Remontaje en laboratorio</th></tr></thead><tbody><tr><td>Objetivo clínico</td><td>Contención estética y funcional inmediata</td><td>Reconstrucción estructural definitiva de la interfase</td></tr><tr><td>Preparación mecánica</td><td>Caja retentiva con fresa en resina rosa</td><td>Desmontaje con llave de silicona y arenado técnico</td></tr><tr><td>Acondicionamiento químico</td><td>Silano y adhesivo universal en clínica</td><td>Al2O3, primer 10-MDP, opacador y monómero MMA</td></tr><tr><td>Polimerización</td><td>Fotopolimerización manual por estratos</td><td>Polimerización en mufla bajo presión y calor</td></tr><tr><td>Comportamiento a medio plazo</td><td>Provisional; sensible a contactos prematuros</td><td>Definitivo, con enlace químico homogéneo</td></tr></tbody></table></div>\n<p>Si debes resolver la urgencia en el sillón dental, protege primero la chimenea del implante con cinta de teflón si el lecho ha quedado abierto. Con una fresa de tungsteno, labra una caja retentiva con socavados en la resina circundante. Deslustra el talón del diente con una fresa diamantada fina o arenador intraoral, aplica silano, adhesivo universal y reconstruye con composite fluido y nanohíbrido. El paso crítico en clínica es el control oclusal: descarga por completo los contactos en lateralidad y protrusión sobre la pieza reparada.</p>\n<p>Para una reparación definitiva, envíanos la prótesis al laboratorio junto con una llave de mordida o registro antagonista. Reposicionamos la pieza mediante una llave de silicona obtenida del modelo o encerado previo, reacondicionamos químicamente todas las interfases y polimerizamos resina bajo presión controlada para eliminar tensiones residuales.</p>\n<h2>Cuándo reparar la prótesis y cuándo pasar a zirconio</h2>\n<p>Reparar una pieza desprendida en una prótesis híbrida es una opción razonable si el episodio responde a un traumatismo fortuito o a un alimento excepcionalmente duro.</p>\n<p>La situación cambia cuando entramos en una cadena de roturas recurrentes: acude el paciente a los cuatro meses con un premolar partido, se repara, y a los dos meses se desprende el lateral opuesto. Esas fracturas seriadas indican un defecto biomecánico de base. Los motivos habituales son un paciente apretador severo, un cantiléver excesivamente largo que flecta bajo carga o una dimensión vertical insuficiente que obligó a adelgazar el espesor de la resina por debajo del umbral de resistencia.</p>\n<p>En ese punto, insistir en reparaciones con resina solo genera frustración en la clínica y desconfianza en el paciente. La solución con mayor predictibilidad es migrar hacia una <a href=\"https://innovadental.net/es/blog/protesis-protocolo-circona-guia\">prótesis protocolo en zirconio</a> monolítico fresado sobre bases de titanio. Al eliminar por completo la resina rosa y las uniones adhesivas diente a diente, el problema del desprendimiento desaparece.</p>\n<p>Si tienes en la consulta un caso complejo con fracturas continuadas o dudas con el diseño de una nueva estructura sobre implantes, llámanos al 981 65 20 66 o escríbenos a través de nuestro <a href=\"https://innovadental.net/es/contacte-innovadental\">formulario de contacto</a>. Ayudándonos mutuamente, planificar es más fácil — y el resultado, más predecible.</p>\n<h2>Preguntas frecuentes</h2>\n<h3>¿Se puede usar pegamento instantáneo o cianocrilato para pegar un diente caído en casa?</h3><p>No. El cianocrilato es citotóxico para los tejidos orales, se degrada con la humedad salival y deposita una película impermeable que neutraliza la adhesión química profesional cuando la prótesis se procesa en la clínica o en el laboratorio.</p>\n<h3>¿Es recomendable colocar una férula de descarga nocturna sobre una prótesis híbrida?</h3><p>Sí, especialmente en pacientes apretadores o con antagonista natural o cerámico. Al no existir propiocepción periodontal, la férula distribuye las cargas paraaxiales y resguarda los cantiléveres y las uniones diente-resina de microfracturas por fatiga.</p>"
+}
